@@ -1,0 +1,111 @@
+"""Native vertical shorts (1080x1920) built from a vertical scene file (vrender(t), VDUR, VSOURCES, VCUES).
+Usage: python3 vshort.py NAME     (NAME in VSHORTS below)
+Same smooth-text renderer settings as render2.py; word captions from the episode's words.json; SFX from VCUES."""
+import sys, json, subprocess, asyncio, os, numpy as np, wave
+from playwright.async_api import async_playwright
+sys.path.insert(0, os.path.dirname(__file__))
+import shorts, sfx
+FPS = 60; DPR = 2; TAIL = 2.5
+VSHORTS = {
+ 'ep3-B': dict(ep='ep3', scene='ep3B_v.js', cut=(283.7, 310.0), hook=['TWO CAPS.', 'ONE WINTER.']),
+}
+PAGE = '''<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(Anton-Regular.ttf)}@font-face{font-family:Archivo;src:url(Archivo.ttf)}
+html,body{margin:0;background:#12284C}text{text-rendering:geometricPrecision}</style></head><body>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs><pattern id="paper" patternUnits="userSpaceOnUse" width="512" height="512"><image href="paper.png" width="512" height="512"/></pattern>
+<filter id="lift" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#050d1c" flood-opacity=".45"/></filter>
+<radialGradient id="glow" cx="50%" cy="40%" r="80%"><stop offset="0" stop-color="#1d3a66"/><stop offset=".6" stop-color="#12284C" stop-opacity="0"/></radialGradient></defs>
+<g transform="rotate(0.02 540 960)"><rect width="1080" height="1920" fill="#12284C"/><g id="bgv"></g><g id="stage"></g><g id="over"></g></g></svg>
+<script>window.FX={paper:true,lift:true,depth:true,src:true}</script>
+<script src="lib.js"></script><script src="kit.js"></script><script src="VSCENE"></script>
+<script>
+const CFG = CFGJSON;
+const escS = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function frame(t){
+  const sp = Math.min(t, CFG.speech - 1/60);
+  // far layer: glow + slow ledger lines
+  let b = `<rect width="1080" height="1920" fill="url(#glow)" opacity="${.6 + .1*Math.sin(t*.2)}"/>`;
+  const dy = (t * 5) % 96; for (let y = -96; y < 2016; y += 96) b += `<rect x="0" y="${y+dy}" width="1080" height="1.5" fill="#F2B632" opacity=".035"/>`;
+  document.getElementById('bgv').innerHTML = b;
+  document.getElementById('stage').innerHTML = vrender(CFG.loop ? t : sp);
+  let o = '';
+  const hp = ease(clamp(t / .25));
+  o += T(540, 150, 'THE LONG PAYCHECK', {size: 30, fill: C.gold, anchor: 'middle', ls: 8, weight: 700, op: hp});
+  o += R(400, 176, 280, 6, {fill: C.gold, op: hp});
+  CFG.hook.forEach((h, i) => { o += T(540, 262 + i * 92, escS(h), {font: 'anton', size: 88, fill: i ? C.gold : C.white, anchor: 'middle', op: hp}); });
+  const ch = CFG.chunks.find((c, k) => t >= c[0].s - 0.05 && t < (CFG.chunks[k+1]?.[0].s ?? c[c.length-1].e + 0.4) - 0.05);
+  if (ch && t < CFG.speech) {
+    const fs = Math.min(70, Math.floor(1500 / ch.map(w => w.w).join(' ').length));
+    const line = ch.map(w => `<tspan fill="${t >= w.s - 0.02 ? C.gold : C.white}">${escS(w.w)}</tspan>`).join(' ');
+    o += `<text x="476" y="1555" font-family="Archivo" font-weight="900" font-size="${fs}" text-anchor="middle" stroke="#0E1E3C" stroke-width="10" paint-order="stroke">${line}</text>`;
+  }
+  for (const [a, z, txt] of VSOURCES) { if (t >= a && t <= z + .4 && t < CFG.speech) o += T(476, 1625, txt, {size: 22, fill: C.cream, anchor: 'middle', weight: 700, op: .6 * Math.min(clamp((t-a)/.4), clamp((z+.4-t)/.4))}); }
+  o += T(476, 1660, 'Educational only. Not financial advice.', {size: 22, fill: C.white, anchor: 'middle', op: .45});
+  const endP = CFG.loop ? 0 : clamp((t - CFG.speech) / 0.35);
+  if (endP > 0) {
+    o += R(0, 0, 1080, 1920, {fill: '#12284C', op: endP});
+    o += T(540, 720, 'WATCH THE FULL EPISODE', {size: 40, fill: C.gold, anchor: 'middle', ls: 6, weight: 800, op: endP});
+    o += R(390, 750, 300, 6, {fill: C.gold, op: endP});
+    o += T(540, 900, 'Will your money last', {size: 86, fill: C.white, anchor: 'middle', weight: 900, op: endP});
+    o += T(540, 1010, 'as long as you do?', {size: 86, fill: C.gold, anchor: 'middle', weight: 900, op: endP});
+    o += T(540, 1180, escS(CFG.title), {size: 34, fill: C.white, anchor: 'middle', op: .8 * endP});
+    o += T(540, 1260, '@longpaycheck', {size: 40, fill: C.gold, anchor: 'middle', weight: 800, op: endP});
+  }
+  document.getElementById('over').innerHTML = o;
+}
+</script></body></html>'''
+
+def build_sfx(V, out, dur):
+    n = int(dur * sfx.SR); bus = np.zeros(n + sfx.SR)
+    lib = {'whoosh': sfx.whoosh, 'pop': sfx.pop, 'paper': sfx.paper, 'tick': sfx.tick}
+    for c in V:
+        t, kind = c[0], c[1]
+        if kind == 'tick-train':
+            d = c[2]; k = 0.0; hits = []
+            while k < d * .85: hits.append(t + k); k += .045 + .11 * (k / d) ** 1.5
+            items = [(h, sfx.tick()) for h in hits]
+        else: items = [(t, lib[kind]())]
+        for h, s in items:
+            i = int(h * sfx.SR); bus[i:i + len(s)] += s[:len(bus) - i]
+    bus = np.clip(bus[:n], -1, 1); st = np.stack([bus, np.roll(bus, 12)], 1)
+    with wave.open(out, 'wb') as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(sfx.SR); w.writeframes((st * 32767).astype('<i2').tobytes())
+
+def vcues(scene):
+    js = open(scene).read(); i = js.index('const VCUES'); arr = js[i:].split('=', 1)[1].split(';')[0]
+    return json.loads(arr.replace("'", '"'))
+
+async def render_video(name, cfg, scene, out):
+    html = PAGE.replace('VSCENE', scene).replace('CFGJSON', json.dumps(cfg))
+    page = os.path.join(os.path.dirname(os.path.abspath(__file__)), f'_vshort_{name}.html'); open(page, 'w').write(html)
+    async with async_playwright() as p:
+        b = await p.chromium.launch(args=['--allow-file-access-from-files', '--font-render-hinting=none', '--enable-font-antialiasing', '--disable-lcd-text'])
+        pg = await b.new_page(viewport={'width': 1080, 'height': 1920}, device_scale_factor=DPR)
+        errs = []; pg.on('pageerror', lambda e: errs.append(str(e)))
+        await pg.goto('file://' + page); await pg.evaluate('document.fonts.ready'); await pg.evaluate('window.FONTS_READY || 0'); await pg.wait_for_timeout(300)
+        ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'image2pipe', '-framerate', str(FPS), '-i', '-',
+                               '-vf', 'scale=1080:1920:flags=lanczos,noise=c0s=4:c0f=t+u,vignette=angle=0.22',
+                               '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+        for i in range(int(round(cfg['dur'] * FPS))):
+            await pg.evaluate(f'frame({i / FPS})')
+            ff.stdin.write(await pg.screenshot(type='jpeg', quality=93))
+            if i == 0 and errs: print(name, 'PAGE ERRORS', errs, flush=True)
+        ff.stdin.close(); ff.wait(); await b.close()
+
+async def main(name):
+    V = VSHORTS[name]; E = shorts.EP[V['ep']]
+    shorts.SHORTS['_v'] = dict(ep=V['ep'], cuts=V.get('cuts') or [V['cut']], hook=V['hook']); shorts.TAIL = V.get('tail', TAIL)
+    cfg, cuts, E = shorts.build('_v'); cfg['loop'] = bool(V.get('loop'))
+    os.makedirs('/home/claude/shorts', exist_ok=True)
+    base = f'/home/claude/shorts/LP-{name}-vertical'
+    shorts.build_audio(name, cfg, cuts, E, base + '_vo.wav')
+    build_sfx(vcues(V['scene']), base + '_sfx.wav', cfg['dur'])
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', base + '_vo.wav', '-i', base + '_sfx.wav', '-filter_complex',
+                    '[0][1]amix=inputs=2:normalize=0:duration=first[a]', '-map', '[a]', base + '.wav'], check=True)
+    await render_video(name, cfg, V['scene'], base + '_v.mp4')
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', base + '_v.mp4', '-i', base + '.wav', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',
+                    '-shortest', '-movflags', '+faststart', base + '.mp4'], check=True)
+    print(name, 'done', cfg['dur'], flush=True)
+
+if __name__ == '__main__': asyncio.run(main(sys.argv[1]))
