@@ -1,0 +1,58 @@
+TITLE
+The Widow’s Penalty: One Check Stops, the Tax Bill Goes Up 4× ($19,556 a Year)
+
+DESCRIPTION
+Two Social Security checks come into the house. One of them stops. And the federal tax bill on what’s left goes up more than four times. Run on an ordinary couple with 2027 figures, the same house keeps $19,556 a year less.
+
+What’s in this episode:
+0:00 The number: $19,556 a year less, same house
+0:31 What you’ll know by the end
+0:55 One · The check that stops (the survivor gets the larger of the two; no benefit for the month of death; the $255 death payment, capped since 1954)
+2:15 Two · The tax column (married vs single: $48,600 vs $24,700 before the first dollar of tax; the 12% bracket; the Social Security lines from 1983 and 1993)
+3:34 The couple’s return: $802 · The survivor’s return: $3,558
+4:57 One honest offset: one Part B premium
+5:10 Three · The fine print (the IRA rolls over; the Medicare surcharge line is cut in half)
+5:52 How to check yours
+
+The worked example (federal tax only, 2027 figures): his check $2,800 a month, hers $1,400, IRA withdrawals $36,000 a year. Couple: $50,400 Social Security + $36,000 IRA, $20,620 of benefits taxable, $56,620 income, deductions $48,600 ($33,200 + $1,700 × 2 + $6,000 × 2), taxable income $8,020, tax $802. Survivor: $33,600 + $36,000, $20,480 taxable benefits, $56,480 income, deductions $24,700 ($16,600 + $2,100 + $6,000), taxable income $31,780, tax $3,558. After federal tax: $85,598 vs $66,042. One Part B premium stops: $209.40 × 12 = $2,513 back.
+
+Sources
+• SSA, survivor benefits (the survivor receives the larger of the two amounts; $255 lump-sum death payment): ssa.gov/survivor/amount and SSA publication 05-10084
+• SSA / USA.gov: no Social Security benefit is payable for the month of death
+• SSA history: the $255 lump-sum cap dates from 1954
+• SSA Office of the Chief Actuary: Social Security taxation thresholds set by the 1983 and 1993 laws ($25,000 / $34,000 single; $32,000 / $44,000 joint)
+• IRS IR-2026-133 / Rev. Proc. 2026-35: 2027 standard deduction $33,200 joint, $16,600 single; additional amount for age 65: $1,700 (married) / $2,100 (unmarried); 12% bracket to $104,050 joint, $52,025 single
+• IRS: senior deduction, $6,000 per person age 65+, 2025–2028, phases out above $75,000 single / $150,000 joint
+• IRS Publication 501: joint return in the year of death; qualifying surviving spouse status needs a dependent child
+• CMS: 2027 Part B premium $209.40; first IRMAA line $224,000 joint / $112,000 single
+
+Educational only. Not financial, tax or legal advice. The couple is an example, not a real household; your numbers will differ, and state tax is not included. A fee-only fiduciary or a CPA can run your own return both ways. Narration uses a synthetic voice.
+
+Business: value@longpaycheck.com
+longpaycheck.com
+
+TAGS (14)
+widow's penalty, survivor social security, social security survivor benefits, surviving spouse taxes, filing single after spouse dies, retirement taxes 2027, social security taxation, standard deduction 2027, senior deduction 65, irmaa single filer, spousal ira rollover rmd, retirement income planning, social security when spouse dies, the long paycheck
+
+PLAYLIST: Run the Number
+END SCREEN: import from Ep16 (JIWI-lejkbY) + Subscribe; swap the video element to Ep16
+A/B/C thumbnails: media/ep17/test/ep17-A-navy.png, ep17-B-yellow.png, ep17-C-red.png
+CAPTIONS: media/ep17/LP-ep17-captions.srt
+SCHEDULE: Fri Dec 4, 2026, 6:00 AM PT · AI content: No · Altered content: No
+
+PINNED COMMENT (on the episode)
+The worked return, both ways, is in the description: married column $802, single column $3,558, same IRA withdrawal. Which number surprised you more, the check that stops or the tax bill?
+
+SHORTS (Metricool, noon PT)
+A · Facebook Thu Dec 3 noon → YouTube/Instagram/TikTok Fri Dec 4 noon
+  Caption: $19,556 a year less, in the same house. When one spouse dies, the smaller Social Security check stops and the survivor files single: half the deduction room, the same bills. Full episode Friday on The Long Paycheck. #retirement #socialsecurity #widowspenalty #Shorts
+B · Sat Dec 5 noon (all)
+  Caption: One check stops. Social Security pays the survivor the larger of the two checks, not both; the smaller one, $16,800 a year in this example, is gone. And the one-time death payment is still $255, a cap set in 1954. Full episode on The Long Paycheck. #socialsecurity #retirement #Shorts
+C · Sun Dec 6 noon (all)
+  Caption: Same income column, half the room. The year after a spouse dies, the survivor files single: $24,700 of deductions instead of $48,600, and the 12% bracket ends at $52,025 instead of $104,050. In this example the federal tax bill goes from $802 to $3,558. Full episode on The Long Paycheck. #taxes #retirement #Shorts
+PINNED COMMENT (each short, as the channel): Full episode, with the married and single returns run line by line: https://youtu.be/VIDEO_ID
+
+PIN (Pinterest, board Retirement Numbers, Sat Dec 5 10 AM)
+Title: The Widow’s Penalty: $19,556 a year less, same house
+Description: When one spouse dies, the smaller Social Security check stops and the survivor files single: half the deduction room, lower brackets, a federal tax bill more than four times bigger. The Long Paycheck runs it on an ordinary couple with 2027 figures, line by line. Educational only, not financial advice.
+Link: https://youtu.be/VIDEO_ID

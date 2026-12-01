@@ -42,21 +42,37 @@ def paper(d=.45):                   # paper slide for documents
     n = int(d * SR); x = bandnoise(n, 1800, 9000) * (0.6 + 0.4 * np.abs(np.sin(np.linspace(0, 18, n))))
     return norm(x * env(n, .08, .25), -33)
 
+def _K(src):
+    m = re.search(r'const K = \{(.*?)\};', src, re.S)
+    return {k: float(v) for k, v in re.findall(r'"(\w+)":\s*([0-9.]+)', m.group(1))} if m else {}
+def _ev(expr, K):
+    """evaluate a time expression: a number, K.name, 'name', or K.name +/- number"""
+    e = expr.strip().strip("'\"")
+    e = re.sub(r"K\.(\w+)", lambda m: str(K.get(m.group(1), 'nan')), e)
+    e = re.sub(r"^([A-Za-z_]\w*)$", lambda m: str(K.get(m.group(1), 'nan')), e)
+    try: v = float(eval(e, {'__builtins__': {}}, {}))
+    except Exception: return None
+    return None if v != v else v
 def cues(js, t0, t1):
-    src = open(js).read(); out = []
-    starts = [(float(m.group(1)), m.start()) for m in re.finditer(r'^(?:S|scene)\(\s*([0-9.]+)\s*,', src, re.M)]
+    src = open(js).read(); K = _K(src); out = []
+    starts = []
+    for m in re.finditer(r'^(?:S\d*|scene)\(\s*([^,]+),', src, re.M):
+        a = _ev(m.group(1), K)
+        if a is not None: starts.append((a, m.start()))
     for i, (a, pos) in enumerate(starts):
         body = src[pos: starts[i + 1][1] if i + 1 < len(starts) else len(src)]
         if a > 0.5: out.append((a - .12, 'whoosh'))
-        if re.search(r'\b(sob|page|check)\(', body): out.append((a + .15, 'paper'))
-    for m in re.finditer(r'countTo\(t,\s*([0-9.]+)\s*,\s*[0-9.]+\s*(?:,\s*([0-9.]+))?\)', src):
-        s = float(m.group(1)); d = float(m.group(2) or 1.2)
+        if re.search(r'\b(sob|page|check|benefitCheck|taxReturn|ruleCard)\(', body): out.append((a + .15, 'paper'))
+    for m in re.finditer(r'countTo\(t,\s*([^,]+),\s*[0-9.]+\s*(?:,\s*([0-9.]+))?\)', src):
+        s0 = _ev(m.group(1), K); d = float(m.group(2) or 1.2)
+        if s0 is None: continue
         k = 0.0
-        while k < d * .85:          # ticks slow down as the ease-out lands
-            out.append((s + k, 'tick')); k += .045 + .11 * (k / d) ** 1.5
-    for m in re.finditer(r'back\(P\(t,\s*([0-9.]+)', src):
-        out.append((float(m.group(1)) + .08, 'pop'))
-    return sorted(c for c in out if t0 <= c[0] < t1)
+        while k < d * .85:
+            out.append((s0 + k, 'tick')); k += .045 + .11 * (k / d) ** 1.5
+    for m in re.finditer(r'(?:back|stamp)\([^;]*?P\(t,\s*([^,)]+)', src):
+        s0 = _ev(m.group(1), K)
+        if s0 is not None: out.append((s0 + .08, 'pop'))
+    return sorted(set(c for c in out if t0 <= c[0] < t1))
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('js'); ap.add_argument('dur', type=float); ap.add_argument('out')

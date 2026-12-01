@@ -7,6 +7,10 @@ sys.path.insert(0, os.path.dirname(__file__))
 import shorts, sfx
 FPS = 60; DPR = 2; TAIL = 2.5
 VSHORTS = {
+ # Ep7+ rule: loop-seam shorts, no tagline end card, last card = first figure, narration ends ~0.3 s before the cut
+ 'ep17-A': dict(ep='ep17', scene='ep17A_v.js', cuts=[(7.92, 14.5), (0.0, 7.4), (15.2, 19.9)], hook=['$19,556 A YEAR LESS.', 'SAME HOUSE.'], tail=.5, loop=True),
+ 'ep17-B': dict(ep='ep17', scene='ep17B_v.js', cuts=[(93.36, 99.2), (85.36, 92.9), (110.7, 119.6)], hook=['ONE CHECK STOPS.', '$16,800 GONE.'], tail=.5, loop=True),
+ 'ep17-C': dict(ep='ep17', scene='ep17C_v.js', cuts=[(277.78, 279.8), (140.86, 148.9), (281.96, 292.9)], hook=['TAX BILL × 4.', 'HALF THE ROOM.'], tail=.5, loop=True),
  'ep3-B': dict(ep='ep3', scene='ep3B_v.js', cut=(283.7, 310.0), hook=['TWO CAPS.', 'ONE WINTER.']),
 }
 PAGE = '''<!doctype html><html><head><meta charset="utf-8"><style>
@@ -73,8 +77,13 @@ def build_sfx(V, out, dur):
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(sfx.SR); w.writeframes((st * 32767).astype('<i2').tobytes())
 
 def vcues(scene):
-    js = open(scene).read(); i = js.index('const VCUES'); arr = js[i:].split('=', 1)[1].split(';')[0]
-    return json.loads(arr.replace("'", '"'))
+    """evaluate VCUES in node (they may use K and L(...)); lib.js + kit.js + the scene file, with a stub window"""
+    HERE = os.path.dirname(os.path.abspath(__file__))
+    js = ("globalThis.window = globalThis; " + open(f'{HERE}/lib.js').read() + "\n" + open(f'{HERE}/kit.js').read() + "\n" + open(os.path.join(HERE, scene)).read()
+          + "\nconsole.log(JSON.stringify(VCUES));")
+    out = subprocess.run(['node', '-e', js], capture_output=True, text=True)
+    if out.returncode: raise SystemExit('VCUES eval failed: ' + out.stderr[-800:])
+    return json.loads(out.stdout.strip().splitlines()[-1])
 
 async def render_video(name, cfg, scene, out):
     html = PAGE.replace('VSCENE', scene).replace('CFGJSON', json.dumps(cfg))

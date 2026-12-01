@@ -88,7 +88,7 @@ function lowerThird(t, t0, text, dur = 5) {
   return R(96, 864, w, 81, {fill: C.navy, op: .95 * p}) + R(96, 864, 11, 81, {fill: C.gold, op: p}) + T(138, 918, text, {size: 36, ls: 1, op: p});
 }
 function charImg(name, x, y, w, h, op = 1) {
-  return `<image href="file:///home/claude/anim/character_${name}.png" x="${x}" y="${y}" width="${w}" height="${h}" opacity="${op}" preserveAspectRatio="xMidYMax meet"/>`;
+  return `<image href="character_${name}.png" x="${x}" y="${y}" width="${w}" height="${h}" opacity="${op}" preserveAspectRatio="xMidYMax meet"/>`;
 }
 // statement mock: columns [[label, value, highlight]]
 function statement(t, t0, title, cols) {

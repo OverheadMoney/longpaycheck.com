@@ -6,6 +6,8 @@ import sys, json, subprocess, asyncio, os
 from playwright.async_api import async_playwright
 FPS = 60; TAIL = 2.5; DPR = 1.5
 EP = {
+ 'ep17': dict(scenes='ep17b.js', words='/home/claude/ep17/words.json', mix='/home/claude/ep17/audio/LP-ep17-mix.wav',
+             bed='/home/claude/ep17/audio/bed.wav', title='The Widow’s Penalty: One Check Stops, the Tax Bill Goes Up 4×', bedstart=30.92),
  'ep1': dict(scenes='ep1.js', words='/home/claude/ep01/words.json', mix='/home/claude/ep01/music/LP-ep01-mix-v6.wav',
              bed='/home/claude/ep01/music/bed.wav', title='$500,000 at 62: What It Actually Pays You'),
  'ep3': dict(scenes='ep3.js', words='/home/claude/ep03/words.json', mix='/home/claude/ep03/music/LP-ep03-mix.wav',
@@ -143,7 +145,8 @@ def build_audio(name, cfg, cuts, E, out):
     bed_off = max(0.0, cuts[-1][1] - E.get('bedstart', 20.0 if 'ep01' in E['mix'] else 16.26))
     fl += ['-ss', f'{bed_off:.3f}', '-t', f'{TAIL + 0.5:.2f}', '-i', E['bed']]
     k = len(cuts)
-    parts.append(f'[{k}]volume=2.2dB,afade=t=in:d=0.3,afade=t=out:st={TAIL - 1.0:.2f}:d=1.0,atrim=0:{TAIL:.2f}[p{k}]')
+    fo = min(1.0, TAIL * .8)
+    parts.append(f'[{k}]volume=2.2dB,afade=t=in:d=0.2,afade=t=out:st={TAIL - fo:.2f}:d={fo:.2f},atrim=0:{TAIL:.2f}[p{k}]')
     chain = ''.join(f'[p{i}]' for i in range(k + 1)) + f'concat=n={k + 1}:v=0:a=1,aresample=48000[o]'
     subprocess.run(['ffmpeg', '-y', '-v', 'error', *fl, '-filter_complex', ';'.join(parts) + ';' + chain,
                     '-map', '[o]', '-ac', '2', '-c:a', 'pcm_s16le', out], check=True)

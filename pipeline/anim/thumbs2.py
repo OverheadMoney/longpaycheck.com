@@ -101,7 +101,20 @@ def C_ep4():
     s += R(60, 480, w2, 150, NAVY, 8, 'filter="url(#sh)"') + T(90, 585, 'MEDICARE', 82, WHITE) + T(60 + w2 - 24, 585, '+67%', 82, GOLD, anchor='end')
     return s
 
+def C_ep17():
+    # two tax bills to scale: the couple $802 vs the survivor $3,558 (2027, federal)
+    s = R(0, 0, 1280, 720, RED)
+    s += T(60, 200, 'ONE CHECK STOPS.', 170, WHITE, ls=-2, fit=1160, extra='filter="url(#sh)"')
+    full = 1100; w1, w2 = full * 802 / 3558, full
+    s += R(60, 280, w1, 150, GOLD, 8, 'filter="url(#sh)"') + T(90, 385, 'TAX', 82, INK) + T(60 + w1 + 30, 385, '$802', 82, WHITE)
+    s += R(60, 470, w2, 150, NAVY, 8, 'filter="url(#sh)"') + T(90, 575, 'TAX · ALONE', 82, WHITE) + T(60 + w2 - 24, 575, '$3,558', 82, GOLD, anchor='end')
+    s += T(60, 690, 'SAME HOUSE. SAME BILLS.', 60, CREAM)
+    return s
+
 THUMBS = {
+    'ep17-A-navy':   lambda: A('ep17', 'ONE CHECK STOPS.', 'TAX BILL × 4.', dx=140, size1=180),
+    'ep17-B-yellow': lambda: B('ep17', 'ONE CHECK', 'STOPS. TAX × 4.', dx=200, size1=210),
+    'ep17-C-red':    C_ep17,
     'ep01-A-navy':   lambda: A('ep01', '$500K.', 'AT 62.', dx=60),
     'ep01-B-yellow': lambda: B('ep01', '$500K', 'AT 62.', dx=90),
     'ep01-C-red':    C_ep1,
