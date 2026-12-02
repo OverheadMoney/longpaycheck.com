@@ -1,0 +1,727 @@
+1
+00:00:00,000 --> 00:00:01,980
+Zero percent isn't zero.
+
+2
+00:00:02,760 --> 00:00:05,110
+Here's a retired couple paying no federal tax
+
+3
+00:00:05,160 --> 00:00:05,960
+at all.
+
+4
+00:00:06,060 --> 00:00:07,910
+They sell twenty thousand dollars of stock
+
+5
+00:00:07,960 --> 00:00:10,300
+gains inside the zero percent bracket,
+
+6
+00:00:10,580 --> 00:00:13,310
+the one the IRS says is tax-free… and their
+
+7
+00:00:13,360 --> 00:00:15,820
+tax bill goes from nothing to one thousand,
+
+8
+00:00:15,870 --> 00:00:16,670
+thirty-five dollars.
+
+9
+00:00:17,460 --> 00:00:18,360
+Not on the gain.
+
+10
+00:00:18,840 --> 00:00:20,800
+The gain really is taxed at zero.
+
+11
+00:00:21,280 --> 00:00:23,420
+The bill comes from somewhere else on the return,
+
+12
+00:00:23,640 --> 00:00:25,820
+and almost nobody looks there before they sell.
+
+13
+00:00:26,360 --> 00:00:27,900
+December is when people do this.
+
+14
+00:00:28,280 --> 00:00:30,160
+The brokerage statement says you have a gain,
+
+15
+00:00:30,540 --> 00:00:33,170
+someone says "the zero percent bracket," and
+
+16
+00:00:33,220 --> 00:00:35,240
+the sale goes in before the thirty-first.
+
+17
+00:00:35,560 --> 00:00:37,870
+So let's read what the IRS actually says,
+
+18
+00:00:37,920 --> 00:00:40,380
+and run it on an ordinary couple with twenty
+
+19
+00:00:40,430 --> 00:00:41,320
+twenty-seven numbers.
+
+20
+00:00:41,880 --> 00:00:43,960
+By the end of this, you'll know three things:
+
+21
+00:00:44,380 --> 00:00:46,000
+where the zero percent line sits,
+
+22
+00:00:46,280 --> 00:00:48,740
+why the first dollars of gain cost the most,
+
+23
+00:00:48,980 --> 00:00:51,220
+and how much room this couple really has.
+
+24
+00:00:51,940 --> 00:00:52,840
+Educational only.
+
+25
+00:00:53,200 --> 00:00:55,560
+Not financial, tax or legal advice.
+
+26
+00:00:56,140 --> 00:00:57,690
+The figures are straight from the IRS,
+
+27
+00:00:57,740 --> 00:00:59,580
+and the arithmetic is out loud.
+
+28
+00:01:00,940 --> 00:01:01,490
+One.
+
+29
+00:01:01,540 --> 00:01:02,340
+The line.
+
+30
+00:01:03,000 --> 00:01:05,590
+Long-term capital gains, meaning stock or funds
+
+31
+00:01:05,640 --> 00:01:07,650
+you've held more than a year, get their own
+
+32
+00:01:07,700 --> 00:01:08,500
+tax rates.
+
+33
+00:01:09,240 --> 00:01:11,100
+Zero, fifteen, or twenty percent.
+
+34
+00:01:11,520 --> 00:01:13,940
+Which one you pay depends on your taxable income,
+
+35
+00:01:14,180 --> 00:01:16,050
+with the gain stacked on top of everything
+
+36
+00:01:16,100 --> 00:01:16,900
+else.
+
+37
+00:01:16,960 --> 00:01:19,580
+For twenty twenty-seven, the IRS set the zero
+
+38
+00:01:19,630 --> 00:01:21,480
+percent line at one hundred two thousand,
+
+39
+00:01:21,530 --> 00:01:24,110
+one hundred dollars of taxable income for a
+
+40
+00:01:24,160 --> 00:01:25,340
+couple filing jointly.
+
+41
+00:01:26,160 --> 00:01:28,240
+Fifty-one thousand, fifty for a single filer.
+
+42
+00:01:28,740 --> 00:01:30,260
+Taxable income, not gross.
+
+43
+00:01:30,860 --> 00:01:32,360
+That's after the standard deduction,
+
+44
+00:01:32,680 --> 00:01:34,620
+which for this couple, both over sixty-five,
+
+45
+00:01:35,200 --> 00:01:37,100
+is forty-eight thousand, six hundred:
+
+46
+00:01:37,150 --> 00:01:38,870
+thirty-three thousand, two hundred,
+
+47
+00:01:38,920 --> 00:01:41,080
+plus seventeen hundred each for age,
+
+48
+00:01:41,520 --> 00:01:43,610
+plus the six thousand dollar senior deduction
+
+49
+00:01:43,660 --> 00:01:44,410
+each.
+
+50
+00:01:44,460 --> 00:01:47,010
+So on paper, a couple can have over one hundred
+
+51
+00:01:47,060 --> 00:01:49,020
+fifty thousand dollars come through the door,
+
+52
+00:01:49,300 --> 00:01:51,470
+and the gains inside that are taxed at zero.
+
+53
+00:01:51,520 --> 00:01:53,640
+That part of the brochure is right.
+
+54
+00:01:55,180 --> 00:01:55,710
+Two.
+
+55
+00:01:55,760 --> 00:01:56,560
+Run it.
+
+56
+00:01:56,820 --> 00:01:57,620
+Here's the couple.
+
+57
+00:01:58,320 --> 00:02:00,490
+Social Security, forty-two thousand a year
+
+58
+00:02:00,540 --> 00:02:01,340
+between them.
+
+59
+00:02:01,620 --> 00:02:03,480
+Thirty thousand a year out of an IRA.
+
+60
+00:02:04,000 --> 00:02:05,950
+And a brokerage account with stock they bought
+
+61
+00:02:06,000 --> 00:02:07,880
+years ago, sitting on a gain.
+
+62
+00:02:08,460 --> 00:02:09,680
+Start with no sale.
+
+63
+00:02:10,380 --> 00:02:12,930
+The IRS decides how much of their Social Security
+
+64
+00:02:12,980 --> 00:02:15,990
+is taxable by adding the IRA money to half
+
+65
+00:02:16,040 --> 00:02:18,860
+the benefits: thirty thousand plus twenty-one
+
+66
+00:02:18,910 --> 00:02:20,880
+thousand, fifty-one thousand.
+
+67
+00:02:21,300 --> 00:02:23,120
+Over the forty-four thousand dollar line,
+
+68
+00:02:23,600 --> 00:02:26,010
+so eleven thousand, nine hundred fifty of their
+
+69
+00:02:26,060 --> 00:02:27,380
+benefits count as income.
+
+70
+00:02:28,020 --> 00:02:29,680
+Total income, forty-one thousand,
+
+71
+00:02:29,730 --> 00:02:30,740
+nine hundred fifty.
+
+72
+00:02:31,680 --> 00:02:32,480
+Deductions,
+
+73
+00:02:32,720 --> 00:02:33,960
+forty-eight thousand, six hundred.
+
+74
+00:02:34,860 --> 00:02:36,380
+Taxable income: zero.
+
+75
+00:02:37,260 --> 00:02:38,560
+Federal tax: zero.
+
+76
+00:02:39,300 --> 00:02:41,540
+Now they sell twenty thousand dollars of gain.
+
+77
+00:02:42,020 --> 00:02:44,670
+The gain is long-term, and their taxable income
+
+78
+00:02:44,720 --> 00:02:47,410
+is nowhere near the line, so the gain itself
+
+79
+00:02:47,460 --> 00:02:49,350
+is taxed at zero percent.
+
+80
+00:02:49,400 --> 00:02:50,200
+True.
+
+81
+00:02:50,420 --> 00:02:52,630
+But that same twenty thousand goes into the
+
+82
+00:02:52,680 --> 00:02:54,300
+Social Security formula too.
+
+83
+00:02:54,900 --> 00:02:57,660
+Seventy-one thousand now, instead of fifty-one.
+
+84
+00:02:57,780 --> 00:02:59,530
+And the share of their benefits that counts
+
+85
+00:02:59,580 --> 00:03:01,410
+as income jumps from eleven thousand,
+
+86
+00:03:01,460 --> 00:03:03,840
+nine hundred fifty to twenty-eight thousand,
+
+87
+00:03:03,890 --> 00:03:05,170
+nine hundred fifty.
+
+88
+00:03:05,220 --> 00:03:07,860
+Seventeen thousand dollars of Social Security,
+
+89
+00:03:08,140 --> 00:03:10,490
+pulled onto the return by a sale that was supposed
+
+90
+00:03:10,540 --> 00:03:11,340
+to be free.
+
+91
+00:03:12,200 --> 00:03:13,350
+Income is now seventy-eight thousand,
+
+92
+00:03:13,400 --> 00:03:14,560
+nine hundred fifty.
+
+93
+00:03:15,120 --> 00:03:16,120
+Minus the deductions.
+
+94
+00:03:16,740 --> 00:03:18,970
+Thirty thousand, three hundred fifty of taxable
+
+95
+00:03:19,020 --> 00:03:19,820
+income.
+
+96
+00:03:19,960 --> 00:03:21,550
+Twenty thousand of it is the gain,
+
+97
+00:03:21,600 --> 00:03:22,440
+at zero.
+
+98
+00:03:22,940 --> 00:03:24,610
+The other ten thousand, three hundred fifty
+
+99
+00:03:24,660 --> 00:03:27,300
+is ordinary income, at ten percent.
+
+100
+00:03:27,350 --> 00:03:28,880
+One thousand, thirty-five dollars.
+
+101
+00:03:29,900 --> 00:03:30,980
+That's the torpedo.
+
+102
+00:03:31,560 --> 00:03:34,690
+A zero percent sale, taxed at about five percent,
+
+103
+00:03:34,740 --> 00:03:35,850
+through the back door.
+
+104
+00:03:35,900 --> 00:03:37,600
+Now here's the turn.
+
+105
+00:03:38,360 --> 00:03:39,720
+Sell forty thousand instead.
+
+106
+00:03:40,340 --> 00:03:42,420
+The Social Security formula tops out:
+
+107
+00:03:42,840 --> 00:03:44,950
+eighty-five percent of benefits is the most
+
+108
+00:03:45,000 --> 00:03:47,340
+that can ever be taxed, and they're there.
+
+109
+00:03:48,260 --> 00:03:49,560
+Thirty-five thousand, seven hundred.
+
+110
+00:03:50,320 --> 00:03:51,120
+Tax:
+
+111
+00:03:51,240 --> 00:03:52,080
+one thousand, seven hundred ten.
+
+112
+00:03:52,900 --> 00:03:55,190
+And from this point, every extra dollar of
+
+113
+00:03:55,240 --> 00:03:56,460
+gain costs nothing.
+
+114
+00:03:56,940 --> 00:03:58,990
+The Social Security line can't go higher,
+
+115
+00:03:59,040 --> 00:04:01,350
+and the gain is still under the zero percent
+
+116
+00:04:01,400 --> 00:04:02,200
+line.
+
+117
+00:04:02,540 --> 00:04:03,460
+Sixty thousand of gains:
+
+118
+00:04:04,100 --> 00:04:05,860
+one thousand, seven hundred ten.
+
+119
+00:04:05,910 --> 00:04:08,030
+Eighty thousand: one thousand, seven hundred
+
+120
+00:04:08,080 --> 00:04:08,880
+ten.
+
+121
+00:04:09,300 --> 00:04:11,450
+The room runs out at eighty-five thousand dollars
+
+122
+00:04:11,500 --> 00:04:14,550
+of gain, when taxable income touches one hundred
+
+123
+00:04:14,600 --> 00:04:15,760
+two thousand, one hundred.
+
+124
+00:04:16,280 --> 00:04:18,680
+The next dollar is taxed at fifteen percent.
+
+125
+00:04:19,100 --> 00:04:20,990
+So the shape is backwards from what people
+
+126
+00:04:21,040 --> 00:04:21,490
+expect.
+
+127
+00:04:21,540 --> 00:04:24,470
+The first twenty thousand of gain costs a thousand
+
+128
+00:04:24,520 --> 00:04:25,270
+dollars.
+
+129
+00:04:25,320 --> 00:04:28,070
+The next sixty-five thousand costs six hundred
+
+130
+00:04:28,120 --> 00:04:28,920
+seventy-five.
+
+131
+00:04:29,340 --> 00:04:31,640
+The expensive dollars are the first ones.
+
+132
+00:04:33,240 --> 00:04:33,870
+Three.
+
+133
+00:04:33,920 --> 00:04:34,760
+The fine print.
+
+134
+00:04:35,720 --> 00:04:36,660
+First, the date.
+
+135
+00:04:37,320 --> 00:04:39,550
+A stock sale counts in the year of the trade
+
+136
+00:04:39,600 --> 00:04:41,660
+date, not the day the money settles.
+
+137
+00:04:42,320 --> 00:04:44,960
+A trade on December thirty-first is a twenty
+
+138
+00:04:45,010 --> 00:04:45,980
+twenty-seven sale.
+
+139
+00:04:46,780 --> 00:04:48,710
+Second, you can buy it right back.
+
+140
+00:04:48,760 --> 00:04:51,880
+The wash-sale rule only applies to losses.
+
+141
+00:04:52,780 --> 00:04:55,030
+Sell a stock at a gain inside the zero percent
+
+142
+00:04:55,080 --> 00:04:57,870
+bracket and buy the same shares the same afternoon,
+
+143
+00:04:57,920 --> 00:05:00,590
+and you've reset your cost basis to today's
+
+144
+00:05:00,640 --> 00:05:02,020
+price at the zero rate.
+
+145
+00:05:02,420 --> 00:05:04,900
+That's the move the bracket was built for.
+
+146
+00:05:05,440 --> 00:05:07,040
+Third, the number travels.
+
+147
+00:05:07,720 --> 00:05:09,990
+The gain raises your adjusted gross income,
+
+148
+00:05:10,040 --> 00:05:12,510
+and Medicare reads that line two years later
+
+149
+00:05:12,560 --> 00:05:14,100
+for the Part B surcharge.
+
+150
+00:05:14,620 --> 00:05:16,960
+This couple lands at one hundred fifty thousand,
+
+151
+00:05:17,180 --> 00:05:19,010
+well under the two hundred twenty-four thousand
+
+152
+00:05:19,060 --> 00:05:19,860
+dollar line.
+
+153
+00:05:20,380 --> 00:05:22,540
+A bigger sale, or a single filer,
+
+154
+00:05:22,820 --> 00:05:24,700
+with a line of one hundred twelve thousand,
+
+155
+00:05:24,840 --> 00:05:25,640
+can cross it.
+
+156
+00:05:26,060 --> 00:05:28,100
+And state tax is on top of all of this;
+
+157
+00:05:28,600 --> 00:05:30,800
+most states don't have a zero percent bracket.
+
+158
+00:05:31,560 --> 00:05:32,830
+How to check yours.
+
+159
+00:05:32,880 --> 00:05:34,360
+Take last year's return.
+
+160
+00:05:35,040 --> 00:05:37,160
+Find taxable income, line fifteen.
+
+161
+00:05:37,800 --> 00:05:40,040
+The gap between that number and one hundred
+
+162
+00:05:40,090 --> 00:05:42,600
+two thousand, one hundred, or fifty-one thousand,
+
+163
+00:05:42,650 --> 00:05:45,280
+fifty if you're single, is your gross room.
+
+164
+00:05:45,920 --> 00:05:48,240
+Then look at line six a and six b,
+
+165
+00:05:48,780 --> 00:05:50,780
+Social Security total and taxable.
+
+166
+00:05:51,360 --> 00:05:53,690
+If six b is less than eighty-five percent of
+
+167
+00:05:53,740 --> 00:05:56,430
+six a, your first dollars of gain will pull
+
+168
+00:05:56,480 --> 00:05:57,280
+more of it in.
+
+169
+00:05:57,720 --> 00:06:00,910
+A fee-only fiduciary or a CPA can run the sale
+
+170
+00:06:00,960 --> 00:06:03,600
+both ways, before December thirty-first,
+
+171
+00:06:03,680 --> 00:06:04,760
+with your state on top.
+
+172
+00:06:05,400 --> 00:06:06,170
+That's the pattern.
+
+173
+00:06:06,220 --> 00:06:08,510
+The zero percent bracket is real,
+
+174
+00:06:08,560 --> 00:06:09,660
+and it's generous:
+
+175
+00:06:10,320 --> 00:06:12,360
+eighty-five thousand dollars of gains for seventeen
+
+176
+00:06:12,410 --> 00:06:13,880
+hundred dollars of tax.
+
+177
+00:06:14,420 --> 00:06:16,290
+But the first dollars through it are the ones
+
+178
+00:06:16,340 --> 00:06:18,770
+that cost you, and the last dollars are the
+
+179
+00:06:18,820 --> 00:06:19,620
+ones that are free.
+
+180
+00:06:20,400 --> 00:06:22,320
+New numbers every Tuesday and Friday.
+
+181
+00:06:23,340 --> 00:06:25,080
+Subscribe, so the next one finds you.
+
+182
+00:06:26,360 --> 00:06:28,440
+Will your money last as long as you do?
