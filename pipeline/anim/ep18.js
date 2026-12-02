@@ -101,7 +101,7 @@ scene(0, K.premise - .2, (lt, t) => {
   const ck = ease(P(t, K.open, .7));
   s += shadow(1420, 790, 320, 18, .45 * ck);
   s += G(contract({rows: [['Guaranteed minimum value', '', 0], ['Index crediting · annual cap', '7%', 0], ['Participation rate', '100%', 0], ['Surrender charge period', '10 yrs', 0]], filler: 3}), {x: 1100, y: 330 + 60 * (1 - ck), r: 2, op: ck});
-  s += stamp(1420, 420, 'NEVER LOSES MONEY', ease(P(t, K.open + .3, .6)), {fill: '#1E6B4E', size: 40, w: 520, r: -7});
+  s += stamp(1420, 280, 'NEVER LOSES MONEY', ease(P(t, K.open + .3, .6)), {fill: '#1E6B4E', size: 40, w: 520, r: -7});
   s += G(`<path d="M-26 0 L-8 18 L28 -22" stroke="#7CD9A5" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`, {x: 1720, y: 300, s: ease(P(t, K.true, .4)), op: ease(P(t, K.true, .4))});
   s += T(1720, 350, 'true', {size: 26, ls: 4, fill: '#7CD9A5', anchor: 'middle', weight: 900, op: ease(P(t, K.true + .3, .4))});
   // the three nevers
@@ -177,7 +177,7 @@ scene(K.notmarket - .2, K.runit - .2, (lt, t) => {
   s += grade(.2) + dim(.25, {inner: .4});
   return s;
 }, .4);
-source(K.cap, K.runit - .3, 'Source: SEC Office of Investor Education, Updated Investor Bulletin: Indexed Annuities (cap, participation rate, spread examples; dividends excluded; features may be changed periodically)');
+source(K.cap, K.runit - .3, 'Source: SEC Investor Bulletin, Indexed Annuities: cap, participation and spread examples; dividends excluded; the cap may be changed periodically');
 
 // ================= THE RUN =================
 scene(K.runit - .2, K.check1 - .2, (lt, t) => {
@@ -255,7 +255,7 @@ scene(K.schedule - .2, K.check2 - .2, (lt, t) => {
   s += grade(.2) + dim(.25, {inner: .4});
   return s;
 }, .4);
-source(K.sixten, K.check2 - .3, 'Sources: SEC investor bulletin (surrender period typically 6–10 years; 10% federal tax penalty before 59½); NAIC Annuity Buyer’s Guide (FIA surrender periods typically 7–10 years; free withdrawals e.g. up to 10% a year). Schedule shown is an example.');
+source(K.sixten, K.check2 - .3, 'Sources: SEC bulletin (surrender period 6–10 yrs; 10% IRS penalty before 59½); NAIC guide (FIA 7–10 yrs; ~10%/yr free). Schedule shown is an example.');
 S18('check2', 's3', (lt, t) => {
   let s = kicker(200, 170, 'How to check yours', ease(P(t, K.check2, .4)));
   s += G(schedTable(P(t, K.check2, .6), 3, {hk: P(t, K.findyear, .5)}), {x: 200, y: 250, s: .9});
@@ -307,7 +307,7 @@ scene(K.pattern - .2, K.subscribe - .2, (lt, t) => {
   s += kicker(200, 130, 'The pattern', pk);
   s += shadow(1420, 790, 320, 18, .45 * pk);
   s += G(contract({rows: [['Guaranteed minimum value', '', 0], ['Index crediting · annual cap', '7%', 0], ['Participation rate', '100%', 0], ['Surrender charge period', '10 yrs', 0]], filler: 3}), {x: 1100, y: 330, r: 2, op: pk});
-  s += stamp(1420, 420, 'NEVER LOSES MONEY', pk, {fill: '#1E6B4E', size: 40, w: 520, r: -7});
+  s += stamp(1420, 280, 'NEVER LOSES MONEY', pk, {fill: '#1E6B4E', size: 40, w: 520, r: -7});
   s += T(200, 300, 'never loses money', {size: 40, fill: '#7CD9A5', weight: 900, op: pk}) + T(620, 300, '· true', {size: 40, fill: C.cream, weight: 800, op: pk});
   [['never sees the dividend', K.never2nd], ['never clears the cap', K.never2nd + .9], ['never leaves early for free', K.never2nd + 1.8]].forEach(([tx, ts], i) => {
     const e = ease(P(t, ts, .45));
