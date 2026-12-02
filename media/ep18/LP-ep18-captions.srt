@@ -1,0 +1,747 @@
+1
+00:00:00,000 --> 00:00:01,280
+It never loses money.
+
+2
+00:00:01,680 --> 00:00:02,660
+That line is true.
+
+3
+00:00:03,380 --> 00:00:05,380
+Here's what the contract also never does.
+
+4
+00:00:05,920 --> 00:00:07,380
+It never pays you the dividend.
+
+5
+00:00:07,960 --> 00:00:09,980
+It never pays you the part above the cap.
+
+6
+00:00:10,500 --> 00:00:12,460
+And if you need your money back in year two,
+
+7
+00:00:13,000 --> 00:00:14,710
+seventeen thousand, one hundred twenty dollars
+
+8
+00:00:14,760 --> 00:00:17,000
+of it stays with the insurance company.
+
+9
+00:00:18,220 --> 00:00:20,670
+Two hundred thousand dollars into a fixed index
+
+10
+00:00:20,720 --> 00:00:21,520
+annuity.
+
+11
+00:00:21,680 --> 00:00:23,140
+The kind sold at the steak dinner:
+
+12
+00:00:23,540 --> 00:00:24,440
+the market's upside,
+
+13
+00:00:25,060 --> 00:00:25,860
+none of the downside.
+
+14
+00:00:26,420 --> 00:00:28,370
+I'm going to read the pages of that contract
+
+15
+00:00:28,420 --> 00:00:30,240
+that decide what you actually get,
+
+16
+00:00:30,620 --> 00:00:32,320
+and run three ordinary years.
+
+17
+00:00:32,780 --> 00:00:34,910
+By the end of this, you'll know the three lines
+
+18
+00:00:34,960 --> 00:00:37,500
+that do the work: the cap, the dividend,
+
+19
+00:00:37,940 --> 00:00:39,080
+and the surrender schedule.
+
+20
+00:00:40,240 --> 00:00:41,030
+Educational only.
+
+21
+00:00:41,080 --> 00:00:43,360
+Not financial, tax or legal advice.
+
+22
+00:00:43,940 --> 00:00:46,750
+Every term here comes from the SEC's and FINRA's
+
+23
+00:00:46,800 --> 00:00:48,760
+own bulletins on indexed annuities,
+
+24
+00:00:49,040 --> 00:00:50,880
+and the arithmetic is done out loud.
+
+25
+00:00:51,900 --> 00:00:52,590
+One.
+
+26
+00:00:52,640 --> 00:00:53,440
+What you keep.
+
+27
+00:00:54,220 --> 00:00:56,190
+An index annuity doesn't put your money in
+
+28
+00:00:56,240 --> 00:00:57,040
+the stock market.
+
+29
+00:00:57,340 --> 00:00:58,820
+The insurance company keeps it,
+
+30
+00:00:59,060 --> 00:01:01,270
+and credits you interest based on how an index
+
+31
+00:01:01,320 --> 00:01:02,110
+moved.
+
+32
+00:01:02,160 --> 00:01:04,410
+How much of the move you get is set by three
+
+33
+00:01:04,460 --> 00:01:06,320
+dials, all on page one.
+
+34
+00:01:07,060 --> 00:01:07,860
+The cap.
+
+35
+00:01:08,080 --> 00:01:10,520
+A ceiling on what any one year can earn.
+
+36
+00:01:11,000 --> 00:01:13,940
+The SEC's own example: a seven percent cap,
+
+37
+00:01:14,340 --> 00:01:16,680
+the index rises twelve, you get seven.
+
+38
+00:01:17,260 --> 00:01:18,580
+The participation rate.
+
+39
+00:01:19,020 --> 00:01:20,660
+The share of the gain you're credited.
+
+40
+00:01:21,280 --> 00:01:22,760
+Seventy-five percent participation,
+
+41
+00:01:23,300 --> 00:01:25,510
+index up ten, you get seven and a half.
+
+42
+00:01:25,560 --> 00:01:26,900
+The spread.
+
+43
+00:01:27,400 --> 00:01:29,860
+A slice taken off the top before you see it.
+
+44
+00:01:30,040 --> 00:01:32,500
+A three percent spread, index up nine,
+
+45
+00:01:32,800 --> 00:01:33,600
+you get six.
+
+46
+00:01:34,160 --> 00:01:35,840
+And here's the line most people miss:
+
+47
+00:01:36,380 --> 00:01:38,730
+the contract usually lets the company reset
+
+48
+00:01:38,780 --> 00:01:40,280
+those dials every year.
+
+49
+00:01:40,720 --> 00:01:42,930
+A seven percent cap when you sign can be a
+
+50
+00:01:42,980 --> 00:01:44,300
+four percent cap at renewal.
+
+51
+00:01:44,800 --> 00:01:46,620
+It's in the contract, and it's legal.
+
+52
+00:01:47,300 --> 00:01:49,330
+Then the fourth thing, which isn't a dial at
+
+53
+00:01:49,380 --> 00:01:50,010
+all.
+
+54
+00:01:50,060 --> 00:01:52,730
+The index these contracts track is almost always
+
+55
+00:01:52,780 --> 00:01:53,640
+a price index.
+
+56
+00:01:54,180 --> 00:01:55,640
+It counts the stocks going up.
+
+57
+00:01:56,040 --> 00:01:58,250
+It does not count the dividends those stocks
+
+58
+00:01:58,300 --> 00:01:59,100
+paid.
+
+59
+00:01:59,220 --> 00:02:02,150
+The SEC puts it plainly: a seven percent year
+
+60
+00:02:02,200 --> 00:02:04,290
+that includes two and a half percent of dividends
+
+61
+00:02:04,340 --> 00:02:06,800
+is treated as a four and a half percent year.
+
+62
+00:02:07,900 --> 00:02:09,440
+So let's run three years.
+
+63
+00:02:10,080 --> 00:02:10,980
+Two hundred thousand dollars.
+
+64
+00:02:11,680 --> 00:02:14,120
+A seven percent cap, full participation,
+
+65
+00:02:14,800 --> 00:02:15,600
+no spread.
+
+66
+00:02:15,880 --> 00:02:17,440
+The best version of the product.
+
+67
+00:02:18,380 --> 00:02:19,180
+Year one.
+
+68
+00:02:19,240 --> 00:02:21,310
+Say the index rises twelve percent.
+
+69
+00:02:21,360 --> 00:02:22,780
+The cap says seven.
+
+70
+00:02:23,220 --> 00:02:25,240
+You're credited fourteen thousand dollars.
+
+71
+00:02:25,290 --> 00:02:27,320
+Two hundred fourteen thousand.
+
+72
+00:02:27,680 --> 00:02:29,680
+The index itself: two hundred twenty-four.
+
+73
+00:02:30,800 --> 00:02:31,600
+Year two.
+
+74
+00:02:31,860 --> 00:02:33,910
+The index falls eighteen percent.
+
+75
+00:02:33,960 --> 00:02:35,720
+Here's where the promise is real.
+
+76
+00:02:36,240 --> 00:02:37,280
+You're credited zero.
+
+77
+00:02:37,800 --> 00:02:38,600
+Not negative.
+
+78
+00:02:39,140 --> 00:02:39,940
+Zero.
+
+79
+00:02:40,000 --> 00:02:41,840
+Still two hundred fourteen thousand.
+
+80
+00:02:42,240 --> 00:02:44,230
+The index: one hundred eighty-three thousand,
+
+81
+00:02:44,280 --> 00:02:45,100
+six hundred eighty.
+
+82
+00:02:45,860 --> 00:02:46,940
+Year three.
+
+83
+00:02:47,360 --> 00:02:49,580
+The index comes back, up twenty-six.
+
+84
+00:02:50,380 --> 00:02:51,000
+Cap says seven.
+
+85
+00:02:51,050 --> 00:02:52,390
+Two hundred twenty-eight thousand,
+
+86
+00:02:52,440 --> 00:02:53,480
+nine hundred eighty.
+
+87
+00:02:54,300 --> 00:02:56,540
+The index: two hundred thirty-one thousand,
+
+88
+00:02:56,590 --> 00:02:57,600
+four hundred thirty-seven.
+
+89
+00:02:58,640 --> 00:03:00,860
+Three years in, and they're almost even.
+
+90
+00:03:01,500 --> 00:03:03,340
+That's the honest case for the product.
+
+91
+00:03:03,780 --> 00:03:06,090
+In a choppy market, the floor does its job,
+
+92
+00:03:06,140 --> 00:03:07,940
+and you never had the sick year.
+
+93
+00:03:08,500 --> 00:03:10,700
+Now add the line the contract left out.
+
+94
+00:03:11,100 --> 00:03:13,660
+Those stocks paid dividends all three years.
+
+95
+00:03:14,200 --> 00:03:15,380
+Call it two and a half percent,
+
+96
+00:03:15,740 --> 00:03:16,940
+the SEC's own figure.
+
+97
+00:03:17,420 --> 00:03:19,480
+On two hundred thousand, that's about five
+
+98
+00:03:19,530 --> 00:03:20,330
+thousand a year.
+
+99
+00:03:20,920 --> 00:03:23,190
+Fifteen thousand dollars over the three years
+
+100
+00:03:23,240 --> 00:03:25,670
+that the index investor collected… and the
+
+101
+00:03:25,720 --> 00:03:26,960
+annuity never saw.
+
+102
+00:03:27,620 --> 00:03:29,950
+And if the company reset the cap to four percent
+
+103
+00:03:30,000 --> 00:03:32,360
+in year three, which the contract allows,
+
+104
+00:03:32,900 --> 00:03:34,270
+year three pays eight thousand,
+
+105
+00:03:34,320 --> 00:03:37,070
+five hundred sixty instead of fourteen thousand,
+
+106
+00:03:37,120 --> 00:03:38,100
+nine hundred eighty.
+
+107
+00:03:38,680 --> 00:03:41,500
+Six thousand dollars, gone in a renewal letter.
+
+108
+00:03:42,300 --> 00:03:43,100
+How to check yours.
+
+109
+00:03:43,800 --> 00:03:45,990
+Open the contract to the page headed Index
+
+110
+00:03:46,040 --> 00:03:48,240
+Crediting, or Interest Crediting.
+
+111
+00:03:48,560 --> 00:03:51,380
+Find three words: cap, participation,
+
+112
+00:03:51,880 --> 00:03:52,680
+spread.
+
+113
+00:03:52,880 --> 00:03:54,360
+Write down the number next to each.
+
+114
+00:03:54,840 --> 00:03:56,750
+Then find the sentence that says whether the
+
+115
+00:03:56,800 --> 00:03:58,840
+company can change them, and how often.
+
+116
+00:03:59,340 --> 00:04:01,550
+If the word is "annually," that's the number
+
+117
+00:04:01,600 --> 00:04:03,840
+you were sold, not the number you'll keep.
+
+118
+00:04:04,880 --> 00:04:05,410
+Two.
+
+119
+00:04:05,460 --> 00:04:06,440
+What you can't touch.
+
+120
+00:04:07,020 --> 00:04:08,120
+The surrender schedule.
+
+121
+00:04:08,720 --> 00:04:10,990
+The SEC says the surrender period typically
+
+122
+00:04:11,040 --> 00:04:13,910
+runs six to ten years; the state regulators
+
+123
+00:04:13,960 --> 00:04:16,300
+say seven to ten is common for this kind.
+
+124
+00:04:16,800 --> 00:04:19,150
+Say it's ten, and the charge starts at nine
+
+125
+00:04:19,200 --> 00:04:21,580
+percent and steps down one point a year.
+
+126
+00:04:22,140 --> 00:04:23,630
+Year two, eight percent.
+
+127
+00:04:23,680 --> 00:04:25,820
+Our two hundred fourteen thousand.
+
+128
+00:04:26,180 --> 00:04:27,720
+You need it back in year two.
+
+129
+00:04:28,240 --> 00:04:30,450
+Most contracts let you take ten percent a year
+
+130
+00:04:30,500 --> 00:04:32,910
+free, so twenty-one thousand, four hundred
+
+131
+00:04:32,960 --> 00:04:34,140
+could walk out clean.
+
+132
+00:04:34,940 --> 00:04:36,480
+Cash in the whole contract instead,
+
+133
+00:04:36,880 --> 00:04:38,900
+and eight percent of the balance stays behind.
+
+134
+00:04:39,420 --> 00:04:41,330
+Seventeen thousand, one hundred twenty dollars.
+
+135
+00:04:41,380 --> 00:04:43,480
+For wanting your own money.
+
+136
+00:04:43,760 --> 00:04:46,630
+Before fifty-nine and a half, the IRS adds
+
+137
+00:04:46,680 --> 00:04:48,360
+its own ten percent on the gains.
+
+138
+00:04:48,960 --> 00:04:51,180
+That's federal law, not the contract.
+
+139
+00:04:52,600 --> 00:04:54,910
+And many contracts credit nothing for the year
+
+140
+00:04:54,960 --> 00:04:57,020
+on money taken out before the anniversary.
+
+141
+00:04:57,880 --> 00:05:00,250
+Leave in month eleven, and you leave the eleven
+
+142
+00:05:00,300 --> 00:05:01,100
+months behind.
+
+143
+00:05:01,940 --> 00:05:02,760
+How to check yours.
+
+144
+00:05:03,600 --> 00:05:05,630
+The surrender schedule is a table on its own
+
+145
+00:05:05,680 --> 00:05:08,600
+page: ten rows, one percentage each.
+
+146
+00:05:09,260 --> 00:05:11,710
+Find the year you're in, then the free withdrawal
+
+147
+00:05:11,760 --> 00:05:12,560
+line.
+
+148
+00:05:12,720 --> 00:05:14,650
+Those two numbers are what it costs to change
+
+149
+00:05:14,700 --> 00:05:15,600
+your mind this year.
+
+150
+00:05:16,420 --> 00:05:17,170
+Three.
+
+151
+00:05:17,220 --> 00:05:18,020
+Who it's for.
+
+152
+00:05:18,560 --> 00:05:19,610
+Be fair to the thing.
+
+153
+00:05:19,660 --> 00:05:22,950
+A fixed index annuity is a fixed annuity with
+
+154
+00:05:23,000 --> 00:05:24,580
+a bonus formula on top.
+
+155
+00:05:25,420 --> 00:05:27,120
+State regulators require a floor:
+
+156
+00:05:27,980 --> 00:05:29,800
+FINRA describes a guaranteed minimum,
+
+157
+00:05:30,200 --> 00:05:32,660
+usually one to three percent, on at least eighty-seven
+
+158
+00:05:32,710 --> 00:05:34,840
+and a half percent of what you paid in.
+
+159
+00:05:35,360 --> 00:05:38,350
+So the worst case is a slow, small loss over
+
+160
+00:05:38,400 --> 00:05:40,240
+the early years, not a crash.
+
+161
+00:05:40,900 --> 00:05:42,690
+For someone who would otherwise keep that money
+
+162
+00:05:42,740 --> 00:05:44,910
+in a savings account, who won't touch it for
+
+163
+00:05:44,960 --> 00:05:47,460
+ten years, and who can't stomach a down year…
+
+164
+00:05:47,860 --> 00:05:49,680
+the floor is worth something real.
+
+165
+00:05:50,340 --> 00:05:52,290
+The product fails the people who were told
+
+166
+00:05:52,340 --> 00:05:54,200
+it was the stock market without the risk.
+
+167
+00:05:54,740 --> 00:05:55,540
+It isn't.
+
+168
+00:05:55,760 --> 00:05:57,750
+It's a capped slice of the price index,
+
+169
+00:05:57,800 --> 00:06:00,410
+with the dividend removed, behind a ten-year
+
+170
+00:06:00,460 --> 00:06:01,260
+door.
+
+171
+00:06:01,560 --> 00:06:04,890
+So, this week: if you own one, find the cap
+
+172
+00:06:04,940 --> 00:06:06,060
+and the renewal clause.
+
+173
+00:06:06,600 --> 00:06:08,930
+If you're being shown one, ask for the surrender
+
+174
+00:06:08,980 --> 00:06:09,830
+table in writing.
+
+175
+00:06:09,880 --> 00:06:13,190
+A fee-only fiduciary, someone who isn't paid
+
+176
+00:06:13,240 --> 00:06:15,490
+when you sign, can run your own number against
+
+177
+00:06:15,540 --> 00:06:17,900
+a plain index fund and a CD ladder,
+
+178
+00:06:18,140 --> 00:06:19,020
+side by side.
+
+179
+00:06:19,560 --> 00:06:20,360
+That's the pattern.
+
+180
+00:06:20,940 --> 00:06:22,520
+Never lose money is true.
+
+181
+00:06:23,140 --> 00:06:25,840
+Never see the dividend, never clear the cap,
+
+182
+00:06:26,240 --> 00:06:28,020
+and never leave early without paying:
+
+183
+00:06:28,680 --> 00:06:29,560
+those are true too.
+
+184
+00:06:30,180 --> 00:06:31,360
+They just aren't on the brochure.
+
+185
+00:06:32,280 --> 00:06:34,240
+New numbers every Tuesday and Friday.
+
+186
+00:06:35,240 --> 00:06:37,040
+Subscribe, so the next one finds you.
+
+187
+00:06:38,380 --> 00:06:40,620
+Will your money last as long as you do?
