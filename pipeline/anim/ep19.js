@@ -52,7 +52,7 @@ function ssCard(o = {}) {
   s += T(340, 90, 'lines (joint, since 1983/1993)', {size: 16, ls: 1, fill: C.dim, weight: 800});
   s += T(340, 130, '$32,000 · 50% starts', {size: 20, fill: C.ink, weight: 800});
   s += T(340, 170, '$44,000 · 85% starts', {size: 20, fill: C.ink, weight: 800});
-  s += T(340, 230, 'taxable benefits:', {size: 18, fill: C.ink, weight: 800}) + T(W0 - 20, 236, o.taxable || '$11,950', {font: 'anton', size: 40, fill: o.hot || C.block, anchor: 'end'});
+  s += T(340, 206, 'taxable benefits', {size: 16, ls: 2, fill: C.dim, weight: 900}) + T(W0 - 20, 246, o.taxable || '$11,950', {font: 'anton', size: 40, fill: o.hot || C.block, anchor: 'end'});
   return s;
 }
 // gain chart: x gain 0..100k, y tax 0..4,000; points [[gain, tax, k]]; curve drawn through them in order
@@ -86,7 +86,7 @@ scene(0, K.premise - .2, (lt, t) => {
   const sk = ease(P(t, K.couple, .6));
   s += shadow(1400, 760, 300, 18, .45 * sk);
   s += G(statementCard({gain: '$20,000', value: '$110,000'}), {x: 1140, y: 380 + 50 * (1 - sk), r: 2, op: sk});
-  s += stamp(1420, 440, '0% BRACKET', ease(P(t, K.taxfree, .5)), {fill: '#1E6B4E', size: 44, w: 360, r: -7});
+  s += stamp(1420, 330, '0% BRACKET', ease(P(t, K.taxfree, .5)), {fill: '#1E6B4E', size: 44, w: 360, r: -7});
   s += kicker(200, 150, 'Zero percent isn’t zero', ease(P(t, K.open, .4)));
   s += T(200, 230, 'a retired couple · federal tax this year:', {size: 30, fill: C.cream, weight: 800, op: ease(P(t, K.couple, .5))});
   s += T(840, 236, '$0', {font: 'anton', size: 60, fill: '#7CD9A5', op: ease(P(t, K.couple + .6, .5))});
@@ -133,22 +133,22 @@ scene(K.ltcg - .2, K.s2 - .2, (lt, t) => {
   // the shelf
   const lk = P(t, K.v102100, .6);
   s += G(shelf([['other income', 54000, '#3A4660', P(t, K.stacked, .8)], ['the gain', 48100, C.gold, P(t, K.stacked + .6, .8)]], {lk, amounts: false}), {x: 260, y: 960});
-  s += T(900, 440, '$102,100', {font: 'anton', size: 100, fill: C.block, op: ease(P(t, K.v102100, .4))});
-  s += T(900, 490, 'married filing jointly · taxable income', {size: 22, fill: C.cream, weight: 800, op: ease(P(t, K.v102100 + .8, .5))});
-  s += T(900, 600, '$51,050', {font: 'anton', size: 80, fill: '#E0912E', op: ease(P(t, K.v51050, .4))});
-  s += T(900, 650, 'single filer', {size: 22, fill: C.cream, weight: 800, op: ease(P(t, K.v51050 + .5, .5))});
-  s += G(pill(0, 0, 'taxable income, not gross', {size: 26, fill: C.cream}), {x: 900, y: 700, op: ease(P(t, K.taxable, .5))});
+  s += T(900, 470, '$102,100', {font: 'anton', size: 100, fill: C.block, op: ease(P(t, K.v102100, .4))});
+  s += T(900, 520, 'married filing jointly · taxable income', {size: 22, fill: C.cream, weight: 800, op: ease(P(t, K.v102100 + .8, .5))});
+  s += T(900, 630, '$51,050', {font: 'anton', size: 80, fill: '#E0912E', op: ease(P(t, K.v51050, .4))});
+  s += T(900, 680, 'single filer', {size: 22, fill: C.cream, weight: 800, op: ease(P(t, K.v51050 + .5, .5))});
+  s += G(pill(0, 0, 'taxable income, not gross', {size: 26, fill: C.cream}), {x: 900, y: 720, op: ease(P(t, K.taxable, .5))});
   // deductions ledger
-  const dd = [['standard deduction', '$33,200', ease(P(t, K.ded1, .45))], ['over 65 · $1,700 × 2', '$3,400', ease(P(t, K.ded2, .45))], ['senior deduction · $6,000 × 2', '$12,000', ease(P(t, K.ded3, .45))]];
+  const dd = [['standard deduction', '$33,200', ease(P(t, K.ded1, .45))], ['over 65 · $1,700 × 2', '$3,400', ease(P(t, K.ded2, .45))], ['senior · $6,000 × 2', '$12,000', ease(P(t, K.ded3, .45))]];
   s += shadow(1620, 830, 220, 16, .45 * ease(P(t, K.ded, .5)));
-  s += G(ledger('THIS COUPLE · BOTH OVER 65', dd, ['TAX STARTS ABOVE', fm(countTo(t, K.ded, 48600, .9)), ease(P(t, K.ded, .5)), '#1E6B4E'], {w: 440}), {x: 1400, y: 420, r: 1.2, op: ease(P(t, K.ded, .5))});
-  s += T(900, 830, 'on paper: over $150,000 through the door,', {size: 26, fill: C.cream, weight: 800, op: ease(P(t, K.onpaper, .5))});
+  s += G(ledger('THIS COUPLE · BOTH OVER 65', dd, ['TAX STARTS AT', fm(countTo(t, K.ded, 48600, .9)), ease(P(t, K.ded, .5)), '#1E6B4E'], {w: 520}), {x: 1340, y: 420, r: 1.2, op: ease(P(t, K.ded, .5))});
+  s += T(900, 830, 'on paper: $150,000+ comes in,', {size: 24, fill: C.cream, weight: 800, op: ease(P(t, K.onpaper, .5))});
   s += T(900, 870, 'gains inside it taxed at zero', {size: 26, fill: C.gold, weight: 900, op: ease(P(t, K.v150k, .5))});
   s += G(pill(0, 0, 'that part of the brochure is right', {size: 24, fill: '#1E6B4E', ink: C.cream}), {x: 900, y: 910, op: ease(P(t, K.brochure, .5))});
   s += grade(.2) + dim(.25, {inner: .4});
   return s;
 }, .4);
-source(K.v102100, K.s2 - .3, 'Sources: IRS Rev. Proc. 2026-35 §3.03 (2027 maximum zero-rate amounts $102,100 joint / $51,050 single), §3.15 (standard deduction $33,200; §63(f) $1,700); IRS senior deduction $6,000, 2025–2028');
+source(K.v102100, K.s2 - .3, 'Sources: IRS Rev. Proc. 2026-35 §3.03 (0% up to $102,100 joint / $51,050 single), §3.15 (deduction $33,200 + $1,700); IRS senior deduction $6,000');
 
 // ================= 2 · RUN IT =================
 S19('s2', 'couple2', (lt, t) => sectionCard(t, K.s2, 'Two', ['Run it']));
@@ -170,7 +170,7 @@ scene(K.couple2 - .2, K.turn - .2, (lt, t) => {
   const A = [['IRA withdrawals', '$30,000', ease(P(t, K.nosale, .45))], ['taxable Social Security', '$11,950', ease(P(t, K.v11950, .45))], ['income', '$41,950', ease(P(t, K.v41950, .45))], ['minus deductions', '− $48,600', ease(P(t, K.v48600, .45)), '#1E6B4E'], ['taxable income', '$0', ease(P(t, K.tizero, .45))]];
   s += shadow(1150, 760, 240, 16, .45 * ease(P(t, K.nosale, .5)));
   s += G(ledger('NO SALE', A, ['FEDERAL TAX', fm(countTo(t, K.taxzero, 0, .5)), ease(P(t, K.taxzero, .5)), '#1E6B4E'], {w: 480}), {x: 900, y: 300, r: -.8, op: ease(P(t, K.nosale, .5)) * (1 - .6 * ease(P(t, K.sell, .5)))});
-  const B = [['IRA + $20,000 gain', '$50,000', ease(P(t, K.sell, .45))], ['taxable Social Security', '$28,950', ease(P(t, K.v28950, .45)), C.block], ['income', '$78,950', ease(P(t, K.income, .45))], ['minus deductions', '− $48,600', ease(P(t, K.income + .9, .45)), '#1E6B4E'], ['taxable income · $20,000 gain at 0%', '$30,350', ease(P(t, K.v30350, .45))], ['the other $10,350 · ordinary, at 10%', '$1,035', ease(P(t, K.v10350, .45)), C.block]];
+  const B = [['IRA + $20,000 gain', '$50,000', ease(P(t, K.sell, .45))], ['taxable Social Security', '$28,950', ease(P(t, K.v28950, .45)), C.block], ['income', '$78,950', ease(P(t, K.income, .45))], ['minus deductions', '− $48,600', ease(P(t, K.income + .9, .45)), '#1E6B4E'], ['taxable income · gain at 0%', '$30,350', ease(P(t, K.v30350, .45))], ['$10,350 ordinary · at 10%', '$1,035', ease(P(t, K.v10350, .45)), C.block]];
   s += shadow(1620, 800, 240, 16, .45 * ease(P(t, K.sell, .5)));
   s += G(ledger('SELL $20,000 OF GAIN', B, ['FEDERAL TAX', fm(countTo(t, K.v1035b, 1035, .8)), ease(P(t, K.v1035b, .5)), C.block], {w: 480}), {x: 1400, y: 300, r: 1.0, op: ease(P(t, K.sell, .5))});
   s += G(pill(0, 0, 'the gain itself: taxed at 0% · true', {size: 24, fill: '#1E6B4E', ink: C.cream}), {x: 200, y: 680, op: ease(P(t, K.gainzero, .5)) * (1 - sale)});
@@ -179,7 +179,7 @@ scene(K.couple2 - .2, K.turn - .2, (lt, t) => {
   s += grade(.2) + dim(.25, {inner: .4});
   return s;
 }, .4);
-source(K.formula, K.turn - .3, 'Computed: IRC §86 (50% of benefits over $32,000 combined income, 85% over $44,000, joint); 2027 deductions and brackets, Rev. Proc. 2026-35; federal tax only');
+source(K.formula, K.turn - .3, 'Computed: IRC §86 (50% of benefits over $32,000 combined income, 85% over $44,000, joint); 2027 figures, Rev. Proc. 2026-35; federal only');
 // the turn: the gain chart
 scene(K.turn - .2, K.s3 - .2, (lt, t) => {
   let s = wallBg('#07121F') + glow(960, 500, 1000, '#FFD27A', .11, {squash: .6});
@@ -189,8 +189,8 @@ scene(K.turn - .2, K.s3 - .2, (lt, t) => {
   s += T(1260, 250, 'sell $40,000', {size: 26, fill: C.cream, weight: 800, op: ease(P(t, K.sell40, .5))});
   s += T(1260, 300, 'Social Security tops out: 85% of benefits', {size: 22, fill: C.cream, weight: 800, op: ease(P(t, K.topsout, .5))});
   s += T(1260, 340, '$35,700 · the most that can ever be taxed', {size: 22, fill: C.block, weight: 900, op: ease(P(t, K.v35700, .5))});
-  s += T(1260, 420, fm(countTo(t, K.v1710, 1710, .8)), {font: 'anton', size: 80, fill: C.gold, op: P(t, K.v1710, .2)});
-  s += G(pill(0, 0, 'from here, extra gain costs nothing', {size: 22, fill: '#1E6B4E', ink: C.cream}), {x: 1260, y: 470, op: ease(P(t, K.nothing, .5))});
+  s += T(1260, 450, fm(countTo(t, K.v1710, 1710, .8)), {font: 'anton', size: 80, fill: C.gold, op: P(t, K.v1710, .2)});
+  s += G(pill(0, 0, 'from here, extra gain costs nothing', {size: 22, fill: '#1E6B4E', ink: C.cream}), {x: 1260, y: 490, op: ease(P(t, K.nothing, .5))});
   s += T(1260, 580, 'the room runs out at', {size: 24, fill: C.cream, weight: 800, op: ease(P(t, K.room, .5))});
   s += T(1260, 660, fm(countTo(t, K.v85000, 85000, 1.0)), {font: 'anton', size: 90, fill: C.cream, op: P(t, K.v85000, .2)});
   s += T(1260, 700, 'of gain · taxable income touches $102,100 · next dollar 15%', {size: 20, fill: C.cream, weight: 800, op: ease(P(t, K.touches, .5))});
@@ -203,7 +203,7 @@ scene(K.turn - .2, K.s3 - .2, (lt, t) => {
   s += grade(.2) + dim(.25, {inner: .4});
   return s;
 }, .4);
-source(K.turn, K.s3 - .3, 'Computed: same couple, gains of $20,000 to $100,000; §86 caps taxable benefits at 85%; 0% rate up to $102,100 of taxable income, 15% above (Rev. Proc. 2026-35)');
+source(K.turn, K.s3 - .3, 'Computed: same couple, $20,000 to $100,000 of gain; §86 caps taxable benefits at 85%; 0% to $102,100 of taxable income, 15% above');
 
 // ================= 3 · THE FINE PRINT =================
 S19('s3', 'date', (lt, t) => sectionCard(t, K.s3, 'Three', ['The fine print']));
@@ -236,7 +236,7 @@ scene(K.date - .2, K.check - .2, (lt, t) => {
   s += grade(.2) + dim(.25, {inner: .4});
   return s;
 }, .4);
-source(K.date, K.check - .3, 'Sources: IRS Pub. 550 (trade date; wash-sale rule applies to losses); CMS 2027 IRMAA first line $224,000 joint / $112,000 single (Federal Register, Nov 19, 2026)');
+source(K.date, K.check - .3, 'Sources: IRS Pub. 550 (trade date; wash-sale rule applies to losses); CMS 2027 IRMAA first line $224,000 joint / $112,000 single');
 S19('check', 'pattern', (lt, t) => {
   let s = kicker(200, 170, 'How to check yours', ease(P(t, K.check, .4)));
   s += listAt(t, null, [[K.line15, 'Last year’s return · taxable income, line 15'], [K.gap, 'The gap to $102,100 (joint) or $51,050 (single) is your gross room'], [K.line6, 'Lines 6a and 6b · if 6b is under 85% of 6a, the first dollars pull more in']], {y: 260, size: 28, gap: 130, numbered: true});
@@ -249,9 +249,9 @@ scene(K.pattern - .2, K.subscribe - .2, (lt, t) => {
   let s = tableBg();
   const pk = ease(P(t, K.pattern, .5));
   s += kicker(200, 130, 'The pattern', pk);
-  s += G(gainChart([[0, 0, 1], [20000, 1035, 1, '$1,035'], [40000, 1710, 1, '$1,710'], [85000, 1710, 1, '$1,710'], [100000, 3960, 1, '15%']]), {x: 820, y: 620, s: .9, op: pk});
+  s += G(gainChart([[0, 0, 1], [20000, 1035, 1, '$1,035'], [40000, 1710, 1, '$1,710'], [85000, 1710, 1], [100000, 3960, 1, '15%']]), {x: 1000, y: 640, s: .82, op: pk});
   s += T(200, 300, 'the 0% bracket is real', {size: 40, fill: '#7CD9A5', weight: 900, op: pk});
-  s += T(200, 360, 'and generous: $85,000 of gains for $1,710', {size: 28, fill: C.cream, weight: 800, op: ease(P(t, K.generous, .5))});
+  s += T(200, 360, 'and generous: $85,000 of gains for $1,710', {size: 24, fill: C.cream, weight: 800, op: ease(P(t, K.generous, .5))});
   s += T(200, 480, 'the first dollars through it', {size: 32, fill: C.cream, weight: 800, op: ease(P(t, K.firstlast, .5))}) + T(200, 530, 'are the ones that cost you', {size: 32, fill: C.block, weight: 900, op: ease(P(t, K.firstlast + .8, .5))});
   s += T(200, 620, 'the last dollars', {size: 32, fill: C.cream, weight: 800, op: ease(P(t, K.free, .5))}) + T(200, 670, 'are the ones that are free', {size: 32, fill: '#7CD9A5', weight: 900, op: ease(P(t, K.free + .6, .5))});
   s += grade(.2) + dim(.25, {inner: .4});
@@ -270,7 +270,6 @@ scene(K.subscribe - .2, DUR19, (lt, t) => {
 });
 
 // ================= POLISH =================
-kinetic(K.expensive, null, {n: 6, y: 64, size: 50, gold: ['first'], hold: .9});
 hero(K.v1035, K.notgain - .2, {cx: 600, cy: 560, s1: 1.05, r: 600});
 hero(K.v1035b, K.torpedo - .3, {cx: 1640, cy: 760, s1: 1.04, r: 520});
 hero(K.v85000, K.backwards - .3, {cx: 1500, cy: 640, s1: 1.04, r: 520});

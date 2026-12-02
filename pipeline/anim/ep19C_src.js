@@ -9,7 +9,7 @@ function vrender(t) {
   let s = glow(540, 900, 700, '#FFD27A', .12, {squash: .6});
   const tA = 9.65;
   s += T(540, 560, 'THE SAME COUPLE · GAIN SOLD', {size: 28, ls: 6, fill: C.gold, anchor: 'middle', weight: 900, op: ease(P(t, 0, .4))});
-  s += G(gainChart([[0, 0, 1], [20000, 1035, 1, '$1,035'], [40000, 1710, 1, '$1,710'], [85000, 1710, P(t, L(K.v85000), .8), '$1,710'], [100000, 3960, P(t, L(K.fifteen), .8), '15%']]), {x: 110, y: 980, s: .95, op: ease(P(t, .2, .5))});
+  s += G(gainChart([[0, 0, 1], [20000, 1035, 1, '$1,035'], [40000, 1710, 1, '$1,710'], [85000, 1710, P(t, L(K.v85000), .8)], [100000, 3960, P(t, L(K.fifteen), .8), '15%']]), {x: 110, y: 980, s: .95, op: ease(P(t, .2, .5))});
   if (t < tA - .05) {
     s += T(540, 1120, 'the room runs out at', {size: 30, fill: C.cream, anchor: 'middle', weight: 800, op: ease(P(t, L(K.room), .5))});
     s += T(540, 1270, fm(countTo(t, L(K.v85000), 85000, 1.0)), {font: 'anton', size: 170, fill: C.cream, anchor: 'middle', op: P(t, L(K.v85000), .2)});
