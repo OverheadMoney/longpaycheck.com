@@ -1,0 +1,55 @@
+TITLE
+0% Isn’t $0: What Selling $85,000 of Stock Gains Really Costs a Retired Couple (2027)
+
+DESCRIPTION
+A retired couple paying no federal tax sells $20,000 of long-term stock gains inside the 0% capital-gains bracket. The gain really is taxed at zero, and the tax bill still goes from $0 to $1,035, because the sale pulls $17,000 more of their Social Security onto the return. Then the shape turns backwards: sell $40,000 and Social Security tops out, and from there every extra dollar of gain is free until $85,000. Run with 2027 IRS figures, line by line.
+
+What's in this episode:
+0:00 The number: $0 to $1,035, not on the gain
+0:42 What you'll know by the end
+1:01 One · The line ($102,100 joint / $51,050 single of taxable income in 2027; the gain stacks on top; this couple's $48,600 of deductions)
+1:55 Two · Run it (no sale: $0 tax; sell $20,000: $17,000 more Social Security counts, $1,035 of tax; the torpedo)
+3:36 The turn: sell $40,000, Social Security tops out at 85%, $1,710; the room runs out at $85,000; the first dollars cost the most
+4:33 Three · The fine print (trade date; buy it right back, the wash-sale rule is for losses; the number travels to Medicare two years later; state tax)
+5:31 How to check yours
+
+The worked example (federal tax only, 2027 figures, both over 65, married filing jointly): Social Security $42,000, IRA withdrawals $30,000, deductions $48,600 ($33,200 + $1,700 × 2 + $6,000 × 2). No sale: combined income $51,000, taxable benefits $11,950, income $41,950, taxable income $0, tax $0. Sell $20,000 of long-term gain: combined income $71,000, taxable benefits $28,950, income $78,950, taxable income $30,350 ($20,000 of gain at 0%, $10,350 ordinary at 10%), tax $1,035. Sell $40,000: taxable benefits $35,700 (85% cap), tax $1,710; the same $1,710 at $60,000 and $80,000 of gain; taxable income reaches $102,100 at $85,000 of gain; above that the gain is taxed at 15%. AGI with the $85,000 sale: $150,800.
+
+Sources
+• IRS Rev. Proc. 2026-35 (Nov 5, 2026), §3.03 maximum zero-rate amounts for 2027: $102,100 married filing jointly, $51,050 single; §3.01 tax rate tables; §3.15 standard deduction $33,200 / $16,600, additional $1,700 (married) for age 65
+• IRS: senior deduction, $6,000 per person age 65+, 2025–2028
+• IRC §86 and IRS Publication 915: 50% of benefits taxable over $32,000 of combined income (joint), 85% over $44,000; combined income = AGI + nontaxable interest + half of benefits
+• IRS Publication 550: stock sales are reported in the year of the trade date; the wash-sale rule applies to losses
+• IRS Topic 409, capital gains and losses (long-term = held more than one year)
+• CMS: 2027 Part B IRMAA first line $224,000 joint / $112,000 single (Federal Register, Nov 19, 2026)
+
+Educational only. Not financial, tax or legal advice. The couple is an example, not a real household; your numbers will differ, and state tax is not included. A fee-only fiduciary or a CPA can run your own sale both ways before December 31. Narration uses a synthetic voice.
+
+Business: value@longpaycheck.com
+longpaycheck.com
+
+TAGS (14)
+0% capital gains, capital gains tax 2027, long term capital gains retirement, tax gain harvesting, social security tax torpedo, provisional income social security, retirement taxes 2027, taxable income 2027, sell stock in retirement taxes, capital gains bracket married filing jointly, irmaa capital gains, year end tax planning retirees, retirement income planning, the long paycheck
+
+PLAYLIST: Run the Number
+END SCREEN: import from Ep18 + Subscribe; swap the video element to Ep18
+A/B/C thumbnails: media/ep19/test/ep19-A-navy.png, ep19-B-yellow.png, ep19-C-red.png
+CAPTIONS: media/ep19/LP-ep19-captions.srt
+SCHEDULE: Fri Dec 11, 2026, 6:00 AM PT · AI content: No · Altered content: No
+
+PINNED COMMENT (on the episode)
+The worked return is in the description: no sale $0, a $20,000 sale $1,035, an $85,000 sale $1,710. If you've sold inside the 0% bracket before, did your Social Security line move?
+
+SHORTS (Metricool, noon PT)
+A · Facebook Thu Dec 10 noon → YouTube/Instagram/TikTok Fri Dec 11 noon
+  Caption: $0 of tax. Then they sell $20,000 of stock gains in the 0% bracket and owe $1,035. Not on the gain; the gain really is taxed at zero. The bill comes from the Social Security line. Full episode Friday on The Long Paycheck. #capitalgains #retirement #socialsecurity #Shorts
+B · Sat Dec 12 noon (all)
+  Caption: $17,000 of Social Security, pulled onto the return by a sale that was supposed to be free. The IRS formula adds the gain to half your benefits: $71,000 instead of $51,000, and $28,950 of benefits count instead of $11,950. Full episode on The Long Paycheck. #socialsecurity #taxes #retirement #Shorts
+C · Sun Dec 13 noon (all)
+  Caption: $85,000 of gains for $1,710 of tax. The first $20,000 costs $1,035; the next $65,000 costs $675. In the 0% capital-gains bracket the expensive dollars are the first ones, and the last ones are free (2027 figures). Full episode on The Long Paycheck. #capitalgains #retirement #Shorts
+PINNED COMMENT (each short, as the channel): Full episode, with the return run line by line at $0, $20,000, $40,000 and $85,000 of gain: https://youtu.be/VIDEO_ID
+
+PIN (Pinterest, board Retirement Numbers, Sat Dec 12 10 AM)
+Title: 0% Isn’t $0: the $1,035 surprise on a “tax-free” stock sale
+Description: The 0% capital-gains bracket is real, and generous: this couple can sell $85,000 of gains for $1,710 of tax. But the first $20,000 costs $1,035, because it pulls $17,000 of Social Security onto the return. The Long Paycheck runs it with 2027 IRS figures, line by line. Educational only, not financial advice.
+Link: https://youtu.be/VIDEO_ID

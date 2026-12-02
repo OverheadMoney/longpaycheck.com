@@ -62,7 +62,7 @@ def cues(js, t0, t1):
     for i, (a, pos) in enumerate(starts):
         body = src[pos: starts[i + 1][1] if i + 1 < len(starts) else len(src)]
         if a > 0.5: out.append((a - .12, 'whoosh'))
-        if re.search(r'\b(sob|page|check|benefitCheck|taxReturn|ruleCard)\(', body): out.append((a + .15, 'paper'))
+        if re.search(r'\b(sob|page|check|benefitCheck|taxReturn|ruleCard|contract|schedTable|letter|coupon)\(', body): out.append((a + .15, 'paper'))
     for m in re.finditer(r'countTo\(t,\s*([^,]+),\s*[0-9.]+\s*(?:,\s*([0-9.]+))?\)', src):
         s0 = _ev(m.group(1), K); d = float(m.group(2) or 1.2)
         if s0 is None: continue

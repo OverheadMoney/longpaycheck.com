@@ -111,7 +111,34 @@ def C_ep17():
     s += T(60, 690, 'SAME HOUSE. SAME BILLS.', 60, CREAM)
     return s
 
+def C_ep18():
+    # three bars: what the index made, what the contract paid, what it costs to leave (year two, $200,000 example)
+    s = R(0, 0, 1280, 720, RED)
+    s += T(60, 180, 'NEVER LOSES MONEY.', 150, WHITE, ls=-2, fit=1160, extra='filter="url(#sh)"')
+    full = 1100; w1, w2, w3 = full, full * 14000 / 24000, full * 17120 / 24000
+    s += R(60, 240, w1, 120, NAVY, 8, 'filter="url(#sh)"') + T(90, 325, 'INDEX MADE', 64, WHITE) + T(60 + w1 - 24, 325, '$24,000', 64, GOLD, anchor='end')
+    s += R(60, 390, w2, 120, GOLD, 8, 'filter="url(#sh)"') + T(90, 475, 'YOU GOT', 64, INK) + T(60 + w2 + 30, 475, '$14,000', 64, WHITE)
+    s += R(60, 540, w3, 120, INK, 8, 'filter="url(#sh)"') + T(90, 625, 'TO LEAVE', 64, WHITE) + T(60 + w3 + 30, 625, '$17,120', 64, WHITE)
+    s += T(60, 700, 'ONE CONTRACT. $200,000. YEAR TWO.', 40, CREAM)
+    return s
+
+def C_ep19():
+    # the 0% bracket that isn't $0: first $20,000 of gain costs $1,035; the next $65,000 costs $675
+    s = R(0, 0, 1280, 720, RED)
+    s += T(60, 180, '0% ISN’T $0.', 170, WHITE, ls=-2, fit=1160, extra='filter="url(#sh)"')
+    full = 1100; w1, w2 = 420, full
+    s += R(60, 250, w1, 150, GOLD, 8, 'filter="url(#sh)"') + T(90, 355, 'FIRST $20K', 70, INK) + T(60 + w1 + 30, 355, 'COSTS $1,035', 70, WHITE)
+    s += R(60, 440, w2, 150, NAVY, 8, 'filter="url(#sh)"') + T(90, 545, 'NEXT $65K', 70, WHITE) + T(60 + w2 - 24, 545, 'COSTS $675', 70, GOLD, anchor='end')
+    s += T(60, 690, 'THE 0% CAPITAL-GAINS BRACKET · 2027', 44, CREAM)
+    return s
+
 THUMBS = {
+    'ep18-A-navy':   lambda: A('ep18', '$17,120', 'TO LEAVE IN YEAR 2.', dx=120, size1=260),
+    'ep18-B-yellow': lambda: B('ep18', 'NEVER LOSES', 'MONEY. $17,120 TO LEAVE.', dx=180, size1=200),
+    'ep18-C-red':    C_ep18,
+    'ep19-A-navy':   lambda: A('ep19', '0% ISN’T $0.', 'SELL $85,000 OF GAINS.', dx=120, size1=200),
+    'ep19-B-yellow': lambda: B('ep19', '0% ISN’T $0.', 'THE $1,035 SURPRISE.', dx=180, size1=210),
+    'ep19-C-red':    C_ep19,
     'ep17-A-navy':   lambda: A('ep17', 'ONE CHECK STOPS.', 'TAX BILL × 4.', dx=140, size1=180),
     'ep17-B-yellow': lambda: B('ep17', 'ONE CHECK', 'STOPS. TAX × 4.', dx=200, size1=210),
     'ep17-C-red':    C_ep17,

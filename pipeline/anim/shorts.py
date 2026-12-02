@@ -6,6 +6,10 @@ import sys, json, subprocess, asyncio, os
 from playwright.async_api import async_playwright
 FPS = 60; TAIL = 2.5; DPR = 1.5
 EP = {
+ 'ep19': dict(scenes='ep19b.js', words='/home/claude/ep19/words.json', mix='/home/claude/ep19/audio/LP-ep19-mix.wav',
+             bed='/home/claude/ep19/audio/bed.wav', title='0% Isn’t $0: What Selling $85,000 of Stock Gains Really Costs a Retired Couple', bedstart=41.88),
+ 'ep18': dict(scenes='ep18b.js', words='/home/claude/ep18/words.json', mix='/home/claude/ep18/audio/LP-ep18-mix.wav',
+             bed='/home/claude/ep18/audio/bed.wav', title='The “Never Lose Money” Annuity: The Cap, the Missing Dividend and the $17,120 Exit', bedstart=32.78),
  'ep17': dict(scenes='ep17b.js', words='/home/claude/ep17/words.json', mix='/home/claude/ep17/audio/LP-ep17-mix.wav',
              bed='/home/claude/ep17/audio/bed.wav', title='The Widow’s Penalty: One Check Stops, the Tax Bill Goes Up 4×', bedstart=30.92),
  'ep1': dict(scenes='ep1.js', words='/home/claude/ep01/words.json', mix='/home/claude/ep01/music/LP-ep01-mix-v6.wav',

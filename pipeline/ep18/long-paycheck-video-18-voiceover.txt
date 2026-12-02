@@ -1,0 +1,66 @@
+===== PART 1 OF 3 =====
+It never loses money. That line is true. Here's what the contract also never does.
+
+It never pays you the dividend. It never pays you the part above the cap. And if you need your money back in year two, seventeen thousand, one hundred twenty dollars of it stays with the insurance company.
+
+Two hundred thousand dollars into a fixed index annuity. The kind sold at the steak dinner: the market's upside, none of the downside. I'm going to read the pages of that contract that decide what you actually get, and run three ordinary years.
+
+By the end of this, you'll know the three lines that do the work: the cap, the dividend, and the surrender schedule. Educational only. Not financial, tax or legal advice. Every term here comes from the SEC's and FINRA's own bulletins on indexed annuities, and the arithmetic is done out loud.
+
+One. What you keep.
+
+An index annuity doesn't put your money in the stock market. The insurance company keeps it, and credits you interest based on how an index moved. How much of the move you get is set by three dials, all on page one.
+
+The cap. A ceiling on what any one year can earn. The SEC's own example: a seven percent cap, the index rises twelve, you get seven.
+
+The participation rate. The share of the gain you're credited. Seventy-five percent participation, index up ten, you get seven and a half.
+
+The spread. A slice taken off the top before you see it. A three percent spread, index up nine, you get six.
+
+And here's the line most people miss: the contract usually lets the company reset those dials every year. A seven percent cap when you sign can be a four percent cap at renewal. It's in the contract, and it's legal.
+
+Then the fourth thing, which isn't a dial at all. The index these contracts track is almost always a price index. It counts the stocks going up. It does not count the dividends those stocks paid. The SEC puts it plainly: a seven percent year that includes two and a half percent of dividends is treated as a four and a half percent year.
+
+===== PART 2 OF 3 =====
+So let's run three years. Two hundred thousand dollars. A seven percent cap, full participation, no spread. The best version of the product.
+
+Year one. Say the index rises twelve percent. The cap says seven. You're credited fourteen thousand dollars. Two hundred fourteen thousand. The index itself: two hundred twenty-four.
+
+Year two. The index falls eighteen percent. Here's where the promise is real. You're credited zero. Not negative. Zero. Still two hundred fourteen thousand. The index: one hundred eighty-three thousand, six hundred eighty.
+
+Year three. The index comes back, up twenty-six. Cap says seven. Two hundred twenty-eight thousand, nine hundred eighty. The index: two hundred thirty-one thousand, four hundred thirty-seven.
+
+[wry] Three years in, and they're almost even. That's the honest case for the product. In a choppy market, the floor does its job, and you never had the sick year.
+
+Now add the line the contract left out. Those stocks paid dividends all three years. Call it two and a half percent, the SEC's own figure. On two hundred thousand, that's about five thousand a year. Fifteen thousand dollars over the three years that the index investor collected… and the annuity never saw.
+
+And if the company reset the cap to four percent in year three, which the contract allows, year three pays eight thousand, five hundred sixty instead of fourteen thousand, nine hundred eighty. Six thousand dollars, gone in a renewal letter.
+
+How to check yours. Open the contract to the page headed Index Crediting, or Interest Crediting. Find three words: cap, participation, spread. Write down the number next to each. Then find the sentence that says whether the company can change them, and how often. If the word is "annually," that's the number you were sold, not the number you'll keep.
+
+Two. What you can't touch.
+
+The surrender schedule. The SEC says the surrender period typically runs six to ten years; the state regulators say seven to ten is common for this kind. Say it's ten, and the charge starts at nine percent and steps down one point a year. Year two, eight percent.
+
+Our two hundred fourteen thousand. You need it back in year two. Most contracts let you take ten percent a year free, so twenty-one thousand, four hundred could walk out clean. Cash in the whole contract instead, and eight percent of the balance stays behind. Seventeen thousand, one hundred twenty dollars. For wanting your own money.
+
+Before fifty-nine and a half, the IRS adds its own ten percent on the gains. That's federal law, not the contract.
+
+===== PART 3 OF 3 =====
+And many contracts credit nothing for the year on money taken out before the anniversary. Leave in month eleven, and you leave the eleven months behind.
+
+How to check yours. The surrender schedule is a table on its own page: ten rows, one percentage each. Find the year you're in, then the free withdrawal line. Those two numbers are what it costs to change your mind this year.
+
+Three. Who it's for.
+
+Be fair to the thing. A fixed index annuity is a fixed annuity with a bonus formula on top. State regulators require a floor: FINRA describes a guaranteed minimum, usually one to three percent, on at least eighty-seven and a half percent of what you paid in. So the worst case is a slow, small loss over the early years, not a crash. For someone who would otherwise keep that money in a savings account, who won't touch it for ten years, and who can't stomach a down year… the floor is worth something real.
+
+The product fails the people who were told it was the stock market without the risk. It isn't. It's a capped slice of the price index, with the dividend removed, behind a ten-year door.
+
+So, this week: if you own one, find the cap and the renewal clause. If you're being shown one, ask for the surrender table in writing. A fee-only fiduciary, someone who isn't paid when you sign, can run your own number against a plain index fund and a CD ladder, side by side.
+
+That's the pattern. Never lose money is true. [quietly] Never see the dividend, never clear the cap, and never leave early without paying: those are true too. They just aren't on the brochure.
+
+New numbers every Tuesday and Friday. Subscribe, so the next one finds you.
+
+Will your money last as long as you do?

@@ -7,6 +7,12 @@ sys.path.insert(0, os.path.dirname(__file__))
 import shorts, sfx
 FPS = 60; DPR = 2; TAIL = 2.5
 VSHORTS = {
+ 'ep19-A': dict(ep='ep19', scene='ep19A_v.js', cuts=[(0.0, 17.3), (17.4, 21.0)], hook=['$0 TAX. SELL $20,000', 'AT 0%. OWE $1,035.'], tail=.5, loop=True),
+ 'ep19-B': dict(ep='ep19', scene='ep19B_v.js', cuts=[(170.35, 191.5)], hook=['$17,000 OF SOCIAL', 'SECURITY. PULLED IN.'], tail=.5, loop=True),
+ 'ep19-C': dict(ep='ep19', scene='ep19C_v.js', cuts=[(249.25, 258.9), (261.5, 271.9)], hook=['$85,000 OF GAINS.', '$1,710 OF TAX.'], tail=.5, loop=True),
+ 'ep18-A': dict(ep='ep18', scene='ep18A_v.js', cuts=[(10.4, 17.2), (266.1, 274.3), (274.86, 283.7)], hook=['$17,120 TO GET', 'YOUR OWN MONEY BACK.'], tail=.5, loop=True),
+ 'ep18-B': dict(ep='ep18', scene='ep18B_v.js', cuts=[(111.6, 118.9), (194.1, 207.2)], hook=['$15,000 OF DIVIDENDS.', 'NEVER SEEN.'], tail=.5, loop=True),
+ 'ep18-C': dict(ep='ep18', scene='ep18C_v.js', cuts=[(100.65, 106.8), (207.55, 221.7)], hook=['7% CAP WHEN YOU SIGN.', '4% AT RENEWAL.'], tail=.5, loop=True),
  # Ep7+ rule: loop-seam shorts, no tagline end card, last card = first figure, narration ends ~0.3 s before the cut
  'ep17-A': dict(ep='ep17', scene='ep17A_v.js', cuts=[(7.92, 14.5), (0.0, 7.4), (15.2, 19.9)], hook=['$19,556 A YEAR LESS.', 'SAME HOUSE.'], tail=.5, loop=True),
  'ep17-B': dict(ep='ep17', scene='ep17B_v.js', cuts=[(93.36, 99.2), (85.36, 92.9), (110.7, 119.6)], hook=['ONE CHECK STOPS.', '$16,800 GONE.'], tail=.5, loop=True),

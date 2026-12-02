@@ -7,7 +7,7 @@ hero, l1, l2, body, out = sys.argv[1:6]
 dx = float(sys.argv[6]) if len(sys.argv) > 6 else -760
 NAVY, GOLD, RED, INK, WHITE = '#12284C', '#F2B632', '#C62B22', '#0E1726', '#FFFFFF'
 E = html.escape
-PAGE = f'''<!doctype html><html><head><style>
+PAGE = f'''<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Anton;src:url(file://{HERE}/Anton-Regular.ttf)}}
 @font-face{{font-family:Archivo;src:url(file://{HERE}/Archivo.ttf)}}
 body{{margin:0}}text{{text-rendering:geometricPrecision}}

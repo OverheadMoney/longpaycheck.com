@@ -1,0 +1,56 @@
+===== PART 1 OF 3 =====
+Zero percent isn't zero. Here's a retired couple paying no federal tax at all. They sell twenty thousand dollars of stock gains inside the zero percent bracket, the one the IRS says is tax-free… and their tax bill goes from nothing to one thousand, thirty-five dollars.
+
+Not on the gain. The gain really is taxed at zero. The bill comes from somewhere else on the return, and almost nobody looks there before they sell.
+
+December is when people do this. The brokerage statement says you have a gain, someone says "the zero percent bracket," and the sale goes in before the thirty-first. So let's read what the IRS actually says, and run it on an ordinary couple with twenty twenty-seven numbers.
+
+By the end of this, you'll know three things: where the zero percent line sits, why the first dollars of gain cost the most, and how much room this couple really has. Educational only. Not financial, tax or legal advice. The figures are straight from the IRS, and the arithmetic is out loud.
+
+One. The line.
+
+Long-term capital gains, meaning stock or funds you've held more than a year, get their own tax rates. Zero, fifteen, or twenty percent. Which one you pay depends on your taxable income, with the gain stacked on top of everything else.
+
+For twenty twenty-seven, the IRS set the zero percent line at one hundred two thousand, one hundred dollars of taxable income for a couple filing jointly. Fifty-one thousand, fifty for a single filer. Taxable income, not gross. That's after the standard deduction, which for this couple, both over sixty-five, is forty-eight thousand, six hundred: thirty-three thousand, two hundred, plus seventeen hundred each for age, plus the six thousand dollar senior deduction each.
+
+So on paper, a couple can have over one hundred fifty thousand dollars come through the door, and the gains inside that are taxed at zero. That part of the brochure is right.
+
+===== PART 2 OF 3 =====
+Two. Run it.
+
+Here's the couple. Social Security, forty-two thousand a year between them. Thirty thousand a year out of an IRA. And a brokerage account with stock they bought years ago, sitting on a gain.
+
+Start with no sale. The IRS decides how much of their Social Security is taxable by adding the IRA money to half the benefits: thirty thousand plus twenty-one thousand, fifty-one thousand. Over the forty-four thousand dollar line, so eleven thousand, nine hundred fifty of their benefits count as income. Total income, forty-one thousand, nine hundred fifty. Deductions, forty-eight thousand, six hundred. Taxable income: zero. Federal tax: zero.
+
+Now they sell twenty thousand dollars of gain. The gain is long-term, and their taxable income is nowhere near the line, so the gain itself is taxed at zero percent. True.
+
+[wry] But that same twenty thousand goes into the Social Security formula too. Seventy-one thousand now, instead of fifty-one. And the share of their benefits that counts as income jumps from eleven thousand, nine hundred fifty to twenty-eight thousand, nine hundred fifty. Seventeen thousand dollars of Social Security, pulled onto the return by a sale that was supposed to be free.
+
+Income is now seventy-eight thousand, nine hundred fifty. Minus the deductions. Thirty thousand, three hundred fifty of taxable income. Twenty thousand of it is the gain, at zero. The other ten thousand, three hundred fifty is ordinary income, at ten percent. One thousand, thirty-five dollars.
+
+That's the torpedo. A zero percent sale, taxed at about five percent, through the back door.
+
+Now here's the turn. Sell forty thousand instead. The Social Security formula tops out: eighty-five percent of benefits is the most that can ever be taxed, and they're there. Thirty-five thousand, seven hundred. Tax: one thousand, seven hundred ten.
+
+And from this point, every extra dollar of gain costs nothing. The Social Security line can't go higher, and the gain is still under the zero percent line. Sixty thousand of gains: one thousand, seven hundred ten. Eighty thousand: one thousand, seven hundred ten.
+
+The room runs out at eighty-five thousand dollars of gain, when taxable income touches one hundred two thousand, one hundred. The next dollar is taxed at fifteen percent.
+
+So the shape is backwards from what people expect. The first twenty thousand of gain costs a thousand dollars. The next sixty-five thousand costs six hundred seventy-five. [quietly] The expensive dollars are the first ones.
+
+===== PART 3 OF 3 =====
+Three. The fine print.
+
+First, the date. A stock sale counts in the year of the trade date, not the day the money settles. A trade on December thirty-first is a twenty twenty-seven sale.
+
+Second, you can buy it right back. The wash-sale rule only applies to losses. Sell a stock at a gain inside the zero percent bracket and buy the same shares the same afternoon, and you've reset your cost basis to today's price at the zero rate. That's the move the bracket was built for.
+
+Third, the number travels. The gain raises your adjusted gross income, and Medicare reads that line two years later for the Part B surcharge. This couple lands at one hundred fifty thousand, well under the two hundred twenty-four thousand dollar line. A bigger sale, or a single filer, with a line of one hundred twelve thousand, can cross it. And state tax is on top of all of this; most states don't have a zero percent bracket.
+
+How to check yours. Take last year's return. Find taxable income, line fifteen. The gap between that number and one hundred two thousand, one hundred, or fifty-one thousand, fifty if you're single, is your gross room. Then look at line six a and six b, Social Security total and taxable. If six b is less than eighty-five percent of six a, your first dollars of gain will pull more of it in. A fee-only fiduciary or a CPA can run the sale both ways, before December thirty-first, with your state on top.
+
+That's the pattern. The zero percent bracket is real, and it's generous: eighty-five thousand dollars of gains for seventeen hundred dollars of tax. But the first dollars through it are the ones that cost you, and the last dollars are the ones that are free.
+
+New numbers every Tuesday and Friday. Subscribe, so the next one finds you.
+
+Will your money last as long as you do?
