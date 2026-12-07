@@ -7,6 +7,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 import shorts, sfx
 FPS = 60; DPR = 2; TAIL = 2.5
 VSHORTS = {
+ 'ep20-A': dict(ep='ep20', scene='ep20A_v.js', cuts=[(0.0, 17.8)], hook=['$500K HOUSE. $101K CHECK.', '$535,000 OWED.'], tail=.5, loop=True),
+ 'ep20-B': dict(ep='ep20', scene='ep20B_v.js', cuts=[(164.8, 172.6), (183.6, 195.6)], hook=['$19,000 GONE BEFORE', 'THE FIRST DOLLAR.'], tail=.5, loop=True),
+ 'ep20-C': dict(ep='ep20', scene='ep20C_v.js', cuts=[(325.5, 334.4), (347.0, 355.5)], hook=['12 MONTHS AWAY', 'AND IT’S DUE.'], tail=.5, loop=True),
  'ep19-A': dict(ep='ep19', scene='ep19A_v.js', cuts=[(0.0, 17.3), (17.4, 21.0)], hook=['$0 TAX. SELL $20,000', 'AT 0%. OWE $1,035.'], tail=.5, loop=True),
  'ep19-B': dict(ep='ep19', scene='ep19B_v.js', cuts=[(170.35, 191.5)], hook=['$17,000 OF SOCIAL', 'SECURITY. PULLED IN.'], tail=.5, loop=True),
  'ep19-C': dict(ep='ep19', scene='ep19C_v.js', cuts=[(249.25, 258.9), (261.5, 271.9)], hook=['$85,000 OF GAINS.', '$1,710 OF TAX.'], tail=.5, loop=True),

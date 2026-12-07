@@ -132,7 +132,20 @@ def C_ep19():
     s += T(60, 690, 'THE 0% CAPITAL-GAINS BRACKET · 2027', 44, CREAM)
     return s
 
+def C_ep20():
+    # the reverse mortgage: year-one check vs year-20 balance on a $500,000 house
+    s = R(0, 0, 1280, 720, RED)
+    s += T(60, 180, 'THE $535,000 PAGE.', 160, WHITE, ls=-2, fit=1160, extra='filter="url(#sh)"')
+    full = 1100; w1, w2 = 420, full
+    s += R(60, 250, w1, 150, GOLD, 8, 'filter="url(#sh)"') + T(90, 355, 'YEAR 1', 70, INK) + T(60 + w1 + 30, 355, 'YOU GET $101,000', 70, WHITE)
+    s += R(60, 440, w2, 150, NAVY, 8, 'filter="url(#sh)"') + T(90, 545, 'YEAR 20', 70, WHITE) + T(60 + w2 - 24, 545, 'YOU OWE $535,000', 70, GOLD, anchor='end')
+    s += T(60, 690, 'REVERSE MORTGAGE · $500,000 HOUSE · READ LINE BY LINE', 44, CREAM)
+    return s
+
 THUMBS = {
+    'ep20-A-navy':   lambda: A('ep20', '$500K HOUSE.', '$101K CHECK.', dx=120, size1=200),
+    'ep20-B-yellow': lambda: B('ep20', '$101K OUT.', '$535K OWED.', dx=180, size1=210),
+    'ep20-C-red':    C_ep20,
     'ep18-A-navy':   lambda: A('ep18', '$17,120', 'TO LEAVE IN YEAR 2.', dx=120, size1=260),
     'ep18-B-yellow': lambda: B('ep18', 'NEVER LOSES', 'MONEY. $17,120 TO LEAVE.', dx=180, size1=200),
     'ep18-C-red':    C_ep18,

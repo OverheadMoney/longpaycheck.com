@@ -1,0 +1,71 @@
+A five hundred thousand dollar house. The reverse mortgage pays you one hundred and one thousand dollars in the first year. Twenty years later, the loan against that house… is five hundred and thirty-five thousand dollars.
+
+Every one of those numbers is in the contract, on different pages. This is a reverse mortgage read the way the lender reads it. Three lines: the factor, the fees, and the clock. By the end you'll know exactly how a house turns into a check, what the check costs, and the five things that can make the whole loan due while you're still living in it.
+
+[warmly] Let's start with the only number that matters on day one.
+
+The factor.
+
+A reverse mortgage does not lend you your house. It lends you a slice of it, and the size of the slice comes from a table the Department of Housing and Urban Development publishes. Two things pick your row: the age of the youngest borrower, and something called the expected rate. That's the ten-year Treasury yield plus the lender's margin. In December twenty twenty-six the ten-year is sitting near five percent, so with a two point margin the expected rate is about seven.
+
+Here's our example. A seventy-five year old homeowner. HUD says the average borrower is almost seventy-five, so this is the typical case. The house is worth five hundred thousand dollars, paid off. At seven percent, HUD's factor for a seventy-five year old is point four zero zero.
+
+Five hundred thousand, times point four. The principal limit… is two hundred thousand dollars.
+
+That's the whole slice. Not five hundred. Two hundred. And the factor moves fast. The same house at sixty-five gets point three three three… one hundred sixty-six thousand five hundred.
+
+The government also caps the house itself. For twenty twenty-seven, HUD counts at most one million, two hundred eighty-three thousand, one hundred dollars of value. A bigger house gets no bigger loan.
+
+How to check yours: ask the lender for the principal limit factor on your quote.
+
+Now the fees.
+
+Two hundred thousand is the limit. It is not what reaches you, because the loan pays its own closing costs out of that limit before you see a dollar.
+
+First, the FHA insurance premium. Two percent of the house value, not the loan. Five hundred thousand, times two percent… ten thousand dollars, charged at closing.
+
+Second, the origination fee. HUD caps it at six thousand dollars, and on a five hundred thousand dollar house the formula lands right at the cap. Six thousand.
+
+Third, the ordinary closing costs. Appraisal, title, recording. Call it three thousand in this example; your estimate will show yours.
+
+Nineteen thousand dollars, gone before the first dollar reaches you. Two hundred thousand becomes one hundred eighty-one thousand.
+
+And here is the line most people miss. On an adjustable-rate reverse mortgage, HUD only lets you take sixty percent of the limit in the first twelve months, and the fees count against it. Sixty percent of two hundred thousand is one hundred twenty thousand. Subtract the nineteen thousand in costs… one hundred and one thousand dollars in cash, year one. The rest waits.
+
+So that's the check. Now the clock, because a reverse mortgage has no monthly payment, and that is exactly why the balance grows.
+
+Interest and the half-percent insurance premium get added to the loan every month. You pay nothing; the house pays later. Take the one hundred and one thousand as a lump sum, add the nineteen thousand in financed costs, and the balance starts at one hundred twenty thousand dollars. At a seven percent note rate plus the half percent… seven and a half, compounding monthly.
+
+After ten years: two hundred fifty-three thousand.
+
+After fifteen: three hundred sixty-eight thousand.
+
+After twenty: five hundred thirty-five thousand dollars. More than the house was worth the day you signed.
+
+[quietly] If the house grows three percent a year it's worth about nine hundred thousand by then, so there's still equity. But the one hundred and one thousand you took cost five hundred thirty-five thousand of it.
+
+To be fair to the product, two things on the same page cut the other way. The loan is non-recourse. When it comes due, you or your heirs never owe more than the lesser of the balance or ninety-five percent of the appraised value; FHA insurance eats the rest. And if you leave money in the line of credit instead of taking it, the unused line grows at the same rate the balance does. The eighty thousand left after year one is about one hundred sixty-nine thousand of borrowing room ten years later, and the lender cannot freeze it.
+
+How to check yours: the lender must give you an amortization schedule before closing. Find the year-ten and year-twenty balances. That's the clock, in your numbers.
+
+[short pause]
+
+Now the five things that make it due. These are in the loan agreement, and each one stands alone.
+
+One. Property taxes, homeowner's insurance, and association dues. You still pay them. Miss them, and the loan is in default. If the lender's financial assessment doubts you can carry them, part of your limit gets set aside to pay them, and your check shrinks.
+
+Two. The house must stay your principal residence, and you certify that every year.
+
+Three. Twelve months. Be away for twelve consecutive months, a nursing home, a long stay with family, and the loan becomes due.
+
+Four. The spouse. If one of you isn't on the loan, they have to be listed at closing as an eligible non-borrowing spouse. A spouse added later, or married later, has no right to stay.
+
+Five. The exit. When the last borrower dies, the lender sends notice, and the balance is due within thirty days. The servicer can grant ninety-day extensions while the family sells or refinances, but it's a clock, not a courtesy.
+
+A reverse mortgage fits a particular person: staying in the house for years, house-rich and cash-short, taxes and insurance comfortably covered, and nobody counting on the equity later. For that person, the loan does what it says. For anyone else, the big number on page twelve is the one they find out about last.
+
+Read the factor, the fees, and the clock before the counseling session, not after. A fee-only fiduciary or the HUD-approved counselor you're required to see can run them in your numbers.
+
+Subscribe if you'd rather read the fine print before you sign it. New numbers every Tuesday and Friday.
+
+Will your money last as long as you do?
