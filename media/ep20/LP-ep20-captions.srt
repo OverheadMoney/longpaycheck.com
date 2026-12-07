@@ -1,0 +1,735 @@
+1
+00:00:00,000 --> 00:00:02,280
+A five hundred thousand dollar house.
+
+2
+00:00:02,960 --> 00:00:05,110
+The reverse mortgage pays you one hundred and
+
+3
+00:00:05,160 --> 00:00:07,100
+one thousand dollars in the first year.
+
+4
+00:00:07,760 --> 00:00:10,110
+Twenty years later, the loan against that house…
+
+5
+00:00:10,160 --> 00:00:12,940
+is five hundred and thirty-five thousand dollars.
+
+6
+00:00:13,880 --> 00:00:16,320
+Every one of those numbers is in the contract,
+
+7
+00:00:16,440 --> 00:00:17,480
+on different pages.
+
+8
+00:00:18,220 --> 00:00:20,290
+This is a reverse mortgage read the way the
+
+9
+00:00:20,340 --> 00:00:21,280
+lender reads it.
+
+10
+00:00:21,720 --> 00:00:24,340
+Three lines: the factor, the fees,
+
+11
+00:00:24,720 --> 00:00:25,520
+and the clock.
+
+12
+00:00:26,000 --> 00:00:28,390
+By the end you'll know exactly how a house
+
+13
+00:00:28,440 --> 00:00:30,860
+turns into a check, what the check costs,
+
+14
+00:00:31,380 --> 00:00:33,230
+and the five things that can make the whole
+
+15
+00:00:33,280 --> 00:00:35,520
+loan due while you're still living in it.
+
+16
+00:00:35,860 --> 00:00:37,810
+Let's start with the only number that matters
+
+17
+00:00:37,860 --> 00:00:38,760
+on day one.
+
+18
+00:00:39,200 --> 00:00:40,000
+The factor.
+
+19
+00:00:40,480 --> 00:00:43,120
+A reverse mortgage does not lend you your house.
+
+20
+00:00:43,640 --> 00:00:45,910
+It lends you a slice of it, and the size of
+
+21
+00:00:45,960 --> 00:00:47,810
+the slice comes from a table the Department
+
+22
+00:00:47,860 --> 00:00:49,940
+of Housing and Urban Development publishes.
+
+23
+00:00:50,700 --> 00:00:53,490
+Two things pick your row: the age of the youngest
+
+24
+00:00:53,540 --> 00:00:55,950
+borrower, and something called the expected
+
+25
+00:00:56,000 --> 00:00:56,800
+rate.
+
+26
+00:00:57,140 --> 00:00:59,550
+That's the ten-year Treasury yield plus the
+
+27
+00:00:59,600 --> 00:01:00,400
+lender's margin.
+
+28
+00:01:01,020 --> 00:01:03,290
+In December twenty twenty-six the ten-year
+
+29
+00:01:03,340 --> 00:01:05,850
+is sitting near five percent, so with a two
+
+30
+00:01:05,900 --> 00:01:08,580
+point margin the expected rate is about seven.
+
+31
+00:01:09,160 --> 00:01:10,020
+Here's our example.
+
+32
+00:01:10,700 --> 00:01:12,300
+A seventy-five year old homeowner.
+
+33
+00:01:13,100 --> 00:01:15,560
+HUD says the average borrower is almost seventy-five,
+
+34
+00:01:15,940 --> 00:01:17,540
+so this is the typical case.
+
+35
+00:01:18,220 --> 00:01:20,060
+The house is worth five hundred thousand dollars,
+
+36
+00:01:20,660 --> 00:01:21,460
+paid off.
+
+37
+00:01:21,840 --> 00:01:24,610
+At seven percent, HUD's factor for a seventy-five
+
+38
+00:01:24,660 --> 00:01:27,140
+year old is point four zero zero.
+
+39
+00:01:27,190 --> 00:01:29,640
+Five hundred thousand, times point four.
+
+40
+00:01:30,020 --> 00:01:32,350
+The principal limit… is two hundred thousand
+
+41
+00:01:32,400 --> 00:01:33,200
+dollars.
+
+42
+00:01:33,440 --> 00:01:34,700
+That's the whole slice.
+
+43
+00:01:35,240 --> 00:01:36,040
+Not five hundred.
+
+44
+00:01:36,090 --> 00:01:36,890
+Two hundred.
+
+45
+00:01:37,460 --> 00:01:38,960
+And the factor moves fast.
+
+46
+00:01:39,500 --> 00:01:42,020
+The same house at sixty-five gets point three
+
+47
+00:01:42,070 --> 00:01:44,380
+three three… one hundred sixty-six thousand
+
+48
+00:01:44,430 --> 00:01:45,170
+five hundred.
+
+49
+00:01:45,220 --> 00:01:48,180
+The government also caps the house itself.
+
+50
+00:01:48,820 --> 00:01:51,150
+For twenty twenty-seven, HUD counts at most
+
+51
+00:01:51,200 --> 00:01:53,190
+one million, two hundred eighty-three thousand,
+
+52
+00:01:53,240 --> 00:01:55,160
+one hundred dollars of value.
+
+53
+00:01:55,720 --> 00:01:57,660
+A bigger house gets no bigger loan.
+
+54
+00:01:58,340 --> 00:01:59,160
+How to check yours:
+
+55
+00:01:59,860 --> 00:02:02,010
+ask the lender for the principal limit factor
+
+56
+00:02:02,060 --> 00:02:02,860
+on your quote.
+
+57
+00:02:03,440 --> 00:02:04,240
+Now the fees.
+
+58
+00:02:04,900 --> 00:02:06,380
+Two hundred thousand is the limit.
+
+59
+00:02:06,820 --> 00:02:09,050
+It is not what reaches you, because the loan
+
+60
+00:02:09,100 --> 00:02:11,590
+pays its own closing costs out of that limit
+
+61
+00:02:11,640 --> 00:02:12,830
+before you see a dollar.
+
+62
+00:02:12,880 --> 00:02:15,980
+First, the FHA insurance premium.
+
+63
+00:02:16,520 --> 00:02:17,940
+Two percent of the house value,
+
+64
+00:02:18,240 --> 00:02:19,040
+not the loan.
+
+65
+00:02:19,360 --> 00:02:22,240
+Five hundred thousand, times two percent… ten
+
+66
+00:02:22,290 --> 00:02:24,400
+thousand dollars, charged at closing.
+
+67
+00:02:24,920 --> 00:02:26,900
+Second, the origination fee.
+
+68
+00:02:27,500 --> 00:02:28,960
+HUD caps it at six thousand dollars,
+
+69
+00:02:29,580 --> 00:02:31,520
+and on a five hundred thousand dollar house
+
+70
+00:02:31,880 --> 00:02:33,640
+the formula lands right at the cap.
+
+71
+00:02:34,060 --> 00:02:34,880
+Six thousand.
+
+72
+00:02:35,380 --> 00:02:37,640
+Third, the ordinary closing costs.
+
+73
+00:02:38,040 --> 00:02:40,010
+Appraisal, title, recording.
+
+74
+00:02:40,060 --> 00:02:42,440
+Call it three thousand in this example;
+
+75
+00:02:42,980 --> 00:02:44,320
+your estimate will show yours.
+
+76
+00:02:44,980 --> 00:02:47,490
+Nineteen thousand dollars, gone before the
+
+77
+00:02:47,540 --> 00:02:48,940
+first dollar reaches you.
+
+78
+00:02:49,500 --> 00:02:52,010
+Two hundred thousand becomes one hundred eighty-one
+
+79
+00:02:52,060 --> 00:02:52,860
+thousand.
+
+80
+00:02:52,960 --> 00:02:54,800
+And here is the line most people miss.
+
+81
+00:02:55,440 --> 00:02:57,600
+On an adjustable-rate reverse mortgage,
+
+82
+00:02:58,060 --> 00:03:00,190
+HUD only lets you take sixty percent of the
+
+83
+00:03:00,240 --> 00:03:01,800
+limit in the first twelve months,
+
+84
+00:03:02,240 --> 00:03:03,750
+and the fees count against it.
+
+85
+00:03:03,800 --> 00:03:06,700
+Sixty percent of two hundred thousand is one
+
+86
+00:03:06,750 --> 00:03:08,080
+hundred twenty thousand.
+
+87
+00:03:08,320 --> 00:03:10,220
+Subtract the nineteen thousand in costs…
+
+88
+00:03:10,920 --> 00:03:13,060
+one hundred and one thousand dollars in cash,
+
+89
+00:03:13,480 --> 00:03:14,280
+year one.
+
+90
+00:03:14,540 --> 00:03:15,460
+The rest waits.
+
+91
+00:03:16,960 --> 00:03:18,220
+So that's the check.
+
+92
+00:03:18,940 --> 00:03:19,740
+Now the clock,
+
+93
+00:03:20,240 --> 00:03:22,740
+because a reverse mortgage has no monthly payment,
+
+94
+00:03:23,060 --> 00:03:25,440
+and that is exactly why the balance grows.
+
+95
+00:03:26,040 --> 00:03:28,270
+Interest and the half-percent insurance premium
+
+96
+00:03:28,320 --> 00:03:30,260
+get added to the loan every month.
+
+97
+00:03:30,780 --> 00:03:33,240
+You pay nothing; the house pays later.
+
+98
+00:03:34,020 --> 00:03:35,670
+Take the one hundred and one thousand as a
+
+99
+00:03:35,720 --> 00:03:38,430
+lump sum, add the nineteen thousand in financed
+
+100
+00:03:38,480 --> 00:03:41,230
+costs, and the balance starts at one hundred
+
+101
+00:03:41,280 --> 00:03:42,300
+twenty thousand dollars.
+
+102
+00:03:42,760 --> 00:03:45,130
+At a seven percent note rate plus the half
+
+103
+00:03:45,180 --> 00:03:45,980
+percent…
+
+104
+00:03:46,240 --> 00:03:48,380
+seven and a half, compounding monthly.
+
+105
+00:03:49,000 --> 00:03:49,900
+After ten years:
+
+106
+00:03:50,740 --> 00:03:52,100
+two hundred fifty-three thousand.
+
+107
+00:03:52,620 --> 00:03:55,820
+After fifteen: three hundred sixty-eight thousand.
+
+108
+00:03:56,320 --> 00:03:58,870
+After twenty: five hundred thirty-five thousand
+
+109
+00:03:58,920 --> 00:03:59,720
+dollars.
+
+110
+00:03:59,960 --> 00:04:02,460
+More than the house was worth the day you signed.
+
+111
+00:04:03,040 --> 00:04:05,450
+If the house grows three percent a year it's
+
+112
+00:04:05,500 --> 00:04:07,480
+worth about nine hundred thousand by then,
+
+113
+00:04:07,720 --> 00:04:08,780
+so there's still equity.
+
+114
+00:04:09,320 --> 00:04:11,170
+But the one hundred and one thousand you took
+
+115
+00:04:11,220 --> 00:04:13,720
+cost five hundred thirty-five thousand of it.
+
+116
+00:04:14,180 --> 00:04:16,450
+To be fair to the product, two things on the
+
+117
+00:04:16,500 --> 00:04:18,040
+same page cut the other way.
+
+118
+00:04:18,520 --> 00:04:20,140
+The loan is non-recourse.
+
+119
+00:04:20,780 --> 00:04:23,310
+When it comes due, you or your heirs never
+
+120
+00:04:23,360 --> 00:04:25,650
+owe more than the lesser of the balance or
+
+121
+00:04:25,700 --> 00:04:27,840
+ninety-five percent of the appraised value;
+
+122
+00:04:28,480 --> 00:04:30,340
+FHA insurance eats the rest.
+
+123
+00:04:30,980 --> 00:04:32,650
+And if you leave money in the line of credit
+
+124
+00:04:32,700 --> 00:04:35,350
+instead of taking it, the unused line grows
+
+125
+00:04:35,400 --> 00:04:37,140
+at the same rate the balance does.
+
+126
+00:04:37,680 --> 00:04:40,050
+The eighty thousand left after year one is
+
+127
+00:04:40,100 --> 00:04:42,550
+about one hundred sixty-nine thousand of borrowing
+
+128
+00:04:42,600 --> 00:04:45,270
+room ten years later, and the lender cannot
+
+129
+00:04:45,320 --> 00:04:46,120
+freeze it.
+
+130
+00:04:46,480 --> 00:04:49,070
+How to check yours: the lender must give you
+
+131
+00:04:49,120 --> 00:04:51,310
+an amortization schedule before closing.
+
+132
+00:04:51,360 --> 00:04:54,300
+Find the year-ten and year-twenty balances.
+
+133
+00:04:55,040 --> 00:04:56,780
+That's the clock, in your numbers.
+
+134
+00:04:57,580 --> 00:04:59,360
+Now the five things that make it due.
+
+135
+00:05:00,040 --> 00:05:01,130
+These are in the loan agreement,
+
+136
+00:05:01,180 --> 00:05:03,000
+and each one stands alone.
+
+137
+00:05:03,920 --> 00:05:04,720
+One.
+
+138
+00:05:04,880 --> 00:05:06,620
+Property taxes, homeowner's insurance,
+
+139
+00:05:07,020 --> 00:05:08,060
+and association dues.
+
+140
+00:05:08,680 --> 00:05:09,700
+You still pay them.
+
+141
+00:05:10,300 --> 00:05:12,020
+Miss them, and the loan is in default.
+
+142
+00:05:12,660 --> 00:05:14,550
+If the lender's financial assessment doubts
+
+143
+00:05:14,600 --> 00:05:16,750
+you can carry them, part of your limit gets
+
+144
+00:05:16,800 --> 00:05:19,270
+set aside to pay them, and your check shrinks.
+
+145
+00:05:19,320 --> 00:05:20,220
+Two.
+
+146
+00:05:20,820 --> 00:05:23,020
+The house must stay your principal residence,
+
+147
+00:05:23,300 --> 00:05:25,120
+and you certify that every year.
+
+148
+00:05:25,680 --> 00:05:26,280
+Three.
+
+149
+00:05:26,330 --> 00:05:27,300
+Twelve months.
+
+150
+00:05:28,040 --> 00:05:30,060
+Be away for twelve consecutive months,
+
+151
+00:05:30,440 --> 00:05:32,600
+a nursing home, a long stay with family,
+
+152
+00:05:32,900 --> 00:05:34,200
+and the loan becomes due.
+
+153
+00:05:34,800 --> 00:05:35,600
+Four.
+
+154
+00:05:35,760 --> 00:05:36,560
+The spouse.
+
+155
+00:05:36,960 --> 00:05:38,480
+If one of you isn't on the loan,
+
+156
+00:05:38,760 --> 00:05:41,170
+they have to be listed at closing as an eligible
+
+157
+00:05:41,220 --> 00:05:42,570
+non-borrowing spouse.
+
+158
+00:05:42,620 --> 00:05:45,600
+A spouse added later, or married later,
+
+159
+00:05:45,740 --> 00:05:47,130
+has no right to stay.
+
+160
+00:05:47,180 --> 00:05:48,530
+Five.
+
+161
+00:05:48,580 --> 00:05:49,110
+The exit.
+
+162
+00:05:49,160 --> 00:05:52,150
+When the last borrower dies, the lender sends
+
+163
+00:05:52,200 --> 00:05:54,790
+notice, and the balance is due within thirty
+
+164
+00:05:54,840 --> 00:05:55,640
+days.
+
+165
+00:05:55,900 --> 00:05:58,090
+The servicer can grant ninety-day extensions
+
+166
+00:05:58,140 --> 00:06:00,260
+while the family sells or refinances,
+
+167
+00:06:01,020 --> 00:06:02,840
+but it's a clock, not a courtesy.
+
+168
+00:06:03,480 --> 00:06:05,920
+A reverse mortgage fits a particular person:
+
+169
+00:06:06,640 --> 00:06:07,880
+staying in the house for years,
+
+170
+00:06:08,360 --> 00:06:09,900
+house-rich and cash-short,
+
+171
+00:06:10,620 --> 00:06:12,310
+taxes and insurance comfortably covered,
+
+172
+00:06:12,360 --> 00:06:14,860
+and nobody counting on the equity later.
+
+173
+00:06:15,520 --> 00:06:17,840
+For that person, the loan does what it says.
+
+174
+00:06:19,520 --> 00:06:22,270
+For anyone else, the big number on page twelve
+
+175
+00:06:22,320 --> 00:06:24,220
+is the one they find out about last.
+
+176
+00:06:24,820 --> 00:06:27,930
+Read the factor, the fees, and the clock before
+
+177
+00:06:27,980 --> 00:06:30,020
+the counseling session, not after.
+
+178
+00:06:30,520 --> 00:06:33,490
+A fee-only fiduciary or the HUD-approved counselor
+
+179
+00:06:33,540 --> 00:06:35,730
+you're required to see can run them in your
+
+180
+00:06:35,780 --> 00:06:36,580
+numbers.
+
+181
+00:06:37,260 --> 00:06:38,930
+Subscribe if you'd rather read the fine print
+
+182
+00:06:38,980 --> 00:06:40,020
+before you sign it.
+
+183
+00:06:40,460 --> 00:06:42,260
+New numbers every Tuesday and Friday.
+
+184
+00:06:43,000 --> 00:06:44,660
+Will your money last as long as you do?
