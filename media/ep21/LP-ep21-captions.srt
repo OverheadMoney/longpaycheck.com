@@ -1,0 +1,663 @@
+1
+00:00:00,000 --> 00:00:02,170
+Two thousand four hundred dollars a month for
+
+2
+00:00:02,220 --> 00:00:03,020
+life…
+
+3
+00:00:03,120 --> 00:00:05,030
+or four hundred thousand dollars,
+
+4
+00:00:05,080 --> 00:00:05,880
+today.
+
+5
+00:00:06,080 --> 00:00:08,330
+Take the cash and draw the same two thousand
+
+6
+00:00:08,380 --> 00:00:11,050
+four hundred a month, and at four percent the
+
+7
+00:00:11,100 --> 00:00:13,200
+account hits zero at age eighty-five.
+
+8
+00:00:13,760 --> 00:00:16,210
+Four out of ten men who retire at sixty-five
+
+9
+00:00:16,260 --> 00:00:18,090
+are still alive at eighty-five.
+
+10
+00:00:18,140 --> 00:00:19,640
+Five out of ten women.
+
+11
+00:00:20,200 --> 00:00:21,550
+That's the pension decision.
+
+12
+00:00:21,600 --> 00:00:24,660
+One envelope, two numbers, and a deadline.
+
+13
+00:00:25,100 --> 00:00:27,210
+By the end you'll know what the lump sum is
+
+14
+00:00:27,260 --> 00:00:30,060
+really worth, which age the two choices cross,
+
+15
+00:00:30,520 --> 00:00:32,750
+and the three things the pension pays for that
+
+16
+00:00:32,800 --> 00:00:33,940
+the cash doesn't.
+
+17
+00:00:34,200 --> 00:00:35,220
+Let's run it.
+
+18
+00:00:35,580 --> 00:00:36,380
+The number.
+
+19
+00:00:36,560 --> 00:00:37,360
+Here's the example.
+
+20
+00:00:37,900 --> 00:00:39,540
+A worker retiring at sixty-five.
+
+21
+00:00:40,220 --> 00:00:42,420
+The plan offers a single-life pension of two
+
+22
+00:00:42,470 --> 00:00:44,200
+thousand four hundred dollars a month,
+
+23
+00:00:44,620 --> 00:00:46,150
+twenty-eight thousand eight hundred a year,
+
+24
+00:00:46,200 --> 00:00:48,780
+for as long as she lives, and nothing after.
+
+25
+00:00:49,200 --> 00:00:51,630
+Or a lump sum of four hundred thousand dollars,
+
+26
+00:00:51,680 --> 00:00:53,200
+rolled into an IRA.
+
+27
+00:00:54,140 --> 00:00:55,630
+Four hundred thousand sounds like more.
+
+28
+00:00:55,680 --> 00:00:58,440
+It's thirteen point nine years of checks.
+
+29
+00:00:59,180 --> 00:01:01,250
+So the first age that matters is sixty-five
+
+30
+00:01:01,300 --> 00:01:03,340
+plus fourteen… seventy-nine.
+
+31
+00:01:04,100 --> 00:01:06,030
+Live past seventy-nine and the pension has
+
+32
+00:01:06,080 --> 00:01:07,630
+paid out more than the lump sum,
+
+33
+00:01:07,680 --> 00:01:09,340
+before any interest at all.
+
+34
+00:01:09,700 --> 00:01:11,120
+But the cash earns something.
+
+35
+00:01:11,540 --> 00:01:14,080
+So run the real question: how long does four
+
+36
+00:01:14,130 --> 00:01:16,170
+hundred thousand last, drawing two thousand
+
+37
+00:01:16,220 --> 00:01:17,300
+four hundred a month?
+
+38
+00:01:17,840 --> 00:01:20,040
+At three percent: eighteen years.
+
+39
+00:01:20,460 --> 00:01:21,260
+Age eighty-three.
+
+40
+00:01:21,680 --> 00:01:23,720
+At four percent: twenty years.
+
+41
+00:01:24,000 --> 00:01:24,730
+Age eighty-five.
+
+42
+00:01:24,780 --> 00:01:27,700
+At five percent: twenty-four years.
+
+43
+00:01:28,040 --> 00:01:28,840
+Age eighty-nine.
+
+44
+00:01:29,420 --> 00:01:32,420
+At six percent, every year, with no bad years:
+
+45
+00:01:32,920 --> 00:01:33,720
+thirty years.
+
+46
+00:01:33,920 --> 00:01:34,720
+Ninety-five.
+
+47
+00:01:35,220 --> 00:01:36,420
+Now the other side of that.
+
+48
+00:01:36,880 --> 00:01:39,290
+The Social Security actuaries' life table says
+
+49
+00:01:39,340 --> 00:01:41,970
+a sixty-five year old man has a forty-two percent
+
+50
+00:01:42,020 --> 00:01:43,440
+chance of reaching eighty-five.
+
+51
+00:01:43,960 --> 00:01:45,850
+A woman, fifty-four percent.
+
+52
+00:01:45,900 --> 00:01:48,710
+One in five men and one in three women reach
+
+53
+00:01:48,760 --> 00:01:49,130
+ninety.
+
+54
+00:01:49,180 --> 00:01:52,270
+So at four percent, the lump sum fails before
+
+55
+00:01:52,320 --> 00:01:54,340
+death for about half the people in the room.
+
+56
+00:01:54,800 --> 00:01:56,020
+The pension doesn't fail.
+
+57
+00:01:56,380 --> 00:01:57,820
+It just stops when you do.
+
+58
+00:01:58,360 --> 00:01:59,160
+How to check yours:
+
+59
+00:01:59,780 --> 00:02:02,380
+take the lump sum, divide by the annual pension.
+
+60
+00:02:02,800 --> 00:02:04,220
+That's the years to break even.
+
+61
+00:02:04,660 --> 00:02:05,560
+Add it to your age.
+
+62
+00:02:05,980 --> 00:02:06,900
+That's the first number.
+
+63
+00:02:08,280 --> 00:02:10,320
+What the lump sum is really worth.
+
+64
+00:02:11,160 --> 00:02:13,320
+Here's the line almost nobody reads.
+
+65
+00:02:14,100 --> 00:02:16,250
+The plan didn't pick four hundred thousand.
+
+66
+00:02:16,300 --> 00:02:19,200
+Federal law sets a floor on the lump sum:
+
+67
+00:02:19,780 --> 00:02:21,280
+the present value of your pension,
+
+68
+00:02:21,640 --> 00:02:24,010
+using interest rates the IRS publishes every
+
+69
+00:02:24,060 --> 00:02:26,890
+month and a mortality table the IRS publishes
+
+70
+00:02:26,940 --> 00:02:27,740
+every year.
+
+71
+00:02:28,280 --> 00:02:30,180
+The rates matter more than anything.
+
+72
+00:02:30,840 --> 00:02:33,670
+For October twenty twenty-six the IRS segment
+
+73
+00:02:33,720 --> 00:02:36,500
+rates were five point two one, six point one
+
+74
+00:02:36,550 --> 00:02:39,090
+three, and six point eight five percent.
+
+75
+00:02:39,140 --> 00:02:42,200
+When rates go up, the lump sum goes down,
+
+76
+00:02:42,620 --> 00:02:44,970
+because a higher rate means less cash is needed
+
+77
+00:02:45,020 --> 00:02:47,300
+today to pay the same stream later.
+
+78
+00:02:48,160 --> 00:02:50,250
+Rates have been rising, so lump sums offered
+
+79
+00:02:50,300 --> 00:02:52,530
+this year are smaller than the same pension
+
+80
+00:02:52,580 --> 00:02:54,080
+would have produced two years ago.
+
+81
+00:02:55,060 --> 00:02:55,960
+Run it the other way.
+
+82
+00:02:56,560 --> 00:02:58,600
+For our worker to come out ahead with the cash,
+
+83
+00:02:58,960 --> 00:03:00,950
+the four hundred thousand has to earn what
+
+84
+00:03:01,000 --> 00:03:03,160
+the pension is implicitly paying her.
+
+85
+00:03:03,660 --> 00:03:05,810
+Live to eighty-five, and that's three point
+
+86
+00:03:05,860 --> 00:03:07,900
+nine percent a year, every year.
+
+87
+00:03:08,500 --> 00:03:11,110
+Live to ninety: five point three percent.
+
+88
+00:03:11,160 --> 00:03:13,780
+Live to ninety-five: six percent.
+
+89
+00:03:14,400 --> 00:03:16,970
+And that's with no fees, no bad sequence of
+
+90
+00:03:17,020 --> 00:03:19,340
+years, and no spending the principal early.
+
+91
+00:03:20,220 --> 00:03:22,200
+Which brings up the other side of the fairness.
+
+92
+00:03:22,860 --> 00:03:25,240
+The pension is only as good as the plan.
+
+93
+00:03:25,860 --> 00:03:28,390
+If a private plan fails, the federal Pension
+
+94
+00:03:28,440 --> 00:03:30,940
+Benefit Guaranty Corporation steps in,
+
+95
+00:03:31,360 --> 00:03:33,360
+and for plans ending in twenty twenty-seven
+
+96
+00:03:33,660 --> 00:03:35,710
+it guarantees up to eight thousand one hundred
+
+97
+00:03:35,760 --> 00:03:37,960
+thirteen dollars a month at sixty-five.
+
+98
+00:03:38,720 --> 00:03:41,210
+Our two thousand four hundred is well inside
+
+99
+00:03:41,260 --> 00:03:42,060
+that.
+
+100
+00:03:42,120 --> 00:03:43,060
+Most benefits are.
+
+101
+00:03:43,740 --> 00:03:45,510
+A government or church plan is a different
+
+102
+00:03:45,560 --> 00:03:46,360
+conversation,
+
+103
+00:03:46,740 --> 00:03:48,380
+and so is a multiemployer plan,
+
+104
+00:03:48,580 --> 00:03:50,420
+where the guarantee is far lower.
+
+105
+00:03:51,520 --> 00:03:52,400
+How to check yours:
+
+106
+00:03:53,200 --> 00:03:55,410
+ask the plan for the interest rate and mortality
+
+107
+00:03:55,460 --> 00:03:58,100
+table behind your lump sum, in writing.
+
+108
+00:03:58,740 --> 00:03:59,860
+They have to tell you.
+
+109
+00:04:00,400 --> 00:04:02,560
+Then ask what the lump sum would be next year.
+
+110
+00:04:03,080 --> 00:04:04,840
+If your start date is near January,
+
+111
+00:04:05,180 --> 00:04:07,500
+that question can move the number by thousands.
+
+112
+00:04:08,500 --> 00:04:11,220
+The three things the cash doesn't buy.
+
+113
+00:04:12,340 --> 00:04:12,910
+One.
+
+114
+00:04:12,960 --> 00:04:13,920
+Longevity insurance.
+
+115
+00:04:14,860 --> 00:04:16,940
+The pension pays for a life you can't predict,
+
+116
+00:04:17,440 --> 00:04:19,230
+and it pays the most to the people who live
+
+117
+00:04:19,280 --> 00:04:21,890
+longest, which is exactly when a drawn-down
+
+118
+00:04:21,940 --> 00:04:22,880
+account is empty.
+
+119
+00:04:23,800 --> 00:04:24,600
+Two.
+
+120
+00:04:24,760 --> 00:04:25,560
+The survivor.
+
+121
+00:04:26,080 --> 00:04:28,480
+Our two thousand four hundred is single-life.
+
+122
+00:04:29,180 --> 00:04:31,460
+Pick the joint-and-fifty-percent option instead
+
+123
+00:04:31,800 --> 00:04:34,010
+and the check drops, roughly to two thousand
+
+124
+00:04:34,060 --> 00:04:36,030
+one hundred sixty in a typical plan,
+
+125
+00:04:36,080 --> 00:04:38,730
+but half of it keeps coming to a spouse for
+
+126
+00:04:38,780 --> 00:04:39,580
+her life.
+
+127
+00:04:39,980 --> 00:04:42,220
+The lump sum has no survivor option.
+
+128
+00:04:42,500 --> 00:04:45,190
+It's just a balance, and whatever is left when
+
+129
+00:04:45,240 --> 00:04:47,200
+you die is the survivor benefit,
+
+130
+00:04:47,660 --> 00:04:49,500
+whether that's a lot or nothing.
+
+131
+00:04:50,420 --> 00:04:51,220
+Three.
+
+132
+00:04:51,340 --> 00:04:52,140
+Discipline.
+
+133
+00:04:52,340 --> 00:04:54,300
+The pension can't be spent on a roof,
+
+134
+00:04:54,680 --> 00:04:56,320
+a wedding, or a bad year.
+
+135
+00:04:56,920 --> 00:04:59,550
+A lump sum can, and the cost of a withdrawal
+
+136
+00:04:59,600 --> 00:05:02,280
+in year two compounds for the rest of the plan.
+
+137
+00:05:02,820 --> 00:05:04,780
+And one thing the pension doesn't buy:
+
+138
+00:05:05,540 --> 00:05:06,340
+a raise.
+
+139
+00:05:06,720 --> 00:05:08,810
+Most private pensions have no cost-of-living
+
+140
+00:05:08,860 --> 00:05:09,660
+adjustment.
+
+141
+00:05:09,920 --> 00:05:11,730
+Two thousand four hundred dollars in twenty
+
+142
+00:05:11,780 --> 00:05:13,720
+years, at three percent inflation,
+
+143
+00:05:14,000 --> 00:05:15,450
+buys what one thousand three hundred thirty
+
+144
+00:05:15,500 --> 00:05:16,800
+does today.
+
+145
+00:05:17,400 --> 00:05:20,050
+The lump sum, invested, has a chance to keep
+
+146
+00:05:20,100 --> 00:05:20,810
+up.
+
+147
+00:05:20,860 --> 00:05:22,280
+The pension never will.
+
+148
+00:05:23,900 --> 00:05:25,060
+Who the lump sum fits:
+
+149
+00:05:25,780 --> 00:05:27,970
+someone with other guaranteed income that already
+
+150
+00:05:28,020 --> 00:05:31,090
+covers the bills, poor health or a family history
+
+151
+00:05:31,140 --> 00:05:33,480
+that says so, a plan that's underfunded,
+
+152
+00:05:33,980 --> 00:05:36,450
+or a spouse who'd be better served by an inherited
+
+153
+00:05:36,500 --> 00:05:38,420
+IRA than a survivor option.
+
+154
+00:05:38,980 --> 00:05:39,980
+Who the pension fits:
+
+155
+00:05:40,720 --> 00:05:42,440
+anyone whose bills depend on it,
+
+156
+00:05:42,640 --> 00:05:44,820
+and anyone who'd rather not manage four hundred
+
+157
+00:05:44,870 --> 00:05:46,780
+thousand dollars through a bad decade.
+
+158
+00:05:47,400 --> 00:05:49,430
+The number to take to the table is the cross-over
+
+159
+00:05:49,480 --> 00:05:50,280
+age.
+
+160
+00:05:50,640 --> 00:05:52,550
+Ours was eighty-five at four percent.
+
+161
+00:05:52,600 --> 00:05:55,330
+A fee-only fiduciary can run yours with your
+
+162
+00:05:55,380 --> 00:05:58,150
+plan's actual lump sum, your actual rates,
+
+163
+00:05:58,200 --> 00:05:59,500
+and both of your ages.
+
+164
+00:06:00,160 --> 00:06:01,460
+Subscribe for the next number.
+
+165
+00:06:01,960 --> 00:06:03,760
+New numbers every Tuesday and Friday.
+
+166
+00:06:04,480 --> 00:06:06,220
+Will your money last as long as you do?
