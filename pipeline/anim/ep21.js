@@ -55,7 +55,7 @@ function survBar(label, pct, k, col, o = {}) {
   let s = T(0, -14, label, {size: 18, ls: 2, fill: C.cream, weight: 900});
   s += R(0, 0, 520, 46, {fill: '#2B3447', rx: 8}) + R(0, 0, 520 * pct / 100 * e, 46, {fill: col, rx: 8});
   s += T(532, 34, Math.round(pct * e) + '%', {font: 'anton', size: 40, fill: col});
-  return G(s, {x: o.x, y: o.y, op: e});
+  return G(s, {x: o.x, y: o.y, s: o.s, op: e});
 }
 // IRS rate card 520x250
 function rateCard(k, o = {}) {
@@ -109,8 +109,8 @@ scene(0, K.decision - .2, (lt, t) => {
   s += T(200, 650, 'AGE 65', {size: 20, ls: 4, fill: C.cream, weight: 900, op: dk}) + T(1220, 650, 'AGE 85', {size: 20, ls: 4, fill: C.block, anchor: 'end', weight: 900, op: ease(P(t, K.zero85, .4))});
   const z = countTo(t, K.zero85, 85, .8);
   if (z > 0) s += T(200, 860, 'EMPTY AT ' + Math.round(z), {font: 'anton', size: 150, fill: C.block, op: P(t, K.zero85, .2)});
-  s += survBar('MEN · STILL ALIVE AT 85', 42, P(t, K.men42, .9), '#7CD9A5', {x: 1300, y: 760});
-  s += survBar('WOMEN · STILL ALIVE AT 85', 54, P(t, K.women54, .9), '#7CD9A5', {x: 1300, y: 880});
+  s += survBar('MEN · STILL ALIVE AT 85', 42, P(t, K.men42, .9), '#7CD9A5', {x: 1180, y: 790, s: .85});
+  s += survBar('WOMEN · STILL ALIVE AT 85', 54, P(t, K.women54, .9), '#7CD9A5', {x: 1180, y: 900, s: .85});
   s += grade(.2) + dim(.25, {inner: .4});
   return s;
 }, .4);
@@ -230,7 +230,7 @@ scene(K.crossover - .2, K.subscribe - .2, (lt, t) => {
   const v = countTo(t, K.ours85, 85, .8);
   if (v > 0) s += T(200, 480, Math.round(v).toString(), {font: 'anton', size: 220, fill: C.gold, op: P(t, K.ours85, .2)});
   s += T(206, 540, 'AT 4% · OUR EXAMPLE', {size: 26, ls: 5, fill: C.cream, weight: 900, op: ease(P(t, K.ours85 + .8, .5))});
-  s += listAt(t, null, [[K.fiduciary, 'A fee-only fiduciary runs yours: your plan’s lump sum, your rates, both your ages']], {y: 660, size: 28, gap: 70, numbered: false});
+  s += listAt(t, null, [[K.fiduciary, 'A fee-only fiduciary runs yours:'], [K.fiduciary + .15, 'your plan’s lump sum, your rates, both your ages']], {y: 640, size: 28, gap: 44, numbered: false});
   s += grade(.2) + dim(.25, {inner: .4});
   return s;
 }, .5);
