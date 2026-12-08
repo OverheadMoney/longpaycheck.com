@@ -6,6 +6,8 @@ import sys, json, subprocess, asyncio, os
 from playwright.async_api import async_playwright
 FPS = 60; TAIL = 2.5; DPR = 1.5
 EP = {
+ 'ep21': dict(scenes='ep21b.js', words='/home/claude/ep21/words.json', mix='/home/claude/ep21/audio/LP-ep21-mix.wav',
+             bed='/home/claude/ep21/audio/bed.wav', title='Pension or Lump Sum: $2,400 a Month vs $400,000, and the Age the Money Runs Out', bedstart=20.0),
  'ep20': dict(scenes='ep20b.js', words='/home/claude/ep20/words.json', mix='/home/claude/ep20/audio/LP-ep20-mix.wav',
              bed='/home/claude/ep20/audio/bed.wav', title='The Reverse Mortgage Fine Print: $500,000 House, $101,000 in Hand, $535,000 Owed', bedstart=13.7),
  'ep19': dict(scenes='ep19b.js', words='/home/claude/ep19/words.json', mix='/home/claude/ep19/audio/LP-ep19-mix.wav',

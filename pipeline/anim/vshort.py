@@ -7,6 +7,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 import shorts, sfx
 FPS = 60; DPR = 2; TAIL = 2.5
 VSHORTS = {
+ 'ep21-A': dict(ep='ep21', scene='ep21A_v.js', cuts=[(0.0, 19.9)], hook=['$2,400 A MONTH OR', '$400,000? EMPTY AT 85.'], tail=.5, loop=True),
+ 'ep21-B': dict(ep='ep21', scene='ep21B_v.js', cuts=[(96.8, 117.9)], hook=['42% OF MEN REACH 85.', 'THE CASH DOESN’T.'], tail=.5, loop=True),
+ 'ep21-C': dict(ep='ep21', scene='ep21C_v.js', cuts=[(160.7, 167.4), (175.0, 193.9)], hook=['THE LUMP SUM HAS TO', 'EARN 3.9%. EVERY YEAR.'], tail=.5, loop=True),
  'ep20-A': dict(ep='ep20', scene='ep20A_v.js', cuts=[(0.0, 17.8)], hook=['$500K HOUSE. $101K CHECK.', '$535,000 OWED.'], tail=.5, loop=True),
  'ep20-B': dict(ep='ep20', scene='ep20B_v.js', cuts=[(164.8, 172.6), (183.6, 195.6)], hook=['$19,000 GONE BEFORE', 'THE FIRST DOLLAR.'], tail=.5, loop=True),
  'ep20-C': dict(ep='ep20', scene='ep20C_v.js', cuts=[(325.5, 334.4), (347.0, 355.5)], hook=['12 MONTHS AWAY', 'AND IT’S DUE.'], tail=.5, loop=True),

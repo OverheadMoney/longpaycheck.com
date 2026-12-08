@@ -142,7 +142,20 @@ def C_ep20():
     s += T(60, 690, 'REVERSE MORTGAGE · $500,000 HOUSE · READ LINE BY LINE', 44, CREAM)
     return s
 
+def C_ep21():
+    # pension vs lump sum: the monthly check for life vs the cash that runs out at 85
+    s = R(0, 0, 1280, 720, RED)
+    s += T(60, 180, 'PENSION OR LUMP SUM?', 150, WHITE, ls=-2, fit=1160, extra='filter="url(#sh)"')
+    full = 1100; w1, w2 = full, 760
+    s += R(60, 250, w1, 150, NAVY, 8, 'filter="url(#sh)"') + T(90, 355, 'PENSION', 70, WHITE) + T(60 + w1 - 24, 355, '$2,400/MO · FOR LIFE', 70, GOLD, anchor='end')
+    s += R(60, 440, w2, 150, GOLD, 8, 'filter="url(#sh)"') + T(90, 545, 'LUMP SUM', 70, INK) + T(60 + w2 + 30, 545, 'GONE AT 85', 70, WHITE)
+    s += T(60, 690, '$400,000 · DRAWING $2,400 A MONTH AT 4%', 44, CREAM)
+    return s
+
 THUMBS = {
+    'ep21-A-navy':   lambda: A('ep21', '$2,400 A MONTH.', 'OR $400,000?', dx=120, size1=190),
+    'ep21-B-yellow': lambda: B('ep21', '$400,000.', 'EMPTY AT 85.', dx=180, size1=220),
+    'ep21-C-red':    C_ep21,
     'ep20-A-navy':   lambda: A('ep20', '$500K HOUSE.', '$101K CHECK.', dx=120, size1=200),
     'ep20-B-yellow': lambda: B('ep20', '$101K OUT.', '$535K OWED.', dx=180, size1=210),
     'ep20-C-red':    C_ep20,

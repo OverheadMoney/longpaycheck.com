@@ -1,0 +1,60 @@
+TITLE
+Pension or Lump Sum: $2,400 a Month vs $400,000, and the Age the Money Runs Out
+
+DESCRIPTION
+A worker retiring at 65 is offered $2,400 a month for life, or $400,000 today. Take the cash and draw the same $2,400 a month, and at 4% the account is empty at 85. The Social Security life table says four in ten men and five in ten women who reach 65 are still alive at 85. This episode runs the pension decision with the official numbers: the payback age, the age the money runs out at 3%, 4%, 5% and 6%, the IRS interest rates that set the floor under every lump-sum offer, the return the cash has to earn to win, what the PBGC guarantees if the plan fails, and the three things the pension pays for that the cash doesn't.
+
+What's in this episode:
+0:00 The number: $2,400 a month or $400,000; empty at 85
+0:20 What you'll know by the end
+0:35 One · The number (payback: $400,000 ÷ $28,800 = 13.9 years → age 79; how long the cash lasts at 3/4/5/6%: ages 83, 85, 89, 95)
+1:35 The other side: the SSA life table (42% of men and 54% of women reach 85; 21% and 32% reach 90)
+1:58 How to check yours: lump sum ÷ annual pension
+2:08 Two · What the lump sum is really worth (the IRS floor: October 2026 segment rates 5.21% / 6.13% / 6.85%; rates up, lump sum down)
+2:55 Run it the other way: the cash must earn 3.9% to 85, 5.3% to 90, 6.0% to 95; the PBGC 2027 guarantee, $8,113.64 a month at 65
+3:51 How to check yours: the rate and mortality table, in writing; next year's number
+4:08 Three · The three things the cash doesn't buy (longevity insurance; the survivor, $2,400 → about $2,160 joint-and-50%; discipline)
+5:02 The one thing the pension doesn't buy: a raise ($2,400 → $1,330 in today's dollars after 20 years at 3%)
+5:23 Who each fits
+5:47 The cross-over age
+
+The worked example (stated assumptions): single-life pension $2,400 a month ($28,800 a year) vs a $400,000 lump sum, age 65. Drawing $2,400 a month from $400,000 at a flat return compounded monthly, no fees: lasts 18.0 years at 3% (age 83), 20.3 at 4% (85), 23.8 at 5% (89), 29.9 at 6% (95). Return the lump sum must earn to pay $2,400 a month to age 85 / 90 / 95: 3.89% / 5.26% / 6.01%. SSA 2022 period life table: of 100,000 born, 77,402 men are alive at 65 and 32,340 at 85 (41.8%); 86,231 women at 65 and 46,683 at 85 (54.1%); 16,504 men (21.3%) and 27,827 women (32.3%) at 90. Joint-and-50% at about 90% of the single-life amount is a typical plan example. $2,400 after 20 years at 3% inflation ≈ $1,329 in today's dollars.
+
+Sources
+• Social Security Administration, Office of the Chief Actuary, 2022 period life table (2025 Trustees Report)
+• IRS Notice 2026-70: minimum present value segment rates under §417(e)(3) for October 2026 (5.21%, 6.13%, 6.85%)
+• Internal Revenue Code §417(e)(3) and 26 CFR 1.417(e)-1: the minimum lump sum is the present value of the accrued benefit at the applicable interest rate and mortality table
+• IRS Notice 2026-27: applicable mortality table for 2027
+• Pension Benefit Guaranty Corporation, 2027 maximum monthly guarantee tables (posted Oct 19, 2026): $8,113.64 at age 65, straight-life annuity
+• PBGC FAQs: no cost-of-living adjustments on PBGC benefits; multiemployer plans have a separate, lower guarantee
+
+Educational only. Not financial, tax or legal advice, and not a recommendation to take or decline any pension election. The worker is an example, not a real person; the offer amounts, returns and inflation rate are stated assumptions, and your plan's actual lump sum, rates and your own ages will give a different answer. A fee-only fiduciary or a CPA can run your election both ways before the deadline. Narration uses a synthetic voice.
+
+Business: value@longpaycheck.com
+longpaycheck.com
+
+TAGS (14)
+pension lump sum, pension or lump sum, lump sum vs annuity, pension buyout, pension lump sum calculation, 417e segment rates, pension decision retirement, pbgc guarantee, pension survivor benefit, retirement income, retirement planning 2027, defined benefit pension, pension payout options, the long paycheck
+
+PLAYLIST: Run the Number
+END SCREEN: import from Ep20 + Subscribe; swap the video element to Ep20
+A/B/C thumbnails: media/ep21/test/ep21-A-navy.png, ep21-B-yellow.png, ep21-C-red.png
+CAPTIONS: media/ep21/LP-ep21-captions.srt
+SCHEDULE: Fri Dec 18, 2026, 6:00 AM PT · AI content: No · Altered content: No
+
+PINNED COMMENT (on the episode)
+The whole run is in the description: payback at 79, empty at 85 on 4%, and the 3.9% the cash has to earn to keep up. If you've had a lump-sum offer, did the plan tell you the interest rate behind it?
+
+SHORTS (Metricool, noon PT)
+A · Facebook Thu Dec 17 noon → YouTube/Instagram/TikTok Fri Dec 18 noon
+  Caption: $2,400 a month for life, or $400,000 today? Draw the same $2,400 from the cash and at 4% it's empty at 85. Four in ten men and five in ten women who reach 65 are still alive then (SSA life table). Full episode Friday on The Long Paycheck. Educational only, not financial advice. #pension #retirement #lumpsum #over65
+B · Sat Dec 19 noon (all)
+  Caption: 42% of men and 54% of women who reach 65 are still alive at 85. At 4%, a $400,000 lump sum drawing $2,400 a month is gone by then. The pension doesn't fail; it just stops when you do. Full episode on The Long Paycheck. Educational only, not financial advice. #pension #retirement #socialsecurity #over65
+C · Sun Dec 20 noon (all)
+  Caption: When IRS rates go up, the lump sum goes down. For the cash to beat a $2,400 pension, $400,000 has to earn 3.9% a year to 85, 5.3% to 90, 6% to 95, with no fees and no bad decade. Full episode on The Long Paycheck. Educational only, not financial advice. #pension #lumpsum #retirement #over65
+PINNED COMMENT (each short, as the channel): Full episode, with the payback age, the IRS floor and the cross-over age run line by line: https://youtu.be/VIDEO_ID
+
+PIN (Pinterest, board Retirement Income, Sat Dec 19 10 AM)
+Title: Pension or lump sum: $2,400 a month vs $400,000, and the age the money runs out
+Description: Take the $400,000 and draw the same $2,400 a month, and at 4% the account is empty at 85, while four in ten men and five in ten women are still alive. The Long Paycheck runs the pension decision with the SSA life table, the IRS rate floor and the PBGC guarantee, line by line. Educational only, not financial advice.
+Link: https://youtu.be/VIDEO_ID
