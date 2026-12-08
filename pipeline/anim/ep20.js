@@ -55,7 +55,7 @@ function plfTable(k, hi, kh, o = {}) {
   const ages = ['62', '65', '70', '75', '80'], rates = ['5.5%', '7.0%', '8.5%'];
   const F = [['—', '0.312', '—'], ['0.403', '0.333', '0.276'], ['—', '0.370', '—'], ['0.467', '0.400', '0.343'], ['—', '0.446', '—']];
   const cw = 130, rh = 56, x0 = 150;
-  let s = R(0, 0, x0 + rates.length * cw + 20, 70 + (ages.length + 1) * rh, {fill: C.cream, rx: 8});
+  let s = R(0, 0, x0 + rates.length * cw + 20, 140 + (ages.length + 1) * rh, {fill: C.cream, rx: 8});
   s += T(20, 40, 'HUD · PRINCIPAL LIMIT FACTORS', {size: 15, ls: 3, fill: C.ink, weight: 900}) + R(20, 52, x0 + rates.length * cw - 20, 3, {fill: C.ink});
   s += T(20, 100, 'AGE', {size: 14, ls: 3, fill: C.dim, weight: 900}) + T(x0 + rates.length * cw / 2 + 10, 76, 'EXPECTED RATE', {size: 12, ls: 3, fill: C.dim, anchor: 'middle', weight: 900});
   rates.forEach((r, j) => s += T(x0 + j * cw + cw / 2, 100, r, {size: 20, fill: C.ink, anchor: 'middle', weight: 900}));
@@ -99,7 +99,7 @@ function curve(kB, kH, o = {}) {
     return `<path d="${d}" stroke="${col}" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
   };
   s += path(hse, kH, '#7CD9A5', 6) + path(bal, kB, C.block, 9);
-  if (kH > 0) s += T(X(20) + 12, Y(hse(20 * ease(kH))) + 8, 'house @ 3%', {size: 16, fill: '#7CD9A5', weight: 900, op: ease(kH)});
+  if (kH > 0) s += T(X(20) - 10, Y(hse(20 * ease(kH))) - 18, 'house @ 3%', {size: 18, fill: '#7CD9A5', anchor: 'end', weight: 900, op: ease(kH)});
   // markers
   (o.marks || []).forEach(([yr, lab, k]) => { if (k > 0) { const e = ease(k); s += `<circle cx="${X(yr)}" cy="${Y(bal(yr))}" r="${10 * e}" fill="${C.gold}"/>` + T(X(yr), Y(bal(yr)) - 24, lab, {font: 'anton', size: 30, fill: C.gold, anchor: 'middle', op: e}); } });
   return s;
@@ -107,10 +107,10 @@ function curve(kB, kH, o = {}) {
 // due card 300x200
 function dueCard(n, title, sub, k, o = {}) {
   if (k <= 0) return ''; const e = ease(k);
-  let s = R(0, 0, 300, 210, {fill: '#1B2A48', rx: 16, stroke: o.hot ? C.block : '#2E4062', sw: 4});
+  let s = R(0, 0, 330, 210, {fill: '#1B2A48', rx: 16, stroke: o.hot ? C.block : '#2E4062', sw: 4});
   s += `<circle cx="40" cy="44" r="26" fill="${C.block}"/>` + T(40, 56, String(n), {font: 'anton', size: 34, fill: C.cream, anchor: 'middle'});
-  s += T(84, 54, title, {size: 20, ls: 2, fill: C.gold, weight: 900});
-  sub.forEach((l, i) => s += T(20, 110 + i * 32, l, {size: 21, fill: C.cream, weight: 800}));
+  s += T(80, 54, title, {size: 17, ls: 1, fill: C.gold, weight: 900});
+  sub.forEach((l, i) => s += T(20, 110 + i * 32, l, {size: 20, fill: C.cream, weight: 800}));
   return G(s, {x: o.x, y: (o.y || 0) + 30 * (1 - e), s: lerp(.9, 1, e) * (o.s || 1), op: e});
 }
 
@@ -156,9 +156,9 @@ scene(K.notlend - .2, K.check1 - .2, (lt, t) => {
   s += T(1610, 540, 'the slice', {size: 20, ls: 4, fill: C.gold, anchor: 'middle', weight: 900, op: ease(P(t, K.slice + .6, .5))});
   // the table
   s += G(plfTable(P(t, K.table, .6), [3, 1], P(t, K.factor400, .6), {hi2: [1, 1], kh2: P(t, K.at65, .6)}), {x: 200, y: 200});
-  s += T(200, 600, 'row: age of the youngest borrower', {size: 22, fill: C.cream, weight: 800, op: ease(P(t, K.age, .5))});
-  s += T(200, 640, 'column: expected rate = 10-yr Treasury + lender margin', {size: 22, fill: C.cream, weight: 800, op: ease(P(t, K.exprate, .5))});
-  s += G(pill(0, 0, 'Dec 2026 · 10-yr Treasury ≈ 5% · + 2 pts ≈ 7%', {size: 22, fill: C.cream}), {x: 200, y: 680, op: ease(P(t, K.dec26, .5))});
+  s += T(200, 720, 'row: age of the youngest borrower', {size: 22, fill: C.cream, weight: 800, op: ease(P(t, K.age, .5))});
+  s += T(200, 760, 'column: expected rate = 10-yr Treasury + lender margin', {size: 22, fill: C.cream, weight: 800, op: ease(P(t, K.exprate, .5))});
+  s += G(pill(0, 0, 'Dec 2026 · 10-yr Treasury ≈ 5% · + 2 pts ≈ 7%', {size: 22, fill: C.cream}), {x: 200, y: 800, op: ease(P(t, K.dec26, .5))});
   // the arithmetic
   const ex = ease(P(t, K.example, .5));
   s += T(800, 260, 'AGE 75 · $500,000 · 7%', {size: 20, ls: 4, fill: C.gold, weight: 900, op: ex});
@@ -168,13 +168,13 @@ scene(K.notlend - .2, K.check1 - .2, (lt, t) => {
   const v = countTo(t, K.pl200, 200000, 1.0);
   if (v > 0) s += T(800, 560, fm(v), {font: 'anton', size: 130, fill: C.gold, op: P(t, K.pl200, .2)});
   s += T(804, 610, 'PRINCIPAL LIMIT · THE WHOLE SLICE', {size: 22, ls: 4, fill: C.cream, weight: 900, op: ease(P(t, K.wholeslice, .5))});
-  s += T(800, 680, 'not $500,000', {size: 30, fill: C.block, weight: 900, op: ease(P(t, K.not500, .5))}) + redStrike20(800, 672, 200, P(t, K.not500 + .3, .4));
+  s += T(1100, 680, 'not $500,000', {size: 30, fill: C.block, weight: 900, op: ease(P(t, K.not500, .5))}) + redStrike20(1100, 670, 200, P(t, K.not500 + .3, .4));
   // at 65
   const a65 = ease(P(t, K.at65, .5));
-  s += G(pill(0, 0, 'same house at 65 · 0.333 · $166,500', {size: 24, fill: '#2B3447', ink: C.cream}), {x: 800, y: 760, op: a65});
+  s += G(pill(0, 0, 'same house at 65 · 0.333 · $166,500', {size: 24, fill: '#2B3447', ink: C.cream}), {x: 900, y: 760, op: a65});
   // the cap
   const cp = ease(P(t, K.cap, .5));
-  s += T(800, 860, 'HUD counts at most', {size: 22, fill: C.cream, weight: 800, op: cp}) + T(1030, 866, fm(countTo(t, K.v1283, 1283100, 1.0)), {font: 'anton', size: 44, fill: C.gold, op: ease(P(t, K.v1283, .3))}) + T(800, 900, 'of value in 2027 · a bigger house gets no bigger loan', {size: 20, fill: '#9FB0D0', weight: 800, op: ease(P(t, K.bigger, .5))});
+  s += T(900, 860, 'HUD counts at most', {size: 22, fill: C.cream, weight: 800, op: cp}) + T(1130, 866, fm(countTo(t, K.v1283, 1283100, 1.0)), {font: 'anton', size: 44, fill: C.gold, op: ease(P(t, K.v1283, .3))}) + T(900, 900, 'of value in 2027 · a bigger house gets no bigger loan', {size: 20, fill: '#9FB0D0', weight: 800, op: ease(P(t, K.bigger, .5))});
   s += grade(.2) + dim(.25, {inner: .4});
   return s;
 }, .4);
@@ -238,7 +238,8 @@ scene(K.nopay - .2, K.check3 - .2, (lt, t) => {
 source(K.interest, K.check3 - .3, 'Computed: $120,000 at 7.5% monthly; house at 3%/yr. Sources: 24 CFR 206.125 (95% of appraised value); HUD counseling protocol (line growth)');
 S20('check3', 's4', (lt, t) => {
   let s = kicker(200, 170, 'How to check yours', ease(P(t, K.check3, .4)));
-  s += page('AMORTIZATION SCHEDULE', [['Year 1 · loan balance', '$______', 0], ['Year 5 · loan balance', '$______', 0], ['Year 10 · loan balance', '$______', 'gold'], ['Year 20 · loan balance', '$______', 'red']], P(t, K.check3, .6), {x: 200, y: 250, r: -1.5, pg: 'REQUIRED BEFORE CLOSING'});
+  s += page('AMORTIZATION SCHEDULE', [['Year 1 · loan balance', '$______', 0], ['Year 5 · loan balance', '$______', 0], ['Year 10 · loan balance', '$______', 'gold'], ['Year 20 · loan balance', '$______', 'red']], P(t, K.check3, .6), {x: 200, y: 250, r: -1.5});
+  s += T(200, 620, 'required before closing', {size: 22, ls: 3, fill: C.gold, weight: 900, op: ease(P(t, K.check3 + .4, .5))});
   s += listAt(t, null, [[K.check3 + .6, 'The lender must give you an amortization schedule'], [K.y10y20, 'Find the year-10 and year-20 balances'], [K.y10y20 + 1.6, 'That is the clock, in your numbers']], {y: 300, size: 28, gap: 130, x: 860, numbered: true});
   return s;
 });
@@ -248,13 +249,13 @@ S20('s4', 'c1', (lt, t) => sectionCard(t, K.s4, 'Four', ['Five things', 'that ma
 scene(K.c1 - .2, K.fits - .2, (lt, t) => {
   let s = tableBg() + glow(960, 480, 1100, '#FFD27A', .10, {squash: .6});
   s += kicker(200, 130, 'Each one stands alone', ease(P(t, K.c1, .4)));
-  s += dueCard(1, 'TAXES · INSURANCE', ['property taxes, insurance,', 'association dues: still yours', 'miss them → default'], P(t, K.c1, .6), {x: 200, y: 220});
-  s += G(pill(0, 0, 'fail the financial assessment → a set-aside shrinks your check', {size: 20, fill: C.cream}), {x: 200, y: 460, op: ease(P(t, K.lesa, .5))});
-  s += dueCard(2, 'RESIDENCE', ['must stay your principal', 'residence', 'certified every year'], P(t, K.c2, .6), {x: 540, y: 220});
-  s += dueCard(3, 'TWELVE MONTHS', ['away 12 consecutive', 'months (a nursing home)', '→ the loan is due'], P(t, K.c3, .6), {x: 880, y: 220, hot: true});
-  s += dueCard(4, 'THE SPOUSE', ['not on the loan? must be', 'an eligible non-borrowing', 'spouse at closing'], P(t, K.c4, .6), {x: 1220, y: 220});
-  s += T(1220, 470, 'married later · added later: no right to stay', {size: 20, fill: C.block, weight: 900, op: ease(P(t, K.later, .5))});
-  s += dueCard(5, 'THE EXIT', ['last borrower dies →', 'due within 30 days', '90-day extensions, a clock'], P(t, K.c5, .6), {x: 1560, y: 220, hot: true});
+  s += dueCard(1, 'TAXES · INSURANCE', ['property taxes, insurance,', 'association dues: still yours', 'miss them → default'], P(t, K.c1, .6), {x: 130, y: 220});
+  s += G(pill(0, 0, 'fail the financial assessment → a set-aside shrinks your check', {size: 20, fill: C.cream}), {x: 130, y: 460, op: ease(P(t, K.lesa, .5))});
+  s += dueCard(2, 'RESIDENCE', ['must stay your principal', 'residence', 'certified every year'], P(t, K.c2, .6), {x: 480, y: 220});
+  s += dueCard(3, 'TWELVE MONTHS', ['away 12 consecutive', 'months (a nursing home)', '→ the loan is due'], P(t, K.c3, .6), {x: 830, y: 220, hot: true});
+  s += dueCard(4, 'THE SPOUSE', ['not on the loan? must be', 'an eligible non-borrowing', 'spouse at closing'], P(t, K.c4, .6), {x: 1180, y: 220});
+  s += T(1180, 470, 'married later · added later: no right to stay', {size: 20, fill: C.block, weight: 900, op: ease(P(t, K.later, .5))});
+  s += dueCard(5, 'THE EXIT', ['last borrower dies →', 'due within 30 days', '+90-day extensions'], P(t, K.c5, .6), {x: 1530, y: 220, hot: true});
   // months strip for #3
   const aw = ease(P(t, K.away, .5));
   s += T(200, 600, 'MONTHS AWAY', {size: 18, ls: 4, fill: C.gold, weight: 900, op: aw});
