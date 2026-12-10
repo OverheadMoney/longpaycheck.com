@@ -7,6 +7,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 import shorts, sfx
 FPS = 60; DPR = 2; TAIL = 2.5
 VSHORTS = {
+ 'ep22-A': dict(ep='ep22', scene='ep22A_v.js', cuts=[(0.0, 21.2)], hook=['$500,000 IRA. YEAR 10:', '$160,000 TO THE IRS.'], tail=.5, loop=True),
+ 'ep22-B': dict(ep='ep22', scene='ep22B_v.js', cuts=[(307.74, 328.2)], hook=['NINE MISSED MINIMUMS.', '$41,267 PENALTY.'], tail=.5, loop=True),
+ 'ep22-C': dict(ep='ep22', scene='ep22C_v.js', cuts=[(183.18, 205.7)], hook=['ONE CHECK IN YEAR 10.', '$160,358 OF TAX.'], tail=.5, loop=True),
  'ep21-A': dict(ep='ep21', scene='ep21A_v.js', cuts=[(0.0, 19.9)], hook=['$2,400 A MONTH OR', '$400,000? EMPTY AT 85.'], tail=.5, loop=True),
  'ep21-B': dict(ep='ep21', scene='ep21B_v.js', cuts=[(96.8, 117.9)], hook=['42% OF MEN REACH 85.', 'THE CASH DOESN’T.'], tail=.5, loop=True),
  'ep21-C': dict(ep='ep21', scene='ep21C_v.js', cuts=[(160.7, 167.4), (175.0, 193.9)], hook=['THE LUMP SUM HAS TO', 'EARN 3.9%. EVERY YEAR.'], tail=.5, loop=True),

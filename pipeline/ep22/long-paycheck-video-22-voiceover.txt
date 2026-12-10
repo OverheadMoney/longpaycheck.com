@@ -1,0 +1,49 @@
+===== PART 1 OF 2 =====
+You leave your daughter five hundred thousand dollars in an I R A. The number on the statement is not what reaches her. The IRS has a clock on that account, and the way she empties it decides the IRS's share. Run it the way most people do, and the bill in year ten… is one hundred sixty thousand dollars. In one April.
+
+[long pause]
+
+This is the fine print on an inherited I R A. Three pages. The ten-year clock, and who it applies to. The bill, run two ways. And the penalty for getting the calendar wrong. Educational only. Not tax or legal advice.
+
+Page one. The clock.
+
+Since the SECURE Act of twenty nineteen, a child who inherits a traditional I R A doesn't get to stretch it over a lifetime anymore. For deaths in twenty twenty or later, the account has to be empty by December thirty-first of the tenth year after the year of death. That part most people have heard.
+
+Here's the part most people haven't. In July of twenty twenty-four, the IRS finalized the rules, and they added a second clock. If the owner died on or after their required beginning date… meaning they'd reached age seventy-three and their own required distributions had started… then the heir also has to take a minimum withdrawal every single year, years one through nine. Not just empty it by year ten.
+
+The annual amount comes from the IRS Single Life Table. Our daughter is fifty-three the year after her father dies. The table says thirty-three point four. Five hundred thousand divided by thirty-three point four… fourteen thousand, nine hundred seventy dollars. That's year one. The next year the divisor drops by one, to thirty-two point four, and so on.
+
+Who's exempt from the ten-year rule? The IRS calls them eligible designated beneficiaries. A surviving spouse. A minor child, until age twenty-one. Someone disabled or chronically ill. And anyone not more than ten years younger than the person who died. Everyone else, which is most adult children… ten years.
+
+Two more lines. If the owner died before age seventy-three, there's no annual minimum. Just the ten-year deadline. And a Roth I R A still has the ten-year clock, but no annual minimums and no income tax on the way out.
+
+How to check yours. Two facts decide everything: the date of death, and whether the person had turned seventy-three. Then the custodian's letter. By law, they have to tell you the required amount or offer to calculate it.
+
+===== PART 2 OF 2 =====
+Page two. The bill.
+
+Our daughter is married, filing jointly, with one hundred twenty thousand dollars of taxable income before any of this. Twenty twenty-seven brackets, held flat. Five percent growth. Federal tax only, no state.
+
+Way one: take the minimum. Fourteen thousand, nine hundred seventy the first year, rising to about twenty-two thousand by year nine. Then whatever's left, all at once, in year ten. At five percent, what's left is five hundred sixty-six thousand dollars. On top of her hundred twenty thousand, that one check climbs through the twenty-two percent bracket, through twenty-four, through thirty-two, into thirty-five. Federal tax on that single year… one hundred sixty thousand, three hundred fifty-eight dollars.
+
+Way two: level it out. Fifty thousand the first year, rising to about seventy-seven thousand in year ten. She never leaves the twenty-two percent bracket. Her biggest tax bill in any year is about seventeen thousand.
+
+Here's the honest part, and it surprises people. Over all ten years, way one pays one hundred ninety-seven thousand in tax. Way two pays one hundred thirty-eight thousand. But way one also pulled out more money, because it sat and grew nine years longer. After tax, at five percent, waiting keeps five hundred thirty-five thousand. Leveling keeps four hundred ninety-one thousand.
+
+Change the growth to zero… and it flips. Leveling keeps three hundred ninety thousand, waiting keeps three hundred seventy-nine. So the answer depends on two things: what the money earns, and how much room she has in her bracket. Neither one is on the statement.
+
+[quietly] How to check yours. Take the top of your tax bracket, and subtract the taxable income on line fifteen of your last return. That's your room. Every dollar of inherited I R A that fits inside it is taxed at your rate. Every dollar over it is taxed at the next one.
+
+Page three. The penalty.
+
+Miss one of those annual minimums, and the IRS charges an excise tax of twenty-five percent of the amount you didn't take. Fix it inside the correction window, generally two years, and file Form five three two nine, and it drops to ten percent. Our daughter's year-one minimum was fourteen thousand, nine hundred seventy. Miss it: three thousand, seven hundred forty-three dollars. Fix it in time: fourteen hundred ninety-seven.
+
+Now the expensive version. Suppose she'd heard "ten years" and assumed nothing was due until year ten. Nine missed minimums… one hundred sixty-five thousand dollars that should have come out. Twenty-five percent of that… forty-one thousand, two hundred sixty-seven dollars. For money that was still sitting in her own account.
+
+One more line. If the parent died after seventy-three and hadn't taken that year's own distribution yet, the heir has to take it. The final rules give you until your tax-filing deadline for that year.
+
+So. The I R A you leave is the statement… minus the IRS. And the calendar decides the IRS's share. One thing to do this week: find the date of death and the age at death, and read the custodian's letter. A fee-only fiduciary or a CPA can run the ten years both ways, with your bracket and your growth rate.
+
+Subscribe if this was worth your time. New numbers every Tuesday and Friday.
+
+Will your money last as long as you do?

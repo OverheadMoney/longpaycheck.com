@@ -152,7 +152,20 @@ def C_ep21():
     s += T(60, 690, '$400,000 · DRAWING $2,400 A MONTH AT 4%', 44, CREAM)
     return s
 
+def C_ep22():
+    # the inherited IRA: what the kids see on the statement vs what the IRS takes in year ten
+    s = R(0, 0, 1280, 720, RED)
+    s += T(60, 180, 'YOUR KIDS INHERIT IT.', 150, WHITE, ls=-2, fit=1160, extra='filter="url(#sh)"')
+    full = 1100; w1, w2 = full, 820
+    s += R(60, 250, w1, 150, NAVY, 8, 'filter="url(#sh)"') + T(90, 355, 'THE STATEMENT', 70, WHITE) + T(60 + w1 - 24, 355, '$500,000', 70, GOLD, anchor='end')
+    s += R(60, 440, w2, 150, GOLD, 8, 'filter="url(#sh)"') + T(90, 545, 'YEAR 10 TAX', 70, INK) + T(60 + w2 + 30, 545, '$160,358', 70, WHITE)
+    s += T(60, 690, 'THE 10-YEAR RULE · READ LINE BY LINE', 44, CREAM)
+    return s
+
 THUMBS = {
+    'ep22-A-navy':   lambda: A('ep22', '$500,000 IRA.', '$160,000 TO THE IRS.', dx=120, size1=180),
+    'ep22-B-yellow': lambda: B('ep22', '10 YEARS.', 'MISS ONE: 25%.', dx=180, size1=220),
+    'ep22-C-red':    C_ep22,
     'ep21-A-navy':   lambda: A('ep21', '$2,400 A MONTH.', 'OR $400,000?', dx=120, size1=190),
     'ep21-B-yellow': lambda: B('ep21', '$400,000.', 'EMPTY AT 85.', dx=180, size1=220),
     'ep21-C-red':    C_ep21,

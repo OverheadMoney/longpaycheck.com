@@ -1,0 +1,62 @@
+TITLE
+The Inherited IRA 10-Year Rule: $500,000, a $160,000 Tax Bill in Year 10, and the 25% Penalty
+
+DESCRIPTION
+You leave your daughter a $500,000 traditional IRA. The number on the statement is not what reaches her. Since the SECURE Act, most adult children have to empty an inherited IRA within ten years, and the IRS's July 2024 final rules added a second clock: if the owner died at or after 73 with RMDs already started, the heir also has to take a minimum withdrawal every year, one through nine. This episode reads the three pages: the clock (and who is exempt), the bill run two ways with the 2027 brackets, and the 25% penalty for getting the calendar wrong.
+
+What's in this episode:
+0:00 The number: $500,000 on the statement; $160,358 of federal tax in year ten
+0:22 What you'll know by the end
+0:38 Page one · The clock (empty by Dec 31 of year ten; the second clock: annual minimums years 1–9 when the owner died at or after 73)
+1:24 The Single Life Table: age 53 → 33.4; $500,000 ÷ 33.4 = $14,970 in year one
+1:46 Who's exempt: spouse, minor child to 21, disabled or chronically ill, not more than 10 years younger; died before 73; Roth
+2:22 How to check yours: date of death, age at death, the custodian's letter
+2:37 Page two · The bill (married joint, $120,000 taxable before the IRA, 2027 brackets held flat, 5% growth, federal only)
+2:54 Way one: minimums then the rest in year ten: $566,653 in one year, $160,358 of tax
+3:26 Way two: level it out, never above 22%
+3:41 The honest part: $196,674 vs $138,357 of tax, but waiting keeps $535,048 vs $490,538 at 5%; at 0% it flips
+4:21 How to check yours: top of your bracket − line 15 = your room
+4:39 Page three · The penalty: 25% of the shortfall, 10% if fixed in the correction window (Form 5329); $3,743 vs $1,497
+5:07 The expensive version: nine missed minimums, $165,068 → $41,267
+5:28 The year-of-death RMD
+5:40 What reaches your kids: the statement minus the IRS
+
+The worked example (stated assumptions): father dies in 2026 at 79, after his required beginning date; $500,000 traditional IRA to one daughter, 53 in the first distribution year. Single Life Table divisor 33.4 (Pub 590-B, Appendix B, Table I), reduced by one each year. Daughter married filing jointly with $120,000 of taxable income before the IRA; 2027 brackets (Rev. Proc. 2026-35) held flat; 5% growth; federal tax only. Way one (minimums years 1–9, remainder in year 10): withdrawals $731,721, tax $196,674 (26.9%), keeps $535,048; year-10 check $566,653, tax on that year alone $160,358. Way two (balance ÷ years remaining): withdrawals $628,895, tax $138,357 (22.0%), keeps $490,538. At 0% growth: level keeps $390,000, waiting keeps $379,170. Penalty: 25% of $14,970 = $3,743; 10% = $1,497; nine missed minimums $165,068 × 25% = $41,267.
+
+Sources
+• SECURE Act of 2019 (P.L. 116-94) and IRC §401(a)(9)(H): the 10-year rule for designated beneficiaries; eligible designated beneficiaries
+• Treasury/IRS final regulations, TD 10001, 89 FR 58886 (July 19, 2024): annual RMDs in years 1–9 when the owner died on or after the required beginning date; year-of-death RMD deadline and automatic waiver
+• IRS Publication 590-B, Appendix B, Table I (Single Life Expectancy); custodian reporting of the RMD amount
+• IRS Rev. Proc. 2026-35 (Nov 5, 2026): 2027 tax rate schedules
+• IRC §4974(a) and (e), as amended by SECURE 2.0; 26 CFR 54.4974-1; Form 5329: 25% excise tax, 10% if corrected in the correction window
+
+Educational only. Not financial, tax or legal advice, and not a recommendation to take or delay any distribution. The father and daughter are an example, not real people; the balance, bracket, growth rate and ages are stated assumptions, and your plan, your state and your own numbers will give a different answer. A fee-only fiduciary or a CPA can run the ten years both ways. Narration uses a synthetic voice.
+
+Business: value@longpaycheck.com
+longpaycheck.com
+
+TAGS (14)
+inherited ira, inherited ira 10 year rule, inherited ira rmd, secure act inherited ira, inherited ira rules 2025, inherited ira taxes, 10 year rule, rmd penalty 25%, form 5329, eligible designated beneficiary, single life expectancy table, estate planning ira, leaving an ira to children, the long paycheck
+
+PLAYLIST: The Fine Print
+END SCREEN: import from Ep21 + Subscribe
+A/B/C thumbnails: media/ep22/test/ep22-A-navy.png, ep22-B-yellow.png, ep22-C-red.png
+CAPTIONS: media/ep22/LP-ep22-captions.srt
+SCHEDULE: Tue Dec 22, 2026, 6:00 AM PT · AI content: No · Altered content: No
+
+PINNED COMMENT (on the episode)
+Both ways to empty it are in the description, with the year-by-year numbers. The one line that decides it: did the person die before or after 73? That's the difference between one clock and two.
+
+SHORTS (Metricool, noon PT)
+A · Facebook Mon Dec 21 noon → YouTube/Instagram/TikTok Tue Dec 22 noon
+  Caption: Leave your daughter a $500,000 IRA and the number on the statement isn't what reaches her. Empty it the way most people do and the federal tax in year ten alone is $160,358. The 10-year rule, read line by line. Full episode Tuesday on The Long Paycheck. Educational only, not tax advice. #inheritedira #retirement #estateplanning #over65
+B · Wed Dec 23 noon (all)
+  Caption: Hear "ten years," skip the annual minimums, and the IRS charges 25% of what you didn't take. Nine missed years on a $500,000 inherited IRA: $41,267 in penalties, on money still sitting in your own account. Full episode on The Long Paycheck. Educational only, not tax advice. #inheritedira #rmd #retirement #over65
+C · Thu Dec 24 noon (all)
+  Caption: Take the minimum for nine years and the rest in year ten, and one check of $566,653 lands on top of your income: 22%, 24%, 32%, 35%. Federal tax that year: $160,358. Level it out and you never leave 22%. Which keeps more depends on growth. Full episode on The Long Paycheck. Educational only, not tax advice. #inheritedira #taxes #retirement #over65
+PINNED COMMENT (each short, as the channel): Full episode, with the clock, the bill run both ways and the penalty read line by line: https://youtu.be/VIDEO_ID
+
+PIN (Pinterest, board Retirement Numbers, Wed Dec 23 10 AM)
+Title: The inherited IRA 10-year rule: $500,000, a $160,000 tax bill in year 10, and the 25% penalty
+Description: The IRA you leave is the statement minus the IRS, and the calendar decides the IRS's share. The Long Paycheck reads the 10-year rule line by line: the two clocks, who's exempt, the bill run both ways with the 2027 brackets, and the 25% penalty. Educational only, not tax advice.
+Link: https://youtu.be/VIDEO_ID
