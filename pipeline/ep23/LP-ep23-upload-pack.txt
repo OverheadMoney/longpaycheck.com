@@ -1,0 +1,60 @@
+TITLE
+Giving the Kids $40,000 at Christmas: Your Money Runs Out at 88, Not 90 (and the Gift-Tax Myth)
+
+DESCRIPTION
+You hand the kids $40,000 this Christmas, $20,000 each. Your savings were going to last until you're 90; now they last until 88. Do it five Christmases in a row and the money runs out at 83. This episode runs three numbers: what the IRS actually lets you give (and the myth that stops people), what a gift really costs your runway, and where the money comes from, which changes the price of the same $40,000.
+
+What's in this episode:
+0:00 The number: $40,000 to the kids; the money ends at 88, not 90; five years running, 83
+0:16 What you'll know by the end
+0:39 One · The myth ($20,000 per person per giver for 2027; $40,000 per child from a couple; over it: Form 709 is a tally, $0 due, $15,480,000 lifetime exemption)
+1:23 Two more lines: tuition and medical paid directly (no limit); the 529 five-year election ($100,000 per giver)
+1:48 How to check yours: did anyone get more than $20,000 from you this year?
+1:59 Two · The runway (a couple at 70, $600,000, $3,000 a month rising 3%, 5% return)
+2:18 No gifts: 20 years 8 months, to 90. One $40,000 gift: 88. Five Christmases: 83
+3:01 The thing to notice: the IRS said yes to every one of them
+3:12 How to check yours: the gift × 5% = the income you give away, for life
+3:26 Three · Where it comes from (cash $40,000; a traditional IRA $51,282; stock and the cost basis that goes with it)
+4:29 How to check yours: what does it cost to get $40,000 out of each account?
+4:38 The one who says no: not the IRS, your runway
+
+The worked example (stated assumptions): a couple, 70, with $600,000 on top of Social Security, drawing $3,000 a month and raising the draw 3% a year, earning 5% compounded monthly. No gifts: the account lasts 20.7 years (age 90). One $40,000 gift at 70: 18.9 years (age 88). $40,000 every year for five years ($200,000 by 74): 13.4 years (age 83). $40,000 × 5% = $2,000 a year; $40,000 left alone for 15 years at 5% = $83,157. IRA gross-up at the 22% bracket: $40,000 ÷ 0.78 = $51,282 ($11,282 more). Stock: $40,000 of shares bought for $10,000 gives the kids a $10,000 carryover basis and a $30,000 gain when sold; held to death, the basis steps up.
+
+Sources
+• IRS IR-2026-133 and Rev. Proc. 2026-35 (Nov 5, 2026): 2027 annual gift exclusion $20,000 per donee (§3.46); 2027 basic exclusion amount $15,480,000 (§3.44)
+• IRS Form 709 and instructions; IRS gift-tax FAQ: gifts over the annual exclusion are reported and reduce the lifetime exemption; tax is owed only once lifetime taxable gifts exceed it
+• IRC §2503(e) and 26 CFR 25.2503-6: tuition paid directly to the school and medical expenses paid directly to the provider are not gifts, with no dollar limit
+• IRC §529(c)(2)(B): five-year election for 529 contributions (5 × the annual exclusion)
+• IRC §1015 (carryover basis on gifts) and §1014 (basis step-up at death)
+• CMS: Medicare Part B income-related adjustment uses the tax return from two years earlier
+
+Educational only. Not financial, tax or legal advice, and not a recommendation to make or skip any gift. The couple is an example, not real people; the balance, draw, growth rate, inflation and bracket are stated assumptions, and your accounts, your state and your own numbers will give a different answer. A fee-only fiduciary or a CPA can run it with your accounts and brackets. Narration uses a synthetic voice.
+
+Business: value@longpaycheck.com
+longpaycheck.com
+
+TAGS (14)
+gift tax 2027, annual gift exclusion 2027, gifting money to children, gift tax myth, form 709, lifetime gift exemption, giving money to adult children, retirement withdrawal rate, will my money last, gifting from an ira, cost basis gift stock, step up in basis, retirement planning 2027, the long paycheck
+
+PLAYLIST: Run the Number
+END SCREEN: import from Ep22 + Subscribe
+A/B/C thumbnails: media/ep23/test/ep23-A-navy.png, ep23-B-yellow.png, ep23-C-red.png
+CAPTIONS: media/ep23/LP-ep23-captions.srt
+SCHEDULE: Fri Dec 25, 2026, 6:00 AM PT · AI content: No · Altered content: No
+
+PINNED COMMENT (on the episode)
+Merry Christmas. The three runways are in the description, with the assumptions. The one line to take to the table: the gift × 5% is the income you're giving away every year for the rest of your life. If you can live without it, it's yours to give.
+
+SHORTS (Metricool, noon PT)
+A · Facebook Thu Dec 24 noon → YouTube/Instagram/TikTok Fri Dec 25 noon
+  Caption: Hand the kids $40,000 this Christmas and your savings run out at 88 instead of 90. Do it five Christmases running and it's 83. The IRS said yes to every one of those gifts; the arithmetic didn't. Full episode Christmas morning on The Long Paycheck. Educational only, not tax advice. #retirement #gifting #over65 #christmas
+B · Sat Dec 26 noon (all)
+  Caption: "Give more than $20,000 and you pay gift tax." No. For 2027 the annual exclusion is $20,000 per person, per giver; over it you file Form 709 and the bill is $0 until you've given away $15,480,000 in your lifetime. The form is a tally, not a bill. Full episode on The Long Paycheck. Educational only, not tax advice. #gifttax #retirement #estateplanning #over65
+C · Sun Dec 27 noon (all)
+  Caption: The same $40,000 has three prices. From cash: $40,000. From a traditional IRA at the 22% bracket: you withdraw $51,282 to hand over $40,000. From stock: your cost basis goes with it. Ask each account what it costs before you write the check. Full episode on The Long Paycheck. Educational only, not tax advice. #retirement #ira #gifting #over65
+PINNED COMMENT (each short, as the channel): Full episode, with the three runways, the gift-tax myth and the three prices run line by line: https://youtu.be/VIDEO_ID
+
+PIN (Pinterest, board Retirement Numbers, Sat Dec 26 10 AM)
+Title: Giving the kids $40,000 at Christmas: your money runs out at 88, not 90
+Description: The IRS is not the one who says no; your runway is. The Long Paycheck runs the Christmas gift three ways: what the IRS actually allows (the gift-tax myth), what $40,000 does to the age your money ends, and the three prices for the same gift from cash, an IRA or stock. Educational only, not tax advice.
+Link: https://youtu.be/VIDEO_ID

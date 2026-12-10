@@ -162,7 +162,20 @@ def C_ep22():
     s += T(60, 690, 'THE 10-YEAR RULE · READ LINE BY LINE', 44, CREAM)
     return s
 
+def C_ep23():
+    # the Christmas gift: cash vs IRA price for the same $40,000
+    s = R(0, 0, 1280, 720, RED)
+    s += T(60, 180, 'ONE GIFT. THREE PRICES.', 150, WHITE, ls=-2, fit=1160, extra='filter="url(#sh)"')
+    full = 1100; w1, w2 = 760, full
+    s += R(60, 250, w1, 150, GOLD, 8, 'filter="url(#sh)"') + T(90, 355, 'FROM CASH', 70, INK) + T(60 + w1 + 30, 355, '$40,000', 70, WHITE)
+    s += R(60, 440, w2, 150, NAVY, 8, 'filter="url(#sh)"') + T(90, 545, 'FROM AN IRA', 70, WHITE) + T(60 + w2 - 24, 545, '$51,282', 70, GOLD, anchor='end')
+    s += T(60, 690, '$40,000 TO THE KIDS · RUN THE NUMBER FIRST', 44, CREAM)
+    return s
+
 THUMBS = {
+    'ep23-A-navy':   lambda: A('ep23', '$40,000 TO THE KIDS.', 'RUNS OUT AT 88.', dx=120, size1=170),
+    'ep23-B-yellow': lambda: B('ep23', 'GIFT TAX?', 'THE BILL IS $0.', dx=180, size1=230),
+    'ep23-C-red':    C_ep23,
     'ep22-A-navy':   lambda: A('ep22', '$500,000 IRA.', '$160,000 TO THE IRS.', dx=120, size1=180),
     'ep22-B-yellow': lambda: B('ep22', '10 YEARS.', 'MISS ONE: 25%.', dx=180, size1=220),
     'ep22-C-red':    C_ep22,

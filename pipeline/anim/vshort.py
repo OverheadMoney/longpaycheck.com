@@ -7,6 +7,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 import shorts, sfx
 FPS = 60; DPR = 2; TAIL = 2.5
 VSHORTS = {
+ 'ep23-A': dict(ep='ep23', scene='ep23A_v.js', cuts=[(0.0, 14.1), (15.74, 20.0)], hook=['$40,000 TO THE KIDS.', 'MONEY ENDS AT 88, NOT 90.'], tail=.5, loop=True),
+ 'ep23-B': dict(ep='ep23', scene='ep23B_v.js', cuts=[(40.24, 64.3)], hook=['GIVE OVER $20,000?', 'THE GIFT TAX IS $0.'], tail=.5, loop=True),
+ 'ep23-C': dict(ep='ep23', scene='ep23C_v.js', cuts=[(212.9, 232.4)], hook=['$40,000 FROM AN IRA', 'COSTS $51,282.'], tail=.5, loop=True),
  'ep22-A': dict(ep='ep22', scene='ep22A_v.js', cuts=[(0.0, 21.2)], hook=['$500,000 IRA. YEAR 10:', '$160,000 TO THE IRS.'], tail=.5, loop=True),
  'ep22-B': dict(ep='ep22', scene='ep22B_v.js', cuts=[(307.74, 328.2)], hook=['NINE MISSED MINIMUMS.', '$41,267 PENALTY.'], tail=.5, loop=True),
  'ep22-C': dict(ep='ep22', scene='ep22C_v.js', cuts=[(183.18, 205.7)], hook=['ONE CHECK IN YEAR 10.', '$160,358 OF TAX.'], tail=.5, loop=True),

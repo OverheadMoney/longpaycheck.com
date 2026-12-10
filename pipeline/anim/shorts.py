@@ -6,6 +6,8 @@ import sys, json, subprocess, asyncio, os
 from playwright.async_api import async_playwright
 FPS = 60; TAIL = 2.5; DPR = 1.5
 EP = {
+ 'ep23': dict(scenes='ep23b.js', words='/home/claude/ep23/words.json', mix='/home/claude/ep23/audio/LP-ep23-mix.wav',
+             bed='/home/claude/ep23/audio/bed.wav', title='Giving the Kids $40,000 at Christmas: Your Money Runs Out at 88, Not 90 (and the Gift-Tax Myth)', bedstart=15.7),
  'ep22': dict(scenes='ep22b.js', words='/home/claude/ep22/words.json', mix='/home/claude/ep22/audio/LP-ep22-mix.wav',
              bed='/home/claude/ep22/audio/bed.wav', title='The Inherited IRA 10-Year Rule: $500,000, a $160,000 Tax Bill in Year 10, and the 25% Penalty', bedstart=21.9),
  'ep21': dict(scenes='ep21b.js', words='/home/claude/ep21/words.json', mix='/home/claude/ep21/audio/LP-ep21-mix.wav',
