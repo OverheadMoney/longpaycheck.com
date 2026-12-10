@@ -172,7 +172,20 @@ def C_ep23():
     s += T(60, 690, '$40,000 TO THE KIDS · RUN THE NUMBER FIRST', 44, CREAM)
     return s
 
+def C_ep24():
+    # same deck, three orders: 87 / 93 / never
+    s = R(0, 0, 1280, 720, RED)
+    s += T(60, 180, 'SAME RETURNS. THREE ENDINGS.', 150, WHITE, ls=-2, fit=1160, extra='filter="url(#sh)"')
+    w1, w2 = 560, 1100
+    s += R(60, 250, w1, 150, NAVY, 8, 'filter="url(#sh)"') + T(90, 355, 'BAD YEAR FIRST', 70, WHITE) + T(60 + w1 + 30, 355, 'GONE AT 87', 70, WHITE)
+    s += R(60, 440, w2, 150, GOLD, 8, 'filter="url(#sh)"') + T(90, 545, 'BAD YEAR TWENTIETH', 70, INK) + T(60 + w2 - 24, 545, 'NEVER', 70, INK, anchor='end')
+    s += T(60, 690, '$500,000 AT 65 · THE ORDER DECIDES', 44, CREAM)
+    return s
+
 THUMBS = {
+    'ep24-A-navy':   lambda: A('ep24', 'ONE BAD YEAR.', 'GONE AT 87.', dx=120, size1=190),
+    'ep24-B-yellow': lambda: B('ep24', '$500,000 AT 65.', '87, OR NEVER.', dx=180, size1=190),
+    'ep24-C-red':    C_ep24,
     'ep23-A-navy':   lambda: A('ep23', '$40,000 TO THE KIDS.', 'RUNS OUT AT 88.', dx=120, size1=170),
     'ep23-B-yellow': lambda: B('ep23', 'GIFT TAX?', 'THE BILL IS $0.', dx=180, size1=230),
     'ep23-C-red':    C_ep23,

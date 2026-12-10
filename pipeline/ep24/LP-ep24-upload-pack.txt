@@ -1,0 +1,57 @@
+TITLE
+Same Returns, Different Order: $500,000 at 65 Runs Out at 87, 93 or Never
+
+DESCRIPTION
+Five hundred thousand dollars at 65. Thirty years of returns, every one of them already decided. Put the one bad year first and the money is gone at 87. Put that same bad year twentieth and it never runs out. Same savings, same returns, same average; the only thing that changes is the order. This episode deals the same thirty-card deck three ways, shows why order matters only once withdrawals start, and runs the one lever that moves the ending age by three or four years.
+
+What's in this episode:
+0:00 The number: one bad year first, gone at 87; twentieth, never
+0:17 What you'll know by the end
+0:51 One · The deck (29 years at 7%, one at −25%; 2008 and 2022 for scale; average 5.93%)
+1:28 No withdrawals: $2,667,846 in every order, to the dollar
+1:43 How to check yours: the withdrawals line on your statement
+1:57 Two · The draw (a couple at 65, $500,000, $2,000 a month rising 3%)
+2:18 Bad year first: $354,393 by the first anniversary, $24,000 sold on the way down, four years to get even, empty at 87
+2:57 Bad year tenth: 93. Bad year twentieth: $184,975 still there at 95
+3:11 Same average, three endings
+3:29 How to check yours: this year's draw ÷ the balance (4.8% here)
+3:45 Three · The lever (skip the 3% raise for three years after a down year: 87 → 90; start at $1,800: 91)
+4:18 The honest part, and what to write down now
+4:55 The bad year is in your deck somewhere
+
+The worked example (stated assumptions): a couple, 65, with $500,000 on top of Social Security, drawing $2,000 a month and raising the draw 3% a year; returns compounded monthly; 30 annual returns of which 29 are +7% and one is −25% (arithmetic average 5.93%). With no withdrawals the balance after 30 years is $2,667,846 whatever the order. With the draw: bad year first, the account is $354,393 at the first anniversary and empty at 87; bad year tenth, empty at 93; bad year twentieth, $184,975 left at 95. A −25% loss needs +33% to recover; at 7% a year that takes about 4.25 years. Draw rate $24,000 ÷ $500,000 = 4.8%. Lever: no 3% raise for the three years after a down year → 90; $1,800 a month from the start → 91.
+
+Sources
+• S&P Dow Jones Indices, S&P 500 annual total returns with dividends: 2008 about −37%, 2022 about −18%
+• The 7% / −25% deck, the balance, the draw and the raise are stated assumptions, not forecasts
+
+Educational only. Not financial, tax or legal advice, and not a recommendation to hold, sell or change any investment. The couple is an example, not real people; the returns, balance, draw and raise are stated assumptions, and your accounts, your mix of investments and your own numbers will give a different answer. A fee-only fiduciary or a CPA can run it with your real balance and draw. Narration uses a synthetic voice.
+
+Business: value@longpaycheck.com
+longpaycheck.com
+
+TAGS (14)
+sequence of returns risk, retirement withdrawal rate, 4 percent rule, will my money last, retiring in a bear market, 500000 retirement, safe withdrawal rate, retirement planning 2027, first years of retirement, bad first year retirement, retirement income planning, running out of money in retirement, sequence risk explained, the long paycheck
+
+PLAYLIST: Run the Number
+END SCREEN: import from Ep23 + Subscribe
+A/B/C thumbnails: media/ep24/test/ep24-A-navy.png, ep24-B-yellow.png, ep24-C-red.png
+CAPTIONS: media/ep24/LP-ep24-captions.srt
+SCHEDULE: Tue Dec 29, 2026, 6:00 AM PT · AI content: No · Altered content: No
+
+PINNED COMMENT (on the episode)
+The three endings are in the description with every assumption. The one line to take away: the market decides which year the bad card lands; you decide what comes out of the account when it does. Write down now what you'd stop raising the year after a bad one.
+
+SHORTS (Metricool, noon PT)
+A · Facebook Mon Dec 28 noon → YouTube/Instagram/TikTok Tue Dec 29 noon
+  Caption: $500,000 at 65, thirty years of returns, same average. Put the one bad year first and the money is gone at 87. Put it twentieth and it never runs out. Nobody picked a worse fund; the order did it. Full episode on The Long Paycheck. Educational only, not financial advice. #retirement #sequenceofreturns #over65 #retirementplanning
+B · Wed Dec 30 noon (all)
+  Caption: Leave $500,000 alone for thirty years and the order of the returns changes nothing: $2,667,846 whether the bad year comes first, tenth or last. Start taking money out and the order is everything. Full episode on The Long Paycheck. Educational only, not financial advice. #retirement #investing #over65 #retirementmath
+C · Thu Dec 31 noon (all)
+  Caption: After a down year, skip the 3% raise for three years. No cut, just no raise: the money lasts to 90 instead of 87. Start at $1,800 a month instead of $2,000 and it's 91. The draw is the one card in your hands. Full episode on The Long Paycheck. Educational only, not financial advice. #retirement #withdrawalrate #over65 #retirementincome
+PINNED COMMENT (each short, as the channel): Full episode, with the deck dealt three ways and the lever run line by line: https://youtu.be/VIDEO_ID
+
+PIN (Pinterest, board Retirement Numbers, Wed Dec 30 10 AM)
+Title: Same returns, different order: $500,000 at 65 runs out at 87, 93 or never
+Description: Thirty years of returns, one bad year among them. The Long Paycheck deals the same deck three ways and shows the age the money ends in each: 87, 93, or never. Then the one lever that moves it: what comes out of the account the year after a bad one. Educational only, not financial advice.
+Link: https://youtu.be/VIDEO_ID

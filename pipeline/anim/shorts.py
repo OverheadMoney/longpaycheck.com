@@ -6,6 +6,8 @@ import sys, json, subprocess, asyncio, os
 from playwright.async_api import async_playwright
 FPS = 60; TAIL = 2.5; DPR = 1.5
 EP = {
+ 'ep24': dict(scenes='ep24b.js', words='/home/claude/ep24/words.json', mix='/home/claude/ep24/audio/LP-ep24-mix.wav',
+             bed='/home/claude/ep24/audio/bed.wav', title='Same Returns, Different Order: $500,000 at 65 Runs Out at 87, 93 or Never', bedstart=17.0),
  'ep23': dict(scenes='ep23b.js', words='/home/claude/ep23/words.json', mix='/home/claude/ep23/audio/LP-ep23-mix.wav',
              bed='/home/claude/ep23/audio/bed.wav', title='Giving the Kids $40,000 at Christmas: Your Money Runs Out at 88, Not 90 (and the Gift-Tax Myth)', bedstart=15.7),
  'ep22': dict(scenes='ep22b.js', words='/home/claude/ep22/words.json', mix='/home/claude/ep22/audio/LP-ep22-mix.wav',
