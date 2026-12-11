@@ -106,7 +106,7 @@ source(K.v355, K.premise - .3, 'CareScout 2025 Cost of Care Survey: nursing-home
 // ================= PREMISE =================
 S26('premise', 's1', (lt, t) => {
   let s = kicker(200, 170, 'Three pages of the contract', ease(P(t, K.premise, .4)));
-  s += T(200, 230, '$200,000', {font: 'anton', size: 60, fill: C.block, op: ease(P(t, K.v200k, .5)) * (1 - ease(P(t, K.threepages, .4)))});
+  s += T(200, 260, '$200,000', {font: 'anton', size: 60, fill: C.block, op: ease(P(t, K.v200k, .5)) * (1 - ease(P(t, K.threepages, .4)))});
   s += tok26(t, 200, K.threepages, 'THE WAIT', 'before the first dollar');
   s += tok26(t, 700, K.threepages + .5, 'THE CAP', 'what it pays, and what it doesn\'t');
   s += tok26(t, 1200, K.threepages + 1, 'THE PREMIUM', 'the clause that raises it');
@@ -120,8 +120,8 @@ scene(K.elim - .2, K.privroom - .2, (lt, t) => {
   let s = deskBg();
   s += kicker(200, 130, 'The elimination period', ease(P(t, K.elim, .4)));
   s += G(pill(0, 0, 'a deductible, counted in days', {size: 26, fill: C.gold}), {x: 200, y: 170, op: ease(P(t, K.deductible, .5))});
-  s += T(200, 330, '90', {font: 'anton', size: 150, fill: C.cream, op: ease(P(t, K.ninety2, .5))});
-  s += T(200, 380, 'DAYS · THE COMMON ONE', {size: 18, ls: 4, fill: C.gold, weight: 900, op: ease(P(t, K.ninety2 + .4, .5))});
+  s += T(200, 390, '90', {font: 'anton', size: 150, fill: C.cream, op: ease(P(t, K.ninety2, .5))});
+  s += T(200, 440, 'DAYS · THE COMMON ONE', {size: 18, ls: 4, fill: C.gold, weight: 900, op: ease(P(t, K.ninety2 + .4, .5))});
   const adls = [['BATHING', K.adl1], ['DRESSING', K.adl2], ['EATING', K.adl3], ['TOILETING', K.adl4], ['TRANSFERRING', K.adl5], ['CONTINENCE', K.adl6]];
   s += T(760, 230, 'YOU QUALIFY WHEN A DOCTOR CERTIFIES · 2 OF 6', {size: 18, ls: 3, fill: C.gold, weight: 900, op: ease(P(t, K.qualify, .5))});
   adls.forEach(([a, ta], i) => {
@@ -129,7 +129,7 @@ scene(K.elim - .2, K.privroom - .2, (lt, t) => {
     s += G(R(0, 0, 330, 70, {fill: hot ? C.gold : '#1B2A48', rx: 10, stroke: '#3B4D77', sw: 2}) + T(165, 46, a, {font: 'anton', size: 30, fill: hot ? C.navy : C.cream, anchor: 'middle'}), {x: 760 + (i % 3) * 350, y: 260 + Math.floor(i / 3) * 90, op: k});
   });
   s += G(pill(0, 0, 'expected to last at least 90 days', {size: 24, fill: C.cream}), {x: 760, y: 470, op: ease(P(t, K.cert90, .5))});
-  s += G(pill(0, 0, 'or supervision for dementia', {size: 24, fill: C.cream}), {x: 1240, y: 470, op: ease(P(t, K.dementia, .5))});
+  s += G(pill(0, 0, 'or supervision for dementia', {size: 24, fill: C.cream}), {x: 1290, y: 470, op: ease(P(t, K.dementia, .5))});
   s += T(760, 640, 'then the clock starts', {font: 'anton', size: 64, fill: C.cream, op: ease(P(t, K.clock, .5))});
   s += T(760, 740, 'for 90 days, you pay', {font: 'anton', size: 64, fill: C.block, op: ease(P(t, K.youpay, .5))});
   s += grade(.2) + dim(.25, {inner: .4});
