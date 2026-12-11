@@ -1,0 +1,64 @@
+TITLE
+Long-Term Care Insurance Fine Print: $200 a Day, a 90-Day Wait, and the $56,575-a-Year Gap
+
+DESCRIPTION
+The long-term-care policy pays $200 a day. The nursing home costs $355. And for the first 90 days, the policy pays nothing at all. This episode reads the three pages of the contract that decide how much of your savings a long illness still takes with a policy in force: the elimination period, the daily cap and the inflation rider, and the guaranteed-renewable clause that lets the premium rise. Then it runs what each one does to how long the money lasts for the spouse still at home.
+
+What's in this episode:
+0:00 The number: $200 a day, $355 a day, $0 for 90 days
+0:11 What you'll know by the end
+0:37 Page one · The wait (the elimination period; 2 of 6 ADLs for 90 days; then 90 days you pay)
+1:07 What the wait costs: 90 × $355 = $31,950 from savings
+1:21 Calendar days vs days of service: an aide 3 days a week → 30 weeks, 7 months
+1:40 How to check yours: the schedule page
+1:51 Page two · The cap ($355 − $200 = $155 a day, $4,715 a month, $56,575 a year)
+2:12 The inflation rider ($130 bought 15 years ago → $200 with 3% compound; $130 without; gap $225 a day, $82,125 a year) and the pool ($200 × 1,095 = $219,000)
+2:48 The whole stay: policy pays $219,000; you pay $201,675; without a policy $420,675
+3:05 How to check yours: the four lines plus this year's cost of care
+3:22 Page three · The premium (guaranteed renewable ≠ guaranteed price; average approved increase 28%; one Maryland filing 33.8% asked, 15% allowed)
+3:56 $3,600 → $4,608, and the four trades the letter offers
+4:15 The assumptions (a couple, 78, $500,000; one 3-year stay; the other draws $2,500 a month rising 3% at 5%)
+4:28 Keep it with the rider: 92. Dropped the rider: 89. Let it lapse: 84. Eight years, three pages
+5:05 Two 2027 tax lines ($5,030 / $6,290 premium limits, the 7.5% floor, $445 a day tax-free)
+5:40 The three pages, and the four numbers to write down
+
+The worked example (stated assumptions): a tax-qualified policy paying $200 a day, 3-year benefit period (pool $200 × 1,095 = $219,000), 90-day elimination period, 3% compound inflation rider (bought 15 years ago at $130 a day: $130 × 1.03^15 = $202.54), premium $3,600 a year. Care at the 2025 national median for a private nursing-home room, $355 a day. Wait: 90 × $355 = $31,950. Gap: $355 − $200 = $155 a day, $56,575 a year; without the rider $225 a day, $82,125 a year. Three-year stay: with the policy $31,950 + $155 × 1,095 = $201,675 from savings; without the rider $278,325; without a policy 1,185 × $355 = $420,675. Survivor runway: $500,000 less the stay, drawing $2,500 a month rising 3% a year, earning 5% (compounded monthly): $298,325 → lasts to 92; $221,675 → 89; $79,325 → 84. Premium: $3,600 × 1.28 = $4,608.
+
+Sources
+• CareScout (Genworth) 2025 Cost of Care Survey, released Mar 2, 2026 (nursing home private room $355/day, $129,575/yr; semi-private $315/day; assisted living $6,200/mo; non-medical caregiver $35/hr)
+• 26 U.S.C. §7702B(c)(2) (chronically ill: unable to perform at least 2 of 6 activities of daily living for at least 90 days, or severe cognitive impairment); §213(a) and (d)(10)
+• NAIC, A Shopper's Guide to Long-Term Care Insurance (elimination period, calendar-day vs service-day methods, guaranteed renewable, inflation protection)
+• Milliman, Long-term care rate increase survey, Apr 14, 2025 (17 insurers, >75% of industry premium; average approved increase 28%)
+• Maryland Insurance Administration, Long-Term Care Approved Rates for 2025 (33.8% requested, 15% approved; ≥90 days' notice)
+• IRS Rev. Proc. 2026-35, Nov 5, 2026 (2027 eligible long-term-care premiums $500 / $945 / $1,890 / $5,030 / $6,290 by age; per-diem limitation $445)
+
+Educational only. Not financial, tax, legal or insurance advice, and not a recommendation to buy, keep, change or drop any policy. The policy and the couple are examples, not real people or a real contract; the daily maximum, wait, rider, premium, balance, spending, growth rate and inflation are stated assumptions, and your schedule page and your local cost of care will give a different answer. A fee-only fiduciary or a CPA can run it with your real figures, and every state's SHIP program offers free counseling on long-term-care insurance. Narration uses a synthetic voice.
+
+Business: value@longpaycheck.com
+longpaycheck.com
+
+TAGS (14)
+long term care insurance, long term care insurance explained, elimination period long term care, long term care insurance premium increase, ltc insurance fine print, inflation rider long term care, nursing home cost 2025, cost of long term care, long term care insurance worth it, guaranteed renewable, long term care insurance tax deduction 2027, retirement planning long term care, will my money last, the long paycheck
+
+PLAYLIST: The Fine Print
+END SCREEN: import from Ep25 + Subscribe
+A/B/C thumbnails: media/ep26/test/ep26-A-navy.png, ep26-B-yellow.png, ep26-C-red.png
+CAPTIONS: media/ep26/LP-ep26-captions.srt
+SCHEDULE: Tue Jan 5, 2027, 6:00 AM PT · AI content: No · Altered content: No
+
+PINNED COMMENT (on the episode)
+The wait, the cap and the premium clause are in the description with every assumption and every source. One thing to do this week: pull the schedule page out of the binder and write down four numbers: the wait, the daily maximum, the pool, the rider. Then look up this year's cost of care where you live. The difference is your number.
+
+SHORTS (Metricool, noon PT)
+A · Facebook Mon Jan 4 noon → YouTube/Instagram/TikTok Tue Jan 5 noon
+  Caption: The long-term-care policy pays $200 a day. A private nursing-home room is $355 (2025 national median). And for the first 90 days the policy pays nothing: $31,950 out of savings before the first check. Read the elimination period on your schedule page. Full episode on The Long Paycheck. Educational only, not financial advice. #longtermcare #ltcinsurance #retirement #over65
+B · Wed Jan 6 noon (all)
+  Caption: $355 a day for the room, $200 a day from the policy. The gap is $155 a day, $4,715 a month, $56,575 a year, from savings, with the policy paying. The cap only grows if you bought the inflation rider. Full episode on The Long Paycheck. Educational only, not financial advice. #longtermcare #nursinghome #retirement #over65
+C · Thu Jan 7 noon (all)
+  Caption: A couple, 78, with $500,000. One needs three years in a nursing home. Keep the long-term-care policy and the spouse at home has money to 92. Let it lapse after the premium letter and it's gone at 84. Eight years, from three pages of the contract. Full episode on The Long Paycheck. Educational only, not financial advice. #longtermcare #retirement #willmymoneylast #over65
+PINNED COMMENT (each short, as the channel): Full episode, with the wait, the cap and the premium clause read line by line: https://youtu.be/VIDEO_ID
+
+PIN (Pinterest, board Retirement Numbers, Wed Jan 6 10 AM)
+Title: Long-term care insurance fine print: the wait, the cap and the premium
+Description: The Long Paycheck reads three pages of a long-term-care policy: the 90-day wait ($31,950 before the first check), the daily cap against a $355 room ($56,575 a year from savings), and the clause that raises the premium. Then what each does to the age the money ends for the spouse at home: 92, 89 or 84. Educational only, not financial advice.
+Link: https://youtu.be/VIDEO_ID

@@ -192,7 +192,20 @@ def C_ep25():
     s += T(60, 690, 'JANUARY 2027 · DEPOSIT DOWN $50', 44, CREAM)
     return s
 
+def C_ep26():
+    # the LTC policy: what it pays vs what the room costs, and the wait
+    s = R(0, 0, 1280, 720, RED)
+    s += T(60, 180, 'THE WAIT. THE CAP. THE PREMIUM.', 150, WHITE, ls=-2, fit=1160, extra='filter="url(#sh)"')
+    w1, w2 = 700, 1100
+    s += R(60, 250, w1, 150, NAVY, 8, 'filter="url(#sh)"') + T(90, 355, '90-DAY WAIT', 70, WHITE) + T(60 + w1 + 30, 355, '$31,950', 70, WHITE)
+    s += R(60, 440, w2, 150, GOLD, 8, 'filter="url(#sh)"') + T(90, 545, 'THE GAP, EVERY YEAR', 70, INK) + T(60 + w2 - 24, 545, '$56,575', 70, INK, anchor='end')
+    s += T(60, 690, 'LONG-TERM-CARE INSURANCE · READ LINE BY LINE', 44, CREAM)
+    return s
+
 THUMBS = {
+    'ep26-A-navy':   lambda: A('ep26', 'POLICY PAYS $200.', 'ROOM COSTS $355.', dx=120, size1=170),
+    'ep26-B-yellow': lambda: B('ep26', 'FIRST 90 DAYS.', 'POLICY PAYS $0.', dx=180, size1=190),
+    'ep26-C-red':    C_ep26,
     'ep25-A-navy':   lambda: A('ep25', '3.6% RAISE.', '$6.50 TAKEN BACK.', dx=120, size1=190),
     'ep25-B-yellow': lambda: B('ep25', '$75 RAISE.', 'SEE THE DEPOSIT.', dx=180, size1=200),
     'ep25-C-red':    C_ep25,
