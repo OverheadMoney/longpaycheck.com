@@ -182,7 +182,20 @@ def C_ep24():
     s += T(60, 690, '$500,000 AT 65 · THE ORDER DECIDES', 44, CREAM)
     return s
 
+def C_ep25():
+    # the raise vs the surcharge: deposit down $50
+    s = R(0, 0, 1280, 720, RED)
+    s += T(60, 180, 'THE RAISE. THE SURCHARGE.', 150, WHITE, ls=-2, fit=1160, extra='filter="url(#sh)"')
+    w1, w2 = 640, 1100
+    s += R(60, 250, w1, 150, NAVY, 8, 'filter="url(#sh)"') + T(90, 355, 'COLA RAISE', 70, WHITE) + T(60 + w1 + 30, 355, '+$117', 70, WHITE)
+    s += R(60, 440, w2, 150, GOLD, 8, 'filter="url(#sh)"') + T(90, 545, 'IRMAA, $1 OVER THE LINE', 70, INK) + T(60 + w2 - 24, 545, '−$167', 70, INK, anchor='end')
+    s += T(60, 690, 'JANUARY 2027 · DEPOSIT DOWN $50', 44, CREAM)
+    return s
+
 THUMBS = {
+    'ep25-A-navy':   lambda: A('ep25', '3.6% RAISE.', '$6.50 TAKEN BACK.', dx=120, size1=190),
+    'ep25-B-yellow': lambda: B('ep25', '$75 RAISE.', 'SEE THE DEPOSIT.', dx=180, size1=200),
+    'ep25-C-red':    C_ep25,
     'ep24-A-navy':   lambda: A('ep24', 'ONE BAD YEAR.', 'GONE AT 87.', dx=120, size1=190),
     'ep24-B-yellow': lambda: B('ep24', '$500,000 AT 65.', '87, OR NEVER.', dx=180, size1=190),
     'ep24-C-red':    C_ep24,

@@ -9,6 +9,9 @@ FPS = 60; DPR = 2; TAIL = 2.5
 VSHORTS = {
  'ep23-A': dict(ep='ep23', scene='ep23A_v.js', cuts=[(0.0, 14.1), (15.74, 20.0)], hook=['$40,000 TO THE KIDS.', 'MONEY ENDS AT 88, NOT 90.'], tail=.5, loop=True),
  'ep23-B': dict(ep='ep23', scene='ep23B_v.js', cuts=[(40.24, 64.3)], hook=['GIVE OVER $20,000?', 'THE GIFT TAX IS $0.'], tail=.5, loop=True),
+ 'ep25-A': dict(ep='ep25', scene='ep25A_v.js', cuts=[(0.0, 13.7), (78.38, 87.1)], hook=['$75 RAISE.', '$6.50 GOES BACK.'], tail=.5, loop=True),
+ 'ep25-B': dict(ep='ep25', scene='ep25B_v.js', cuts=[(156.7, 178.5)], hook=['$1 OVER THE LINE.', '−$50 A MONTH.'], tail=.5, loop=True),
+ 'ep25-C': dict(ep='ep25', scene='ep25C_v.js', cuts=[(263.32, 287.5)], hook=['NO RAISE: 81.', 'FULL RAISE: 86.'], tail=.5, loop=True),
  'ep24-A': dict(ep='ep24', scene='ep24A_v.js', cuts=[(0.0, 16.3)], hook=['$500,000. ONE BAD YEAR.', 'GONE AT 87, OR NEVER.'], tail=.5, loop=True),
  'ep24-B': dict(ep='ep24', scene='ep24B_v.js', cuts=[(76.8, 99.0)], hook=['SAME RETURNS.', 'SAME $2,667,846.'], tail=.5, loop=True),
  'ep24-C': dict(ep='ep24', scene='ep24C_v.js', cuts=[(233.1, 257.3)], hook=['SKIP THE RAISE.', '87 BECOMES 90.'], tail=.5, loop=True),
