@@ -1,0 +1,783 @@
+1
+00:00:00,000 --> 00:00:02,000
+A million dollars in an IRA.
+
+2
+00:00:02,840 --> 00:00:04,730
+There's a tax bill inside it that hasn't been
+
+3
+00:00:04,780 --> 00:00:05,580
+sent yet.
+
+4
+00:00:05,860 --> 00:00:08,020
+Pay it this year, and it's ninety-seven thousand
+
+5
+00:00:08,070 --> 00:00:08,870
+dollars.
+
+6
+00:00:09,200 --> 00:00:10,730
+Wait for the government to send it,
+
+7
+00:00:10,780 --> 00:00:13,600
+and the same dollars cost one hundred eighty-three
+
+8
+00:00:13,650 --> 00:00:14,450
+thousand.
+
+9
+00:00:14,540 --> 00:00:15,340
+Same money.
+
+10
+00:00:15,680 --> 00:00:16,480
+Same account.
+
+11
+00:00:16,820 --> 00:00:18,640
+Eighty-five thousand dollars apart…
+
+12
+00:00:19,300 --> 00:00:21,670
+which is seventeen months of a five-thousand-dollar
+
+13
+00:00:21,720 --> 00:00:22,520
+paycheck.
+
+14
+00:00:23,520 --> 00:00:26,090
+That bill is the reason people talk about Roth
+
+15
+00:00:26,140 --> 00:00:26,570
+conversions.
+
+16
+00:00:26,620 --> 00:00:29,480
+By the end of this, you'll have three numbers:
+
+17
+00:00:30,240 --> 00:00:32,410
+how much of a traditional IRA a couple can
+
+18
+00:00:32,460 --> 00:00:35,070
+move to a Roth in twenty twenty-seven at twelve
+
+19
+00:00:35,120 --> 00:00:37,970
+percent, the two walls that stand just past
+
+20
+00:00:38,020 --> 00:00:40,650
+that number, and the five-year clock that starts
+
+21
+00:00:40,700 --> 00:00:41,500
+when you do it.
+
+22
+00:00:42,000 --> 00:00:43,780
+Educational only, not advice.
+
+23
+00:00:44,380 --> 00:00:47,050
+Your bracket, your state, your Social Security
+
+24
+00:00:47,100 --> 00:00:48,480
+will all move the answer.
+
+25
+00:00:49,500 --> 00:00:50,640
+First, the room.
+
+26
+00:00:51,340 --> 00:00:53,450
+A conversion moves money from a traditional
+
+27
+00:00:53,500 --> 00:00:54,950
+IRA to a Roth.
+
+28
+00:00:55,000 --> 00:00:57,750
+The amount you move is added to that year's
+
+29
+00:00:57,800 --> 00:01:00,340
+income and taxed now instead of later.
+
+30
+00:01:00,940 --> 00:01:03,930
+After that it grows tax-free, with no required
+
+31
+00:01:03,980 --> 00:01:05,640
+withdrawals for the rest of your life.
+
+32
+00:01:06,300 --> 00:01:08,710
+So the whole question is: at what rate do you
+
+33
+00:01:08,760 --> 00:01:09,560
+pay now?
+
+34
+00:01:10,300 --> 00:01:12,940
+Take a couple, both sixty-six, retired,
+
+35
+00:01:13,160 --> 00:01:13,980
+filing jointly.
+
+36
+00:01:14,640 --> 00:01:16,670
+Sixty thousand dollars a year of pension and
+
+37
+00:01:16,720 --> 00:01:17,520
+interest.
+
+38
+00:01:17,760 --> 00:01:19,340
+Social Security not claimed yet.
+
+39
+00:01:19,820 --> 00:01:22,290
+A million dollars in traditional IRAs.
+
+40
+00:01:22,340 --> 00:01:25,250
+For twenty twenty-seven, the IRS gives them
+
+41
+00:01:25,300 --> 00:01:27,060
+a standard deduction of thirty-three thousand
+
+42
+00:01:27,110 --> 00:01:28,080
+two hundred dollars,
+
+43
+00:01:28,760 --> 00:01:30,950
+plus one thousand seven hundred for each of
+
+44
+00:01:31,000 --> 00:01:33,790
+them being over sixty-five, plus the new senior
+
+45
+00:01:33,840 --> 00:01:35,880
+deduction, six thousand dollars each.
+
+46
+00:01:36,420 --> 00:01:38,470
+Forty-eight thousand six hundred dollars of
+
+47
+00:01:38,520 --> 00:01:40,440
+income before any tax at all.
+
+48
+00:01:40,920 --> 00:01:43,120
+Sixty thousand of income, minus forty-eight
+
+49
+00:01:43,170 --> 00:01:44,380
+thousand six hundred.
+
+50
+00:01:44,880 --> 00:01:47,340
+Their taxable income is eleven thousand four
+
+51
+00:01:47,390 --> 00:01:48,220
+hundred dollars.
+
+52
+00:01:48,700 --> 00:01:51,090
+The twelve percent bracket runs up to one hundred
+
+53
+00:01:51,140 --> 00:01:52,000
+four thousand fifty.
+
+54
+00:01:52,600 --> 00:01:55,680
+That gap is the room: ninety-two thousand five
+
+55
+00:01:55,730 --> 00:01:56,530
+hundred dollars.
+
+56
+00:01:57,260 --> 00:01:59,970
+Convert that much, and the tax on it is ten
+
+57
+00:02:00,020 --> 00:02:02,350
+thousand eight hundred thirty-four dollars.
+
+58
+00:02:02,400 --> 00:02:04,250
+Eleven point seven percent.
+
+59
+00:02:04,300 --> 00:02:07,270
+How to check yours: pull last year's return.
+
+60
+00:02:07,320 --> 00:02:09,940
+Line fifteen is taxable income.
+
+61
+00:02:10,520 --> 00:02:12,570
+The twenty twenty-seven twelve percent bracket
+
+62
+00:02:12,620 --> 00:02:14,870
+ends at one hundred four thousand fifty for
+
+63
+00:02:14,920 --> 00:02:17,700
+a couple, fifty-two thousand twenty-five single.
+
+64
+00:02:18,240 --> 00:02:20,970
+The difference is your room… before the two
+
+65
+00:02:21,020 --> 00:02:21,820
+walls.
+
+66
+00:02:23,080 --> 00:02:23,790
+Second.
+
+67
+00:02:23,840 --> 00:02:24,640
+The walls.
+
+68
+00:02:25,240 --> 00:02:26,860
+The first wall is quiet.
+
+69
+00:02:27,600 --> 00:02:29,930
+That six-thousand-dollar senior deduction starts
+
+70
+00:02:29,980 --> 00:02:32,440
+shrinking once a couple's income passes one
+
+71
+00:02:32,490 --> 00:02:33,720
+hundred fifty thousand dollars.
+
+72
+00:02:34,520 --> 00:02:36,780
+Six cents for every dollar over.
+
+73
+00:02:37,360 --> 00:02:39,470
+And notice where our couple landed after the
+
+74
+00:02:39,520 --> 00:02:40,320
+conversion:
+
+75
+00:02:40,680 --> 00:02:42,920
+one hundred fifty-two thousand five hundred.
+
+76
+00:02:43,520 --> 00:02:45,470
+The deduction began shrinking two thousand
+
+77
+00:02:45,520 --> 00:02:48,030
+six hundred fifty dollars before the bracket
+
+78
+00:02:48,080 --> 00:02:48,880
+ended.
+
+79
+00:02:49,080 --> 00:02:50,740
+Small here, a hundred and fifty dollars.
+
+80
+00:02:51,520 --> 00:02:53,340
+Keep going and it isn't.
+
+81
+00:02:53,880 --> 00:02:55,840
+Say they convert to the top of the twenty-two
+
+82
+00:02:55,890 --> 00:02:57,180
+percent bracket instead.
+
+83
+00:02:57,700 --> 00:02:59,980
+That's two hundred thousand dollars moved.
+
+84
+00:03:00,600 --> 00:03:03,040
+The next slice, one hundred seven thousand
+
+85
+00:03:03,090 --> 00:03:05,260
+dollars, costs twenty-five thousand one hundred
+
+86
+00:03:05,310 --> 00:03:08,360
+twenty-four dollars in tax, and six thousand
+
+87
+00:03:08,410 --> 00:03:10,980
+six hundred of the senior deduction is gone.
+
+88
+00:03:11,880 --> 00:03:13,160
+Then the second wall.
+
+89
+00:03:13,720 --> 00:03:14,520
+Medicare.
+
+90
+00:03:15,060 --> 00:03:17,330
+Part B premiums go up when your income from
+
+91
+00:03:17,380 --> 00:03:19,300
+two years earlier crosses a line.
+
+92
+00:03:19,920 --> 00:03:22,500
+For twenty twenty-seven the first line is two
+
+93
+00:03:22,550 --> 00:03:24,510
+hundred twenty-four thousand dollars for a
+
+94
+00:03:24,560 --> 00:03:25,310
+couple.
+
+95
+00:03:25,360 --> 00:03:28,140
+One dollar over, and Part B goes from two hundred
+
+96
+00:03:28,190 --> 00:03:30,910
+nine dollars and forty cents to two hundred
+
+97
+00:03:30,960 --> 00:03:33,640
+ninety-three ten, each, every month.
+
+98
+00:03:33,880 --> 00:03:36,210
+Two thousand nine dollars a year for the two
+
+99
+00:03:36,260 --> 00:03:36,950
+of them.
+
+100
+00:03:37,000 --> 00:03:39,710
+On today's lines, a twenty twenty-seven conversion
+
+101
+00:03:39,760 --> 00:03:42,160
+shows up on your twenty twenty-nine premium.
+
+102
+00:03:42,860 --> 00:03:45,120
+And the form that lets you appeal a surcharge,
+
+103
+00:03:45,420 --> 00:03:48,980
+the SSA forty-four, lists life-changing events.
+
+104
+00:03:49,500 --> 00:03:50,300
+Retirement.
+
+105
+00:03:50,620 --> 00:03:51,410
+A death.
+
+106
+00:03:51,460 --> 00:03:52,260
+A divorce.
+
+107
+00:03:52,560 --> 00:03:54,470
+A conversion isn't on the list.
+
+108
+00:03:54,520 --> 00:03:56,620
+So that second slice:
+
+109
+00:03:57,520 --> 00:03:59,690
+twenty-five thousand in tax, plus two thousand
+
+110
+00:03:59,740 --> 00:04:02,860
+in premiums, on one hundred seven thousand
+
+111
+00:04:02,910 --> 00:04:03,370
+dollars.
+
+112
+00:04:03,420 --> 00:04:04,390
+Twenty-five percent.
+
+113
+00:04:04,440 --> 00:04:06,590
+More than the twenty-two percent they were
+
+114
+00:04:06,640 --> 00:04:07,780
+trying to get ahead of.
+
+115
+00:04:08,480 --> 00:04:09,380
+How to check yours:
+
+116
+00:04:10,100 --> 00:04:12,170
+before you pick a number, add the conversion
+
+117
+00:04:12,220 --> 00:04:15,010
+to last year's income and read it against three
+
+118
+00:04:15,060 --> 00:04:15,860
+lines.
+
+119
+00:04:16,580 --> 00:04:18,450
+One hundred four thousand fifty.
+
+120
+00:04:18,500 --> 00:04:19,990
+One hundred fifty thousand.
+
+121
+00:04:20,040 --> 00:04:21,580
+Two hundred twenty-four thousand.
+
+122
+00:04:22,000 --> 00:04:24,310
+The number you want usually stops at the first
+
+123
+00:04:24,360 --> 00:04:26,380
+one.Third.
+
+124
+00:04:26,880 --> 00:04:27,680
+The clock.
+
+125
+00:04:28,380 --> 00:04:29,680
+Why pay any tax early?
+
+126
+00:04:30,260 --> 00:04:31,500
+Because the room closes.
+
+127
+00:04:32,280 --> 00:04:33,080
+At seventy-five,
+
+128
+00:04:33,480 --> 00:04:35,950
+this couple's million dollars, growing at five
+
+129
+00:04:36,000 --> 00:04:38,500
+percent, is one point five five million.
+
+130
+00:04:39,280 --> 00:04:41,460
+The first required withdrawal is sixty-three
+
+131
+00:04:41,510 --> 00:04:42,400
+thousand dollars,
+
+132
+00:04:43,040 --> 00:04:44,400
+whether they need it or not.
+
+133
+00:04:44,900 --> 00:04:47,060
+That alone fills the twelve percent room.
+
+134
+00:04:47,780 --> 00:04:51,130
+Then one spouse dies, the survivor files single,
+
+135
+00:04:51,180 --> 00:04:53,720
+and twenty-two percent starts at fifty-two
+
+136
+00:04:53,770 --> 00:04:54,840
+thousand twenty-five.
+
+137
+00:04:55,540 --> 00:04:59,340
+Same withdrawal, now at twenty-two… or twenty-four.
+
+138
+00:04:59,600 --> 00:05:01,670
+That's the eighty-five thousand dollars from
+
+139
+00:05:01,720 --> 00:05:02,520
+the top.
+
+140
+00:05:02,820 --> 00:05:05,170
+Nine years of converting to the top of twelve
+
+141
+00:05:05,220 --> 00:05:07,650
+percent, ninety-two thousand five hundred a
+
+142
+00:05:07,700 --> 00:05:09,800
+year, is eight hundred thirty-two thousand
+
+143
+00:05:09,850 --> 00:05:10,880
+dollars moved.
+
+144
+00:05:11,740 --> 00:05:14,450
+Taxed now, ninety-seven thousand five hundred.
+
+145
+00:05:14,500 --> 00:05:17,770
+Taxed later at twenty-two, one hundred eighty-three
+
+146
+00:05:17,820 --> 00:05:18,310
+thousand.
+
+147
+00:05:18,360 --> 00:05:21,360
+At twenty-four, nearly two hundred thousand.
+
+148
+00:05:21,920 --> 00:05:23,740
+If the rate were the same both times,
+
+149
+00:05:24,060 --> 00:05:25,580
+a conversion changes nothing.
+
+150
+00:05:26,080 --> 00:05:27,660
+The whole gain is the rate.
+
+151
+00:05:28,460 --> 00:05:30,780
+Now the fine print, because since twenty eighteen
+
+152
+00:05:31,260 --> 00:05:33,060
+a conversion cannot be undone.
+
+153
+00:05:33,980 --> 00:05:34,670
+One.
+
+154
+00:05:34,720 --> 00:05:37,100
+Pay the tax from money outside the IRA.
+
+155
+00:05:37,940 --> 00:05:40,350
+If you have the custodian withhold twenty percent,
+
+156
+00:05:40,400 --> 00:05:42,670
+only seventy-four thousand of your ninety-two
+
+157
+00:05:42,720 --> 00:05:45,100
+thousand five hundred lands in the Roth.
+
+158
+00:05:45,560 --> 00:05:48,320
+The withheld part never gets the tax-free growth.
+
+159
+00:05:49,060 --> 00:05:49,790
+Two.
+
+160
+00:05:49,840 --> 00:05:51,880
+If you're already taking required withdrawals,
+
+161
+00:05:52,300 --> 00:05:54,160
+that year's withdrawal comes out first.
+
+162
+00:05:54,700 --> 00:05:55,720
+It can't be converted.
+
+163
+00:05:56,400 --> 00:05:57,200
+Three.
+
+164
+00:05:57,440 --> 00:05:58,240
+The clock.
+
+165
+00:05:58,840 --> 00:06:00,740
+Converted money can come back out any time;
+
+166
+00:06:01,180 --> 00:06:02,420
+you already paid the tax.
+
+167
+00:06:02,900 --> 00:06:05,410
+But the earnings are tax-free only after two
+
+168
+00:06:05,460 --> 00:06:07,680
+things: you're fifty-nine and a half,
+
+169
+00:06:08,060 --> 00:06:10,390
+and five tax years have passed since January
+
+170
+00:06:10,440 --> 00:06:12,800
+first of the year you opened your first Roth.
+
+171
+00:06:13,460 --> 00:06:15,820
+Open it with a conversion in twenty twenty-seven,
+
+172
+00:06:16,240 --> 00:06:18,040
+and that clock started January first,
+
+173
+00:06:18,090 --> 00:06:19,280
+twenty twenty-seven.
+
+174
+00:06:19,880 --> 00:06:21,950
+The earnings are yours free and clear from
+
+175
+00:06:22,000 --> 00:06:24,020
+January first, twenty thirty-two.
+
+176
+00:06:24,600 --> 00:06:25,760
+Not the date you signed.
+
+177
+00:06:26,600 --> 00:06:27,440
+How to check yours:
+
+178
+00:06:28,240 --> 00:06:30,070
+write down the year you first put a dollar
+
+179
+00:06:30,120 --> 00:06:31,640
+into any Roth IRA.
+
+180
+00:06:32,420 --> 00:06:33,220
+Add five.
+
+181
+00:06:33,560 --> 00:06:34,360
+That's your date.
+
+182
+00:06:36,620 --> 00:06:37,640
+Three numbers.
+
+183
+00:06:38,420 --> 00:06:40,690
+The room, to the top of twelve percent.
+
+184
+00:06:40,740 --> 00:06:43,710
+The walls, at one hundred fifty thousand and
+
+185
+00:06:43,760 --> 00:06:45,440
+two hundred twenty-four thousand.
+
+186
+00:06:45,820 --> 00:06:47,960
+The clock, five Januaries.
+
+187
+00:06:48,640 --> 00:06:51,760
+The tax inside a traditional IRA isn't optional.
+
+188
+00:06:52,260 --> 00:06:54,810
+The only choice is the year, and the year sets
+
+189
+00:06:54,860 --> 00:06:55,660
+the rate.
+
+190
+00:06:55,980 --> 00:06:59,050
+A fee-only fiduciary or a CPA can run this
+
+191
+00:06:59,100 --> 00:07:01,580
+with your actual return, before December,
+
+192
+00:07:01,920 --> 00:07:02,720
+not after.
+
+193
+00:07:03,220 --> 00:07:04,970
+If this is the kind of math you want run in
+
+194
+00:07:05,020 --> 00:07:06,240
+the open, subscribe.
+
+195
+00:07:06,900 --> 00:07:08,780
+New numbers every Tuesday and Friday.
+
+196
+00:07:10,340 --> 00:07:12,240
+Will your money last as long as you do?
