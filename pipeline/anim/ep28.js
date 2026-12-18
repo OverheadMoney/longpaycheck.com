@@ -166,10 +166,10 @@ scene(K.minus - .2, K.check1 - .2, (lt, t) => {
   const rk = ease(P(t, K.room, .6));
   if (rk > 0) { const xa = 200 + 11400 / 250, xb = 200 + 104050 / 250; s += R(xa, 400, (xb - xa) * rk, 4, {fill: GREEN}); s += R(xa, 392, 3, 20, {fill: GREEN}); s += R(xb - 3, 392, 3, 20, {fill: GREEN, op: rk}); s += T((xa + xb) / 2, 380, 'THE ROOM', {size: 16, ls: 4, fill: GREEN, anchor: 'middle', weight: 900, op: rk}); }
   s += T(200 + 57800 / 250, 480, fmK(countTo(t, K.v925, 92500)), {font: 'anton', size: 64, fill: GREEN, anchor: 'middle', op: ease(P(t, K.v925, .4))});
-  s += T(200 + 57800 / 250, 515, 'TO CONVERT · THE DEDUCTION GIVES UP THE OTHER $150', {size: 13, ls: 3, fill: GREEN, anchor: 'middle', weight: 900, op: ease(P(t, K.v925 + .6, .5))});
+  s += T(200, 790, '$92,500 TO CONVERT · THE DEDUCTION GIVES UP THE OTHER $150', {size: 14, ls: 3, fill: GREEN, weight: 900, op: ease(P(t, K.v925 + .6, .5))});
   s += G(ledger('TAX ON THE CONVERSION', [['Converted', '$92,500', ease(P(t, K.convert, .5))], ['Senior deduction lost', '$150', ease(P(t, K.convert + .4, .5)), C.block], ['= more taxable income', '$92,650', ease(P(t, K.convert + .8, .5))], ['10% × $14,200', '$1,420', ease(P(t, K.tax108, .5))], ['12% × $78,450', '$9,414', ease(P(t, K.tax108 + .5, .5))]], ['TOTAL · 11.7%', '$10,834', ease(P(t, K.tax108 + 1.0, .5)), C.navy], {w: 520}), {x: 1300, y: 150, op: ease(P(t, K.convert, .5))});
-  s += T(1560, 800, t >= K.pct117 ? '11.7%' : '', {font: 'anton', size: 90, fill: GREEN, anchor: 'middle', op: ease(P(t, K.pct117, .5))});
-  s += T(1560, 840, 'ON $92,500 MOVED', {size: 15, ls: 3, fill: C.cream, anchor: 'middle', weight: 900, op: ease(P(t, K.pct117 + .4, .5))});
+  s += T(1560, 745, t >= K.pct117 ? '11.7%' : '', {font: 'anton', size: 84, fill: GREEN, anchor: 'middle', op: ease(P(t, K.pct117, .5))});
+  s += T(1560, 785, 'ON $92,500 MOVED', {size: 15, ls: 3, fill: C.cream, anchor: 'middle', weight: 900, op: ease(P(t, K.pct117 + .4, .5))});
   s += grade(.2) + dim(.25, {inner: .4});
   return s;
 }, .4);
