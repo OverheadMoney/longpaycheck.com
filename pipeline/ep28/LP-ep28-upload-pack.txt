@@ -1,0 +1,60 @@
+TITLE
+Roth Conversions 2027: Pay $97,506 Now or $183,150 Later on the Same IRA
+
+DESCRIPTION
+A million dollars in a traditional IRA has a tax bill inside it that hasn't been sent yet. Pay it this year and it's $97,506. Wait for the required withdrawals and the same dollars cost $183,150. This episode runs a Roth conversion on the 2027 numbers: the room a retired couple has at 12%, the two walls that stand just past that number (the senior deduction phase-out at $150,000 and the Medicare surcharge at $224,000), and the five-year clock that starts the January you convert.
+
+What's in this episode:
+0:00 The number: $97,506 now, $183,150 later, $85,644 apart
+0:23 What you'll know by the end
+0:49 One · The room (what a conversion is; $60,000 of income, $48,600 tax-free; $11,400 taxable; the 12% bracket ends at $104,050; the room is $92,500; tax $10,834, 11.7%)
+2:04 How to check yours: Form 1040 line 15 against $104,050 (joint) or $52,025 (single)
+2:23 Two · The walls (the senior deduction shrinks past $150,000; converting to the top of 22% costs $25,124 on the next $107,736 plus $6,614 of deduction; Medicare: $224,000, $209.40 to $293.10 each, $2,009 a year, two years later; SSA-44 doesn't cover it; 25% on that slice)
+4:08 How to check yours: three lines, $104,050 · $150,000 · $224,000
+4:25 Three · The clock ($1,000,000 becomes $1,551,328 at 75; the first required withdrawal is $63,062; the survivor files single; nine years of room, $832,500, taxed at 11.7% now or 22–24% later)
+5:28 The fine print: pay the tax from outside the IRA; the RMD comes out first; converted dollars vs earnings; January 1 of the first Roth year plus five
+6:26 How to check yours: your first Roth year + 5
+6:36 Three numbers, and the one choice
+
+The worked example (stated assumptions): a couple, both 66 in 2027 (born 1961, so required withdrawals start at 75), married filing jointly, $60,000 of pension and interest, Social Security not yet claimed, $1,000,000 in traditional IRAs growing 5% a year. 2027 deductions: $33,200 standard + $1,700 × 2 (over 65) + $6,000 × 2 senior deduction = $48,600. Taxable income $11,400. Converting $92,500 brings taxable income to $104,050 (the senior deduction shrinks by $150 at $152,500 of income); tax on the conversion 10% × $14,200 + 12% × $78,450 = $10,834 (11.7%). Converting $200,236 (to the top of 22%) costs $35,958; the second slice of $107,736 costs $25,124 plus a one-year Part B surcharge of $2,009 for two people (25.2%), and $6,614 of the senior deduction is lost. At 75: $1,000,000 × 1.05^9 = $1,551,328; Uniform Lifetime divisor 24.6 → $63,062. Nine conversions of $92,500 = $832,500: $97,506 now vs $183,150 at 22% ($85,644 apart) or $199,800 at 24%, before growth. With equal rates a conversion is a wash. 20% withholding on $92,500 leaves $74,000 in the Roth. A first Roth opened by a 2027 conversion is qualified for earnings from January 1, 2032.
+
+Sources
+• IRS Rev. Proc. 2026-35 (Nov 5, 2026): 2027 brackets (joint 12% to $104,050, 22% to $218,250; single 12% to $52,025), standard deduction $33,200 joint / $16,600 single, additional amount for age 65
+• P.L. 119-21 §70103: $6,000 senior deduction (2025–2028), reduced by 6% of modified AGI over $150,000 joint / $75,000 single
+• CMS, 2027 Medicare Part B premium and income-related adjustment (Nov 2026): $209.40 standard; $293.10 above $224,000 joint MAGI from two years earlier; Form SSA-44 life-changing events
+• IRC §408A(d)(2) and (d)(3); IRS Publication 590-A and 590-B (five-year rules, Uniform Lifetime Table); Treas. Reg. §1.408A-4 (required withdrawal before a conversion)
+• Tax Cuts and Jobs Act §13611 (no recharacterization of conversions after 2017); SECURE 2.0 Act (required withdrawals from 75 for those born 1960 or later)
+
+Educational only. Not financial, tax or legal advice, and not a recommendation to convert, withdraw, buy or sell anything. The couple, the balance and the growth rate are stated assumptions, not a forecast; the brackets, deductions and premiums are the published 2027 figures, and your own income, state tax, Social Security and filing status will give a different answer. A fee-only fiduciary or a CPA can run it with your actual return. Narration uses a synthetic voice.
+
+Business: value@longpaycheck.com
+longpaycheck.com
+
+TAGS (14)
+roth conversion, roth conversion 2027, roth conversion strategy, roth conversion tax, how much to convert to roth, roth conversion irmaa, roth 5 year rule, roth conversion retirement, tax brackets 2027, senior deduction 2027, required minimum distribution, retirement tax planning, traditional ira to roth, the long paycheck
+
+PLAYLIST: Run the Number
+END SCREEN: import from Ep27 + Subscribe
+A/B/C thumbnails: media/ep28/test/ep28-A-navy.png, ep28-B-yellow.png, ep28-C-red.png
+CAPTIONS: media/ep28/LP-ep28-captions.srt
+SCHEDULE: Tue Jan 12, 2027, 6:00 AM PT · AI content: No · Altered content: No
+
+PINNED COMMENT (on the episode)
+The whole run is in the description with every assumption: the room, the two walls and the clock. The one line to take away: the tax inside a traditional IRA isn't optional; the only choice is the year, and the year sets the rate. Before you pick a number, read it against $104,050, $150,000 and $224,000.
+
+SHORTS (Metricool, noon PT)
+A · Facebook Mon Jan 11 noon → YouTube/Instagram/TikTok Tue Jan 12 noon
+  Title: $1,000,000 IRA. Pay $97,506 or $183,150 #shorts
+  Caption: A million dollars in a traditional IRA has a tax bill inside it. Pay it at 12% over nine years and it's $97,506. Wait for the required withdrawals at 22% and the same dollars cost $183,150. $85,644 apart, which is 17 months of a $5,000 paycheck. Full episode on The Long Paycheck. Educational only, not financial advice. #rothconversion #retirement #taxplanning #over60
+B · Wed Jan 13 noon (all)
+  Title: The 12% room: $92,500 at 11.7% #shorts
+  Caption: A retired couple with $60,000 of income gets $48,600 tax-free in 2027, so their taxable income is $11,400. The 12% bracket ends at $104,050. That gap is the room: $92,500 they can convert to a Roth for $10,834 in tax, 11.7%. Full episode on The Long Paycheck. Educational only, not financial advice. #rothconversion #retirement #taxbrackets2027 #over60
+C · Thu Jan 14 noon (all)
+  Title: $1 over $224,000: Medicare +$2,009 #shorts
+  Caption: Medicare Part B goes up when a couple's income from two years earlier crosses $224,000. One dollar over and the premium goes from $209.40 to $293.10 each, every month: $2,009 a year for two. A 2027 Roth conversion shows up on the 2029 premium, and the appeal form doesn't cover it. Full episode on The Long Paycheck. Educational only, not financial advice. #rothconversion #medicare #irmaa #over60
+PINNED COMMENT (each short, as the channel): Full episode, with the room, the two walls and the five-year clock run line by line: https://youtu.be/VIDEO_ID
+
+PIN (Pinterest, board Retirement Numbers, Wed Jan 13 10 AM)
+Title: Roth conversions on 2027 numbers: pay $97,506 now or $183,150 later on the same IRA
+Description: The Long Paycheck runs a Roth conversion on the 2027 numbers: how much a retired couple can move at 12% ($92,500), the two walls just past it (the senior deduction at $150,000 and Medicare at $224,000), and the five-year clock that starts in January. Educational only, not financial advice.
+Link: https://youtu.be/VIDEO_ID

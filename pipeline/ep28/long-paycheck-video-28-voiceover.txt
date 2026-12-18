@@ -1,0 +1,62 @@
+===== PART 1 OF 3 =====
+A million dollars in an IRA. There's a tax bill inside it that hasn't been sent yet. Pay it this year, and it's ninety-seven thousand dollars. Wait for the government to send it, and the same dollars cost one hundred eighty-three thousand.
+
+Same money. Same account. Eighty-five thousand dollars apart… which is seventeen months of a five-thousand-dollar paycheck.
+
+[long pause]
+
+That bill is the reason people talk about Roth conversions. By the end of this, you'll have three numbers: how much of a traditional IRA a couple can move to a Roth in twenty twenty-seven at twelve percent, the two walls that stand just past that number, and the five-year clock that starts when you do it. Educational only, not advice. Your bracket, your state, your Social Security will all move the answer.
+
+First, the room.
+
+A conversion moves money from a traditional IRA to a Roth. The amount you move is added to that year's income and taxed now instead of later. After that it grows tax-free, with no required withdrawals for the rest of your life. So the whole question is: at what rate do you pay now?
+
+Take a couple, both sixty-six, retired, filing jointly. Sixty thousand dollars a year of pension and interest. Social Security not claimed yet. A million dollars in traditional IRAs.
+
+For twenty twenty-seven, the IRS gives them a standard deduction of thirty-three thousand two hundred dollars, plus one thousand seven hundred for each of them being over sixty-five, plus the new senior deduction, six thousand dollars each. Forty-eight thousand six hundred dollars of income before any tax at all.
+
+Sixty thousand of income, minus forty-eight thousand six hundred. Their taxable income is eleven thousand four hundred dollars. The twelve percent bracket runs up to one hundred four thousand fifty. That gap is the room: ninety-two thousand five hundred dollars.
+
+Convert that much, and the tax on it is ten thousand eight hundred thirty-four dollars. Eleven point seven percent. How to check yours: pull last year's return. Line fifteen is taxable income. The twenty twenty-seven twelve percent bracket ends at one hundred four thousand fifty for a couple, fifty-two thousand twenty-five single. The difference is your room… before the two walls.
+
+[long pause]
+
+===== PART 2 OF 3 =====
+Second. The walls.
+
+The first wall is quiet. That six-thousand-dollar senior deduction starts shrinking once a couple's income passes one hundred fifty thousand dollars. Six cents for every dollar over. And notice where our couple landed after the conversion: one hundred fifty-two thousand five hundred. The deduction began shrinking two thousand six hundred fifty dollars before the bracket ended. Small here, a hundred and fifty dollars. Keep going and it isn't.
+
+Say they convert to the top of the twenty-two percent bracket instead. That's two hundred thousand dollars moved. The next slice, one hundred seven thousand dollars, costs twenty-five thousand one hundred twenty-four dollars in tax, and six thousand six hundred of the senior deduction is gone.
+
+Then the second wall. Medicare. Part B premiums go up when your income from two years earlier crosses a line. For twenty twenty-seven the first line is two hundred twenty-four thousand dollars for a couple. One dollar over, and Part B goes from two hundred nine dollars and forty cents to two hundred ninety-three ten, each, every month. Two thousand nine dollars a year for the two of them. On today's lines, a twenty twenty-seven conversion shows up on your twenty twenty-nine premium. And the form that lets you appeal a surcharge, the SSA forty-four, lists life-changing events. Retirement. A death. A divorce. A conversion isn't on the list.
+
+So that second slice: twenty-five thousand in tax, plus two thousand in premiums, on one hundred seven thousand dollars. Twenty-five percent. More than the twenty-two percent they were trying to get ahead of.
+
+How to check yours: before you pick a number, add the conversion to last year's income and read it against three lines. One hundred four thousand fifty. One hundred fifty thousand. Two hundred twenty-four thousand. The number you want usually stops at the first one.
+
+===== PART 3 OF 3 =====
+Third. The clock.
+
+Why pay any tax early? Because the room closes. At seventy-five, this couple's million dollars, growing at five percent, is one point five five million. The first required withdrawal is sixty-three thousand dollars, whether they need it or not. That alone fills the twelve percent room. Then one spouse dies, the survivor files single, and twenty-two percent starts at fifty-two thousand twenty-five. Same withdrawal, now at twenty-two… or twenty-four.
+
+That's the eighty-five thousand dollars from the top. Nine years of converting to the top of twelve percent, ninety-two thousand five hundred a year, is eight hundred thirty-two thousand dollars moved. Taxed now, ninety-seven thousand five hundred. Taxed later at twenty-two, one hundred eighty-three thousand. At twenty-four, nearly two hundred thousand. If the rate were the same both times, a conversion changes nothing. The whole gain is the rate.
+
+Now the fine print, because since twenty eighteen a conversion cannot be undone.
+
+One. Pay the tax from money outside the IRA. If you have the custodian withhold twenty percent, only seventy-four thousand of your ninety-two thousand five hundred lands in the Roth. The withheld part never gets the tax-free growth.
+
+Two. If you're already taking required withdrawals, that year's withdrawal comes out first. It can't be converted.
+
+Three. The clock. Converted money can come back out any time; you already paid the tax. But the earnings are tax-free only after two things: you're fifty-nine and a half, and five tax years have passed since January first of the year you opened your first Roth. Open it with a conversion in twenty twenty-seven, and that clock started January first, twenty twenty-seven. The earnings are yours free and clear from January first, twenty thirty-two. Not the date you signed.
+
+How to check yours: write down the year you first put a dollar into any Roth IRA. Add five. That's your date.
+
+[long pause]
+
+Three numbers. The room, to the top of twelve percent. The walls, at one hundred fifty thousand and two hundred twenty-four thousand. The clock, five Januaries.
+
+The tax inside a traditional IRA isn't optional. The only choice is the year, and the year sets the rate. A fee-only fiduciary or a CPA can run this with your actual return, before December, not after.
+
+If this is the kind of math you want run in the open, subscribe. New numbers every Tuesday and Friday.
+
+Will your money last as long as you do?

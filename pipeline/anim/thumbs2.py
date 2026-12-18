@@ -212,7 +212,20 @@ def C_ep27():
     s += T(60, 690, '$750,000 AT 67 · THE 2027 NUMBERS', 44, CREAM)
     return s
 
+def C_ep28():
+    # the same IRA, two tax bills
+    s = R(0, 0, 1280, 720, RED)
+    s += T(60, 180, 'SAME IRA. TWO BILLS.', 150, WHITE, ls=-2, fit=1160, extra='filter="url(#sh)"')
+    w1, w2 = 760, 1100
+    s += R(60, 250, w1, 150, GOLD, 8, 'filter="url(#sh)"') + T(90, 355, 'PAY NOW', 70, INK) + T(60 + w1 + 30, 355, '$97,506', 70, WHITE)
+    s += R(60, 440, w2, 150, NAVY, 8, 'filter="url(#sh)"') + T(90, 545, 'PAY LATER', 70, WHITE) + T(60 + w2 - 24, 545, '$183,150', 70, GOLD, anchor='end')
+    s += T(60, 690, 'ROTH CONVERSIONS · THE 2027 NUMBERS', 44, CREAM)
+    return s
+
 THUMBS = {
+    'ep28-A-navy':   lambda: A('ep28', '$1,000,000 IRA.', '$183,150 TAX.', dx=120, size1=180),
+    'ep28-B-yellow': lambda: B('ep28', 'ROTH CONVERSION.', 'THE 12% ROOM.', dx=180, size1=180),
+    'ep28-C-red':    C_ep28,
     'ep27-A-navy':   lambda: A('ep27', '4% OF $750,000.', 'GONE AT 93.', dx=120, size1=190),
     'ep27-B-yellow': lambda: B('ep27', 'THE 4% RULE.', 'NOW IT\'S 4.1%.', dx=180, size1=200),
     'ep27-C-red':    C_ep27,
