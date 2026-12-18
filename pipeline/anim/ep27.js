@@ -111,7 +111,7 @@ scene(K.bengen - .2, K.rule - .2, (lt, t) => {
   s += listAt(t, null, [[K.fixedpct, 'A fixed percentage in year one'], [K.raised, 'Raised with inflation every year after'], [K.highest, 'The highest that never ran out in 30 years']], {y: 380, size: 36, gap: 70, numbered: true});
   s += G(pill(0, 0, '50% to 75% stocks, the rest bonds', {size: 24, fill: C.cream}), {x: 200, y: 620, op: ease(P(t, K.stocks, .5))});
   s += sign(1560, 700, 'SAFE', '4%', 'MAX', P(t, K.answer4, .6), {size: 130});
-  s += T(1560, 760, '1966 · THE WORST YEAR TO RETIRE', {size: 16, ls: 3, fill: C.block, anchor: 'middle', weight: 900, op: ease(P(t, K.unluckiest, .5))});
+  s += T(200, 345, '1966 · THE WORST YEAR TO RETIRE', {size: 16, ls: 3, fill: C.block, weight: 900, op: ease(P(t, K.unluckiest, .5))});
   s += grade(.2) + dim(.25, {inner: .4});
   return s;
 }, .4);
@@ -168,10 +168,10 @@ scene(K.runit - .2, K.check2 - .2, (lt, t) => {
   for (let a = 67; a <= 107; a += 10) s += T(200 + 1000 * (a - 67) / 40, 730, String(a), {size: 15, fill: '#9FB0D0', anchor: 'middle', weight: 800});
   s += curve(750000, .04, .05, .0243, null, 0, 200, 700, 1000, 400, ease(P(t, K.at4, 2.2)), GREEN);
   s += curve(750000, .05, .05, .0243, null, 0, 200, 700, 1000, 400, ease(P(t, K.at5, 2.0)), C.block);
-  s += T(1230, 300, '4% withdrawals', {size: 18, ls: 3, fill: GREEN, weight: 900, op: ease(P(t, K.at4, .5))});
+  s += T(1230, 255, '4% withdrawals', {size: 18, ls: 3, fill: GREEN, weight: 900, op: ease(P(t, K.at4, .5))});
   s += T(1230, 390, '106', {font: 'anton', size: 110, fill: GREEN, op: ease(P(t, K.age106, .5))});
   s += T(1230, 430, '39 YEARS · THE MONEY OUTLIVES YOU', {size: 15, ls: 3, fill: C.cream, weight: 900, op: ease(P(t, K.age106 + .4, .5))});
-  s += T(1230, 540, '5% withdrawals', {size: 18, ls: 3, fill: C.block, weight: 900, op: ease(P(t, K.at5, .5))});
+  s += T(1230, 495, '5% withdrawals', {size: 18, ls: 3, fill: C.block, weight: 900, op: ease(P(t, K.at5, .5))});
   s += T(1230, 630, '95', {font: 'anton', size: 110, fill: C.block, op: ease(P(t, K.age95, .5))});
   s += T(1230, 670, '28 YEARS', {size: 15, ls: 3, fill: C.cream, weight: 900, op: ease(P(t, K.age95 + .4, .5))});
   s += T(1230, 800, 'one point = eleven years', {font: 'anton', size: 48, fill: C.gold, op: ease(P(t, K.eleven, .5))});
