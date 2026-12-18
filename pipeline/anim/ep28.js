@@ -52,13 +52,12 @@ function stairs(x, y, fillTo, k, o = {}) {
   const X = v => Math.min(v, 250000) / 250; // 1000 px per $250,000
   const steps = [[0, 25600, 70, '10%'], [25600, 104050, 120, '12%'], [104050, 218250, 190, '22%'], [218250, 250000, 260, '24%']];
   let s = '';
+  const f = Math.min(fillTo, 250000) * ease(k);
   steps.forEach(([a, b, h, lab]) => {
     s += R(X(a), -h, X(b) - X(a) - 4, h, {fill: STEEL, rx: 4, op: .55 * e});
-    s += T(X(a) + 14, -h + 30, lab, {size: 22, ls: 2, fill: C.cream, weight: 900, op: e});
+    if (f > a) s += R(X(a), -h, X(Math.min(f, b)) - X(a) - 4, h, {fill: o.col || C.gold, rx: 4, op: .9});
+    s += T(X(a) + 14, -h + 30, lab, {size: 22, ls: 2, fill: f >= b - 1 ? C.navy : C.cream, weight: 900, op: e});
   });
-  // fill
-  const f = Math.min(fillTo, 250000) * ease(k);
-  steps.forEach(([a, b, h]) => { if (f > a) s += R(X(a), -h, X(Math.min(f, b)) - X(a) - 4, h, {fill: o.col || C.gold, rx: 4, op: .9}); });
   // boundary labels
   [[25600, '$25,600'], [104050, '$104,050'], [218250, '$218,250']].forEach(([v, lab]) => { s += R(X(v) - 3, -270, 2, 300, {fill: '#9FB0D0', op: .35 * e}); s += T(X(v) - 2, 54, lab, {size: 15, fill: '#9FB0D0', anchor: 'middle', weight: 800, op: e}); });
   s += R(0, 0, 1000, 3, {fill: '#9FB0D0', op: .6 * e});
@@ -167,13 +166,14 @@ scene(K.minus - .2, K.check1 - .2, (lt, t) => {
   const rk = ease(P(t, K.room, .6));
   if (rk > 0) { const xa = 200 + 11400 / 250, xb = 200 + 104050 / 250; s += R(xa, 400, (xb - xa) * rk, 4, {fill: GREEN}); s += R(xa, 392, 3, 20, {fill: GREEN}); s += R(xb - 3, 392, 3, 20, {fill: GREEN, op: rk}); s += T((xa + xb) / 2, 380, 'THE ROOM', {size: 16, ls: 4, fill: GREEN, anchor: 'middle', weight: 900, op: rk}); }
   s += T(200 + 57800 / 250, 480, fmK(countTo(t, K.v925, 92500)), {font: 'anton', size: 64, fill: GREEN, anchor: 'middle', op: ease(P(t, K.v925, .4))});
-  s += G(ledger('TAX ON THE CONVERSION', [['10% × $14,200', '$1,420', ease(P(t, K.tax108, .5))], ['12% × $78,450', '$9,414', ease(P(t, K.tax108 + .5, .5))]], ['TOTAL · 11.7%', '$10,834', ease(P(t, K.tax108 + 1.0, .5)), C.navy], {w: 520}), {x: 1300, y: 150, op: ease(P(t, K.convert, .5))});
-  s += T(1560, 560, t >= K.pct117 ? '11.7%' : '', {font: 'anton', size: 96, fill: GREEN, anchor: 'middle', op: ease(P(t, K.pct117, .5))});
-  s += T(1560, 600, 'ON $92,500 MOVED', {size: 15, ls: 3, fill: C.cream, anchor: 'middle', weight: 900, op: ease(P(t, K.pct117 + .4, .5))});
+  s += T(200 + 57800 / 250, 515, 'TO CONVERT · THE DEDUCTION GIVES UP THE OTHER $150', {size: 13, ls: 3, fill: GREEN, anchor: 'middle', weight: 900, op: ease(P(t, K.v925 + .6, .5))});
+  s += G(ledger('TAX ON THE CONVERSION', [['Converted', '$92,500', ease(P(t, K.convert, .5))], ['Senior deduction lost', '$150', ease(P(t, K.convert + .4, .5)), C.block], ['= more taxable income', '$92,650', ease(P(t, K.convert + .8, .5))], ['10% × $14,200', '$1,420', ease(P(t, K.tax108, .5))], ['12% × $78,450', '$9,414', ease(P(t, K.tax108 + .5, .5))]], ['TOTAL · 11.7%', '$10,834', ease(P(t, K.tax108 + 1.0, .5)), C.navy], {w: 520}), {x: 1300, y: 150, op: ease(P(t, K.convert, .5))});
+  s += T(1560, 800, t >= K.pct117 ? '11.7%' : '', {font: 'anton', size: 90, fill: GREEN, anchor: 'middle', op: ease(P(t, K.pct117, .5))});
+  s += T(1560, 840, 'ON $92,500 MOVED', {size: 15, ls: 3, fill: C.cream, anchor: 'middle', weight: 900, op: ease(P(t, K.pct117 + .4, .5))});
   s += grade(.2) + dim(.25, {inner: .4});
   return s;
 }, .4);
-source(K.minus, K.check1 - .3, 'Rev. Proc. 2026-35: 2027 joint brackets 10% to $25,600, 12% to $104,050, 22% to $218,250. Senior deduction shrinks 6¢ per $1 of MAGI over $150,000.');
+source(K.minus, K.check1 - .3, 'Rev. Proc. 2026-35: 2027 joint 12% bracket ends at $104,050. $92,500 converted + $150 of senior deduction lost (6¢ per $1 over $150,000) = $92,650 taxable.');
 S28('check1', 's2', (lt, t) => {
   let s = kicker(200, 170, 'How to check yours', ease(P(t, K.check1, .4)));
   s += G(R(0, 0, 900, 90, {fill: C.cream, rx: 8}) + T(24, 56, 'Form 1040 · line 15', {size: 28, fill: C.ink, weight: 900}) + T(876, 56, 'TAXABLE INCOME', {size: 18, ls: 3, fill: C.navy, anchor: 'end', weight: 900}), {x: 200, y: 260, op: ease(P(t, K.line15, .5))});
@@ -292,7 +292,7 @@ scene(K.fineprint - .2, K.f3 - .2, (lt, t) => {
   s += R(310 + 740 * wk, 445, 185 * wk, 56, {fill: C.block, rx: 8});
   s += T(320, 560, fmK(countTo(t, K.v74, 74000)) + ' lands in the Roth', {font: 'anton', size: 40, fill: GREEN, op: ease(P(t, K.v74, .4))});
   s += T(1235, 560, '$18,500 withheld', {font: 'anton', size: 32, fill: C.block, anchor: 'end', op: ease(P(t, K.v74 + .4, .4))});
-  s += T(320, 600, 'THE WITHHELD PART NEVER GETS THE TAX-FREE GROWTH', {size: 15, ls: 3, fill: C.cream, weight: 900, op: ease(P(t, K.never, .5))});
+  s += T(320, 585, 'THE WITHHELD PART NEVER GETS THE TAX-FREE GROWTH', {size: 15, ls: 3, fill: C.cream, weight: 900, op: ease(P(t, K.never, .5))});
   s += T(310, 740, 'the RMD can\'t be converted', {font: 'anton', size: 40, fill: C.block, op: ease(P(t, K.first, .5))});
   s += grade(.2) + dim(.25, {inner: .4});
   return s;

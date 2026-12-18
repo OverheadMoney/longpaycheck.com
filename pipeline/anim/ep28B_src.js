@@ -14,9 +14,8 @@ function vrender(t) {
   const X0 = 140, W0 = 800, Y0 = 1120, PX = W0 / 250000;
   const steps = [[0, 25600, 60, '10%'], [25600, 104050, 110, '12%'], [104050, 218250, 170, '22%'], [218250, 250000, 230, '24%']];
   const sk = ease(P(t, L(K.ti114), .6));
-  steps.forEach(([a, b, h, lab]) => { s += R(X0 + a * PX, Y0 - h, (b - a) * PX - 4, h, {fill: '#3B4D77', rx: 4, op: .55 * sk}); s += T(X0 + a * PX + 12, Y0 - h + 28, lab, {size: 20, ls: 2, fill: C.cream, weight: 900, op: sk}); });
   const fill = t < L(K.top12) ? 11400 : 11400 + (104050 - 11400) * ease(P(t, L(K.top12), 1.4));
-  steps.forEach(([a, b, h]) => { if (fill > a) s += R(X0 + a * PX, Y0 - h, (Math.min(fill, b) - a) * PX - 4, h, {fill: C.gold, rx: 4, op: .9 * sk}); });
+  steps.forEach(([a, b, h, lab]) => { s += R(X0 + a * PX, Y0 - h, (b - a) * PX - 4, h, {fill: '#3B4D77', rx: 4, op: .55 * sk}); if (fill > a) s += R(X0 + a * PX, Y0 - h, (Math.min(fill, b) - a) * PX - 4, h, {fill: C.gold, rx: 4, op: .9 * sk}); s += T(X0 + a * PX + 12, Y0 - h + 28, lab, {size: 20, ls: 2, fill: fill >= b - 1 ? C.navy : C.cream, weight: 900, op: sk}); });
   s += T(X0 + 104050 * PX, Y0 + 40, '$104,050', {size: 18, fill: '#9FB0D0', anchor: 'middle', weight: 800, op: sk});
   const rk = ease(P(t, L(K.room), .5));
   s += T(540, 780, 'THE ROOM', {size: 20, ls: 4, fill: '#7CD9A5', anchor: 'middle', weight: 900, op: rk});

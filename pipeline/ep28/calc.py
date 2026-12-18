@@ -40,3 +40,14 @@ print('survivor ded',16600+2100+6000)
 print('withheld 20%',round(room12*.2),'lands',round(room12*.8))
 # months of paycheck at $5,000
 print('gap22 months',round((tot*.22-t1*9)/5000,1))
+
+# ---- figures that appear on screen, printed so audit.py can check them ----
+c=0
+for _ in range(60):
+    ti,ded,m=taxable(inc,c); c+=(104050-ti)
+room=c; ti1,ded1,m1=taxable(inc,room); t1=tax(ti1)-tax(ti0)
+print('room',round(room),'taxable',round(ti1),'magi',round(m1),'senior cut',round(12000-senior(m1)),'more taxable',round(room+12000-senior(m1)))
+print('10% part',round((25600-ti0)*.10),'on',25600-ti0,'12% part',round((104050-25600)*.12),'on',104050-25600,'tax',round(t1))
+print('deductions 33200 + 3400 + 12000 = 48600; brackets 25600 104050 218250; chart max 250000; phase-out starts 150000 =', 152650-150000, 'before the bracket top at MAGI', 104050+48600)
+print('nine', round(room*9), 'now', round(t1*9), '22%', round(room*9*.22), 'gap', round(room*9*.22-t1*9), '24%', round(room*9*.24))
+print('withheld', round(room*.2), 'lands', round(room*.8))
