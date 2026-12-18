@@ -1,0 +1,57 @@
+TITLE
+The 4% Rule on 2027 Numbers: $750,000, $30,000 a Year, and the Bad First Year
+
+DESCRIPTION
+$750,000 saved. Four percent is $30,000 a year, $2,500 a month. And one bad first year moves the day the money ends from 106 to 93. This episode runs the 4% rule the way it was written: where the number came from in 1994, what the 2027 version says (4.1%, with more bonds than you'd guess), and the one habit the research points to that protects the money more than the percentage does.
+
+What's in this episode:
+0:00 The number: $750,000, $30,000 a year, and 106 → 93
+0:14 What you'll know by the end
+0:41 One · Where 4% comes from (Bengen, 1994: every retirement since 1926, 30 years, 50–75% stocks; the worst start was 1966)
+1:17 The rule: 4% in year one, then last year's dollars plus inflation. A paycheck that gets a raise, not 4% of what's left
+1:37 How to check yours: balance × 0.04, plus Social Security
+1:48 Two · The 2027 number (Morningstar: 3.3% for 2022, 3.9% for 2026, 4.1% for 2027; best with 40% in stocks)
+2:35 Run it: $750,000 at 5% growth, withdrawals rising 2.4% a year. 4% lasts to 106; 5% lasts to 95. One point costs eleven years
+3:00 How to check yours: what your bonds actually yield
+3:14 Three · The bad first year (−20% in year one, then 5%: 4% ends at 93, 5% ends at 87)
+4:00 The one habit: after a losing year, skip the raise. Two flat years: 93 becomes 95
+4:27 How to check yours: last year's withdrawal vs this year's with the raise
+4:46 Not a promise, a speed limit, and the three things to write down
+
+The worked example (stated assumptions): $750,000 at 67; first-year withdrawal 4% ($30,000) or 5% ($37,500), raised 2.43% a year (Morningstar's 2027 inflation assumption); portfolio growth 5% a year. Calm first year: 4% lasts 39 years (to 106), 5% lasts 28 years (to 95). −20% in year one, then 5%: 4% lasts 26 years (to 93), 5% lasts 20 years (to 87). Same bad year, 4%, no inflation raise for two years: 28 years (to 95). Morningstar's 2027 figures: 4.1% on $750,000 is $30,750.
+
+Sources
+• William P. Bengen, "Determining Withdrawal Rates Using Historical Data," Journal of Financial Planning, October 1994 (retirements beginning 1926–1976, 30-year horizon, 50–75% stocks; 4% as the maximum rate that never failed; 1966 the worst start)
+• Morningstar, The State of Retirement Income, 2027 edition (base-case starting safe withdrawal rate 4.1% for a 40% stock portfolio over 30 years at 90% success; prior base cases 3.3% for 2022 and 3.9% for 2026; assumptions: 30-year investment-grade bond return 5.49%, cash 3.83%, inflation 2.43%; data as of Sept 30, 2026)
+• Morningstar, "Why Starting Safe Withdrawal Rates Are Looking Better for 2027 Retirees"
+
+Educational only. Not financial, tax or legal advice, and not a recommendation to withdraw, invest, buy or sell anything. The balance, growth rate and withdrawal rates are stated assumptions, not a forecast; the rule's figures are from the published research cited above, and your own balance, yields, Social Security and spending will give a different answer. A fee-only fiduciary or a CPA can run it with your real numbers. Narration uses a synthetic voice.
+
+Business: value@longpaycheck.com
+longpaycheck.com
+
+TAGS (14)
+4 percent rule, 4% rule retirement, safe withdrawal rate 2027, safe withdrawal rate, how much can i withdraw in retirement, bengen 4 percent rule, morningstar safe withdrawal rate, sequence of returns risk, retirement withdrawal strategy, will my money last, retirement income 2027, how long will my money last, 4 percent rule explained, the long paycheck
+
+PLAYLIST: Run the Number
+END SCREEN: import from Ep26 + Subscribe
+A/B/C thumbnails: media/ep27/test/ep27-A-navy.png, ep27-B-yellow.png, ep27-C-red.png
+CAPTIONS: media/ep27/LP-ep27-captions.srt
+SCHEDULE: Fri Jan 8, 2027, 6:00 AM PT · AI content: No · Altered content: No
+
+PINNED COMMENT (on the episode)
+The whole run is in the description with every assumption: $750,000, 4% and 5%, a calm first year and a −20% one. The one line to take away: the rule is a paycheck that gets a raise, and the raise is the lever. Write down today what you'd stop raising if next year is the bad one.
+
+SHORTS (Metricool, noon PT)
+A · Facebook Thu Jan 7 noon → YouTube/Instagram/TikTok Fri Jan 8 noon
+  Caption: $750,000 saved. The 4% rule says $30,000 a year, $2,500 a month, raised with inflation every year. With a calm first year the money lasts to 106. With a 20% drop in year one, it's gone at 93. Same rule, same balance. Full episode on The Long Paycheck. Educational only, not financial advice. #4percentrule #retirement #safewithdrawalrate #over60
+B · Sat Jan 9 noon (all)
+  Caption: $750,000 at 67, earning 5%, withdrawals rising 2.4% a year. Start at 4% and the money lasts to 106. Start at 5% and it's gone at 95. One extra point of withdrawal costs eleven years at the end. Full episode on The Long Paycheck. Educational only, not financial advice. #4percentrule #retirement #retirementincome #over60
+C · Sun Jan 10 noon (all)
+  Caption: The 4% rule says raise the paycheck with inflation every year. After a losing year, don't. Skip the raise for two years after a 20% drop and the money that ended at 93 ends at 95. You never touched the percentage. Full episode on The Long Paycheck. Educational only, not financial advice. #4percentrule #retirement #willmymoneylast #over60
+PINNED COMMENT (each short, as the channel): Full episode, with the 1994 rule, the 2027 number and the bad first year run line by line: https://youtu.be/VIDEO_ID
+
+PIN (Pinterest, board Retirement Numbers, Sat Jan 9 10 AM)
+Title: The 4% rule on 2027 numbers: $750,000, $30,000 a year, and the bad first year
+Description: The Long Paycheck runs the 4% rule the way it was written: where it came from in 1994, the 2027 number (4.1%, with 40% in stocks), and what one bad first year does to $750,000 (106 becomes 93). Then the one habit that buys the years back. Educational only, not financial advice.
+Link: https://youtu.be/VIDEO_ID

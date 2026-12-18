@@ -202,7 +202,20 @@ def C_ep26():
     s += T(60, 690, 'LONG-TERM-CARE INSURANCE · READ LINE BY LINE', 44, CREAM)
     return s
 
+def C_ep27():
+    # the 4% rule run: calm vs bad first year
+    s = R(0, 0, 1280, 720, RED)
+    s += T(60, 180, 'SAME 4%. TWO ENDINGS.', 150, WHITE, ls=-2, fit=1160, extra='filter="url(#sh)"')
+    w1, w2 = 1100, 760
+    s += R(60, 250, w1, 150, NAVY, 8, 'filter="url(#sh)"') + T(90, 355, 'CALM FIRST YEAR', 70, WHITE) + T(60 + w1 - 24, 355, 'LASTS TO 106', 70, GOLD, anchor='end')
+    s += R(60, 440, w2, 150, GOLD, 8, 'filter="url(#sh)"') + T(90, 545, 'BAD FIRST YEAR', 70, INK) + T(60 + w2 + 30, 545, 'GONE AT 93', 70, WHITE)
+    s += T(60, 690, '$750,000 AT 67 · THE 2027 NUMBERS', 44, CREAM)
+    return s
+
 THUMBS = {
+    'ep27-A-navy':   lambda: A('ep27', '4% OF $750,000.', 'GONE AT 93.', dx=120, size1=190),
+    'ep27-B-yellow': lambda: B('ep27', 'THE 4% RULE.', 'NOW IT\'S 4.1%.', dx=180, size1=200),
+    'ep27-C-red':    C_ep27,
     'ep26-A-navy':   lambda: A('ep26', 'POLICY PAYS $200.', 'ROOM COSTS $355.', dx=120, size1=170),
     'ep26-B-yellow': lambda: B('ep26', 'FIRST 90 DAYS.', 'POLICY PAYS $0.', dx=180, size1=190),
     'ep26-C-red':    C_ep26,

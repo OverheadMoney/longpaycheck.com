@@ -6,6 +6,8 @@ import sys, json, subprocess, asyncio, os
 from playwright.async_api import async_playwright
 FPS = 60; TAIL = 2.5; DPR = 1.5
 EP = {
+ 'ep27': dict(scenes='ep27b.js', words='/home/claude/ep27/words.json', mix='/home/claude/ep27/audio/LP-ep27-mix.wav',
+             bed='/home/claude/ep27/audio/bed.wav', title='The 4% Rule on 2027 Numbers: $750,000, $30,000 a Year, and the Bad First Year', bedstart=14.74),
  'ep26': dict(scenes='ep26b.js', words='/home/claude/ep26/words.json', mix='/home/claude/ep26/audio/LP-ep26-mix.wav',
              bed='/home/claude/ep26/audio/bed.wav', title='Long-Term Care Insurance Fine Print: $200 a Day, a 90-Day Wait, and the $56,575-a-Year Gap', bedstart=11.54),
  'ep25': dict(scenes='ep25b.js', words='/home/claude/ep25/words.json', mix='/home/claude/ep25/audio/LP-ep25-mix.wav',
